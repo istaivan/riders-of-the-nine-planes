@@ -1,0 +1,41 @@
+# The Verdant Snarl, stanchion 8 of nine.
+# 7 fragments. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# fragment 1
+DCBA@?>=~|4Xy1U/StQr*N(L&J$HiFg}C{Ab?`v<]s9Zp6Wm3T1Rh.f,d*K(
+I_%F\"CY}@VzTx;v9Os6Lp3Im0k.Dh+Ae(c&<`#9]Joooooooooooooooooo
+oooooooS9o\<o!o`o$4o$o"o"o`oVDo#o`oS?oS:o\=oS9o`o\=o+o(o`oV8
+oS:o$.oS6o*o`o$.oS:o$4o`onLo$3o`o$4oS9oo
+# fragment 2
+DCBA@?>=~|4X2Vw/StQr*No'K%Ij"Fg}Cdz@aw=^;\r8p6n4Uk1R/Pf,Mc)J
+'H^$E"CY}W{>TxRv9Os6LpJn1Gk.Dh+f)?c=a$_"8\}5YFoooooooooooooo
+oooooooS:o!o\=o`oV;oS6o(o\=o$3oS:o$4o`o\=o+o$oV8o`oS?oV8o`o$
+.o`o!-o#oS6o(o_GoS9o"oqMo!'o`oS?o"o`oS?oV8oo
+# fragment 3
+DCBA@?>=~|4Xy1UvSt,Pq)Mn&J$H"Fg}Cdz@aw=^t:r8p6Wm3k1i/P-Nd*Ka
+'H^$E[!Y}@{>Tx;Qu8Nr5Ko2Hl/j-CgAe?c&<`Mooooooooooooooooooooo
+ooooooo$.oS:o`o$.oVDoS6o(o(o_Go$3oS:o\=oEo#o\=o+o(o`oV8oS:o$
+.oS6o*o`o\=o$.o\Fo$3oV8o`o\=o+o(o_Goo
+# fragment 4
+DCBA@?>=~|4X2V0Tu-Qr*N(Lm%IjGh~De{Abx>_<]s9Zp6W4Uk1i/Pf,Mc)a
+'H^$E"CY}W{Uy<w:PtNr5Ko2Hl/Ei,g*@d'=a$:^8\}5YFoooooooooooooo
+oooooooS7o!o*o!-o\Fo$oqMo`o$.oS:o$4o`oS?oS:o`oS6o(o\=o\<o!oS
+:o`o\=o+o(o`oS@o(o$4oVDo$3o`oVDoS6oS9o1oV8oo
+# fragment 5
+DCBA@?>=~|4X2V0Tu-Qr*NoLm%Ij"Fg}C{Abx>_<]s9q7o5V3Tj0h.Oe+c)J
+'H^$E[!Y}@VzTx;v9OsMqKo2Hl/j-Cg*@d'=a;_Loooooooooooooooooooo
+ooooooo\=o+o$o!-o\Fo`o$.o\EoS9o"oVDo`o\=o+o(o`o\Eo*oS:o(o`on
+LoS@o(oS6o(o`o\=o+o(oqMo`onLo$3oS6o(oo
+# fragment 6
+DCBA@?>=~|4Xy1Uv.Rs+Op(LmJk#Gh~De{Ab?`v<t:[q7Xn4U2Si/g-Nd*b(
+I&G]#DZ~A|?UySwQu8s6LpJnHlFj-h+Ae?c&a$:^8\6ZGooooooooooooooo
+ooooooo\Eo$.oS?o$4o$(o`o$.oS:o$4o`o\=o+o$.o\=o`o\Eo*oS:o(o`o
+S?oV8o`o\=o+o(o`oV;oHoJo"o`oS9o'o`o\=o+o(oo
+# fragment 7
+DCBA@?>=~|4Xy1U/St,PqNo'K%Ij"Fg}CdAbx>_u;\r8Y6Wm3k1Rh.Oe+Lb(
+I&G]#DZ~AW{Uy<RvPt7Mq^oooooooooooooooooooooooooooooooooooooo
+oooooooV8o$3o"o\Eo`o\=o+o$.o\=o`oS@o$.oV8o`oS:o(o_>o$3oS6o`o
+'5o$.oS?o*o$3o%o!'oo

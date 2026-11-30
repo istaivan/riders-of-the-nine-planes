@@ -1,0 +1,126 @@
+# The Assize ordo, read whenever the houses sit.
+# 24 programs. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# article 1, fragment 1
+DCBA@?>=~|4Xy1U/S-Qr*No'Kl$H"Fg}CdAbxw=u;s9q7Xn4Ukj0h.Oe+c)J
+`&G$E[Z~AW{>Tx;v9Os6LpJnHlFjDh+A@d'=a$_9]~6ZGooooooooooooooo
+ooooooo\=oZFo+oXoTDoQ6oQ6o!o]>o`oQ6PoJo+oXoQCoQ6PoJoZ<o+oTDo
+`oQ6PoQ7oTDo`olLoZFo+oXo=o@oQ6PoQ9o`oGo]>oo
+# article 1, fragment 2
+DCBA@?>=~|4Xy1Uv.RsPq)M'Kl$Hi!E}Cdz@aw=u;s9Zp6Wml2Si/g-e+Lb(
+I&G]#DZ~X|VzTxRv9Os6LpJn1GkEi,Bf)?>b%;_"8\Iooooooooooooooooo
+ooooooo]>oQ@olLo`olKo/oQ6oQ7oXolLoZFo+oXolLoQ6PoQCo!o%o!'o`o
+S:oQ6oXo%o!o0o]>oQ@oXo]>o!oQ@oQ6PoQ:o]>oo
+# article 1, fragment 3
+DCBA@?>=~|4X2V0Tu-Q+O)M'Kl$Hi!E}C{Ay?w=^ts9Zp6W4l2Si/P-e+c)J
+`_%F\"CY}joooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooQCo%o$oQ6o!o+oXolLoZFo+oXo=o@oQ6PoQ9o`oGo]>o`o>o+oQ6P
+oTDo!'oo
+# article 2, fragment 1
+DCBA@?>=~|4Xy1Uv.RsPq)Mn&J$H"F~De{z@x>_u;\r8Yo5m3Tj0h.Oed*Ka
+'H%F\"CY}W{Uy<Rv9ONr5Ko2Hl/Ei,Bf)d'=a$:^8\}5Yz2V0T.R?ooooooo
+ooooooo\EoQ@olLo`olLoZFo+oXo4oQ6PoJoTDoQ@oQ7oXoZ<o+oQ6PoTDo`
+olLoZFo+oXoQBoQ6PolKo]>oQ@o!6o`olIoZFo+olLoZFo+o!oo
+# article 2, fragment 2
+DCBA@?>=~|4Xy1U/S-Q+Op(L&J$H"Fg}C{Ay?`v<t:[q7Xn4U2Si/Pf,d*b(
+`&^$E[Z~AW{>y<Rv9ONrLp3nHl/EiCg*@d'b%;_"8\6ZGooooooooooooooo
+ooooooolLoZFo+oXo!oQ7o%oXo4oZFo!oXo]>o&olLo]>o`olLoZFo+oXo=o
+@oQ6PolLo`oZFoQ6PoHo`o;oQ6o#olLo`olLoZFo+oo
+# article 2, fragment 3
+DCBA@?>=~|4X2V0Tu-Q+Op(LmJ$H"F~De{Ay?`v<]:[q7Xn4l2j0Qg-Nd*b(
+`&^$E[!Y}@{UySw:Pt7Mq4Jn[ooooooooooooooooooooooooooooooooooo
+oooooooQ?o*o+oQ9o)o$(o`o8o!oRoQ9o%olLo`olLoZFo+oXoQBoQ6o0o.o
+1oZ<o5o`o>o$o]>oQ@o!'oo
+# article 3, fragment 1
+DCBA@?>=~|4Xy1Uv.RsPq)Mn&Jk#G!E}CdAbx>v<t:[q7Xn4l2Si/Pf,Mcb(
+I_%F#DZ~X|?UySw:Pt7rLpJnHlFjDh+AeRoooooooooooooooooooooooooo
+ooooooo\EoQ@olLo`oQ@ooMoQ@o!o5o`oZFo!o0o]>oQ@oXolLoZFoQ6PolL
+o`oZFo!oQ9o)o]>o`o?o#o!o0o.oTDoo
+# article 3, fragment 2
+DCBA@?>=~|4Xy1Uv.-Qr*No'KlI#G!E}C{Abx>_u;\9q7Xn4Ukj0Qg-e+Lb(
+I&G]#D!BX|VzTx;Qu8NrLp3Im0Fj-CBf)?c&a$:^8\}5Y3Wx0TAooooooooo
+ooooooo]>olLoQ6PoQ7oTDo`oGo"oXo$olLo]>o`o6oQ9oQ6PoQBo%o!'o`o
+$.o`oZFo!o0o]>oQ@oXolLoZFoQ6PolLo`oZFo!oQ9o)o]>oo
+# article 3, fragment 3
+DCBA@?>=~|4Xy1Uv.R,P*No'Kl$#G!EfCdz@awv<]s9Zp6Wm3k1Rhg-Nd*Ka
+'H%]#DZY}W{>y<Rv9OsMq4o2HlFjDh+Ae(>bOooooooooooooooooooooooo
+oooooooQ7oQ6oQ7o%oXoT;oQ6Po<o`olIoQ6PolLoQBoZFoRoQ6PoQ7oTDo`
+o9oQ6Po<o`oQ7oQ6o1o`ooMo/o1oQ@o!'oo
+# article 4, fragment 1
+DCBA@?>=~|4Xy1Uv.RsPq)Mn&J$H"F~D|Bz@aw=^t:[q7X5Vlk1Rh.O,d*b(
+I_%F\"C~X|VzTx;vPtNr5Ko2m0FEi,Bf)?c&a$:^!7[5YFoooooooooooooo
+ooooooo\EoQ@olLo`olLoZFo+oXo%o!o0o]>oQ@o]>o`oQ6PolLo`oAo%olK
+oTDo`o<oHo<o`o<o#o$(o`oQ6PoQ7oTDo`olLoZFo+oo
+# article 4, fragment 2
+DCBA@?>=~|4X2V0Tu-Qr*No'KlIj"Fg}C{Ay?`v<]:[q7Xn4U2Si/g-Nd*Ka
+'_%F#[!Y}W{UySw:Pt7MqKo2HlFjDh+f@d>b%;_Loooooooooooooooooooo
+oooooooZFo!o0o]>oQ@o]>o`oQCoQ6o0o.oTDo`oQCooJo`oQCo!oQ6oQ6o)
+o`o8o!oRo!oPolLoZFoRo]>oHo<o`o<o#o!'oo
+# article 4, fragment 3
+DCBA@?>=~|4Xy1U/St,P*No'K%Ij"FgDe{Abx>v<t:[q7o5Vl2Si/P-Nd*b(
+`&^$E[!Y}W{>TxRv9Os6Lp]ooooooooooooooooooooooooooooooooooooo
+ooooooo\=oZFo+oQ7oXoQ9o%olLo`olLoZFo+oXoZ<o+o]>olLo`oQCo%oXo
+4oQ@o*o,oZFo+oTDo!'oo
+# article 5, fragment 1
+DCBA@?>=~|4Xy1U/S-Q+Op(L&J$Hi!E}C{Abx>_<t:[q7X5Vl2Si/P-e+Lb(
+`&G]#[!Y}@VUy<Rv9Os6q4Jn1GkEi,Bf@d>b%;_Loooooooooooooooooooo
+ooooooo\=oZFo+oXo4oQ@o*o,oZFo$o"oTAo`oGo]>o`oQCooJo`o6oQ6o.o
+Q@o!oRoQ6PoQ7oTDo`oQ7oQ6o1oZFo$o"oTAoo
+# article 5, fragment 2
+DCBA@?>=~|4Xy1Uv.Rs+Op(LmJk#GhE}Cdz@x>_u;\9Zp6n4l2Si/Pf,d*Ka
+'H^$\"Z~X|?Uy<wQu8NrLpJnHl/Ei,Bf)d>b%;_"8\Iooooooooooooooooo
+oooooooQ@oQ9o]>oQ@o!'o`o$.o`o;oQ6o0oTDo`oZFo!o0o]>oQ@oXoQBoQ
+6o0o.o1o]>o`oAoQ6o!oRo$olLo]>o`o9oQ@oQ7oo
+# article 5, fragment 3
+DCBA@?>=~|43Wx0Tu-QrOp(Lm%I#GhE}Cdz@x>v<t:[q7Xn4U2Si/g-e+Lb(
+`&G]#noooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooQ6PoQ7oTDo`oQ7oQ6o1o`oAoQ6o!oRo$olLo]>o`ooMo/o*oQBo%o
+!'oo
+# article 6, fragment 1
+DCBA@?>=~|4Xy1U/St,Pq)M'K%I#Gh~}Cdz@x>v<]sr8p6n4l2Sih.Oe+Lba
+'H^$\"CY}@Vz=x;Qu8NrLpJnHlFj-CBf)?c&<`#^!7[|4X2VCooooooooooo
+oooooooS?oQ?oXolLoZFo+oXo%oQ6PoQ9o$oXoQ6PoJo+oXoQ6PoTAoQ6PoZ
+Eo"o]>olLo`olLoZFo+oXo=o@oQ6PolLo$(o`olLoZFo+oo
+# article 6, fragment 2
+DCBA@?>=~|4Xy1Uv.-Qr*NoL&Jk#GhEf|Bcy?`v<]s9Zp6Wm3T1Rh.Oe+c)J
+`&G]#[!Y}@VzTxRvPt7MqKoIm0Fj-Cg*e?c=aNoooooooooooooooooooooo
+oooooooV8oQ@oQ6PolLo`oGo]>o`oQ@oT;oT8olLooJo!'o`oS?oQ?oXolLo
+ZFo+oXolLo%o-oXoT8oNoJolLo]>o`oGo"oo
+# article 6, fragment 3
+DCBA@?>=~|4Xy1Uv.R,P*No'KlIj"Fg}C{Ay?`v<t:r8p6n4Uk1R/g-Nd*b(
+I_%F#DZ~AW{>Tx;QuOsMq4Jn1GkXoooooooooooooooooooooooooooooooo
+ooooooolLoZFoZ<o+o%o$(o`olLoZFo+oXoTAo#o!o0o.oTDo`o?oQ6o%o]>
+o`olIoZEolLoZFoRo$olLo!'oo
+# article 7, fragment 1
+DCBA@?>=~|4Xy1U/S-Qr*No'K%I#G!Ef|Bc@aw=u;\r8Yo5Vlk1Rh.Oe+Lb(
+I&G]#[!Y}@VzTx;v9Os6LpJnHl/Ei,Bf@d>b<`#98\}5Yz2VCooooooooooo
+ooooooonLoZFo!o%ooMoQ@o!oRo$o]>o`olKo.o]>oQ@oQ6PolLoQ@oTDo`o
+Q:o%o%oT8o!o`olLoZFo+oXoQ9oZEo*o%oXoQ6PoQ7oTDoo
+# article 7, fragment 2
+DCBA@?>=~|4Xy1U/S-Q+Op('Kl$Hi!Ef|Bc@aw=^t:r8p6Wm3Tj0Qg-e+Lb(
+I_%]#DZ~AWVz=SwQu8Nr5p3Im0FjDhBf@d>b%;:^!7[|4XEooooooooooooo
+ooooooolLoZFo+oXo"oQ6PoT;oQ@o!'o`o\=oZFo+oXo$.o]>o]>o&ouOoQ@
+oXolLoQ6PoQ:o%o]>o`olLoZFo+oXo=o@oQ6PolLo$(oo
+# article 7, fragment 3
+DCBA@?>=~|43Wx0Tu-QrOp(Lm%I#G!Ef|Bz@x>v<t:[q7X5m3k1i/g-Nd*K(
+I_%F\[!BX|Vz=Sw:u8Nr5KoImGk.DhBf@d>b<`#9]~6ZGooooooooooooooo
+oooooooQ6PoQ7oTDo`olLoZFo+oXoTAo#o!o0o.oTDo`oGo*oXo$olLo`olL
+oQ6PoQ:o%o]>o`olLoZFo+oXoTAo#o!o0o.oTDo!'oo
+# article 8, fragment 1
+DCBA@?>=~|4Xy1U/S-Qr*No'Kl$H"Fg}CdAbxw=u;s9q7o5Vl2Si/Pf,d*Ka
+'H%F\[!BX|?Uy<w:Pt7MqKoIm0FjDh+A@d'=a$:^8\}5YFoooooooooooooo
+ooooooo\=oZFo+oXoTDoQ6oQ6o!o]>o`oQ6PoJo+oXo!oT8oQ@oQ7o%oTDo`
+oQ6PoQ7oTDo`olLoZFo+oXoZ<o+oQ6PoTDoZEo"oTAoo
+# article 8, fragment 2
+DCBA@?>=~|4Xy1UvSt,Pq)Mn&J$H"Fg}CdAbx>_u;\rq7Xn4U2Si/Pfe+c)J
+'_%]#DZY}@Vz=x;QuOsMqKoIm0Fj-CBf)?c&<`#9]7[|Yz2V0TAooooooooo
+oooooooZEo]>o`oQColKoZ<o"o1o!'o`onLoZFoQ6PolLo`olIoQ6PoHo`o>
+o+oQ6PoTDo`oZFo+o!o+oXoQBoQ6PoQ7oQ7oQ6o1o`oQCo%oo
+# article 8, fragment 3
+DCBA@?>=~|4X2Vw/.Rs+OpMn&%Ij"Fg}|Bcy?w=u;\r8Yo5V3Tji/Pf,Mc)J
+`&G]#[!BX|?Uyfoooooooooooooooooooooooooooooooooooooooooooooo
+oooooooZ<o+oQ6PoTDo`oQ6PoTAoQ6PoZEo"oXoQCooJo`oQ6PoQ7ooJoQCo
+Q6o)ooJo!'oo

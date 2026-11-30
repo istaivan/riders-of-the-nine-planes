@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "pax": "bundle.pax",
+  "members": [
+    {
+      "name": "boundary-run.plt",
+      "arc": "house/boundary-run.plt",
+      "bytes": 4386
+    },
+    {
+      "name": "cadastral-sheet.dxf",
+      "arc": "house/cadastral-sheet.dxf",
+      "bytes": 1333
+    },
+    {
+      "name": "first-survey.mac",
+      "arc": "house/first-survey.mac",
+      "bytes": 4468
+    },
+    {
+      "name": "gate-network.dxf",
+      "arc": "house/gate-network.dxf",
+      "bytes": 27599
+    },
+    {
+      "name": "lith-bramble.tld",
+      "arc": "house/lith-bramble.tld",
+      "bytes": 66064
+    },
+    {
+      "name": "lith-brass.qoi",
+      "arc": "house/lith-brass.qoi",
+      "bytes": 54262
+    },
+    {
+      "name": "lith-ice.scr",
+      "arc": "house/lith-ice.scr",
+      "bytes": 6912
+    },
+    {
+      "name": "lith-slag.doi",
+      "arc": "house/lith-slag.doi",
+      "bytes": 44271
+    },
+    {
+      "name": "lith-void.doi",
+      "arc": "house/lith-void.doi",
+      "bytes": 16311
+    },
+    {
+      "name": "march-geometry.dxf",
+      "arc": "house/march-geometry.dxf",
+      "bytes": 685
+    },
+    {
+      "name": "node-shrine.mdl",
+      "arc": "house/node-shrine.mdl",
+      "bytes": 4388
+    },
+    {
+      "name": "parcel-card.pcx",
+      "arc": "house/parcel-card.pcx",
+      "bytes": 4268
+    },
+    {
+      "name": "relief-caverns.stl",
+      "arc": "house/relief-caverns.stl",
+      "bytes": 732483
+    },
+    {
+      "name": "relief-steppe.stl",
+      "arc": "house/relief-steppe.stl",
+      "bytes": 732483
+    },
+    {
+      "name": "shells.doi",
+      "arc": "house/shells.doi",
+      "bytes": 9778
+    },
+    {
+      "name": "surface-verdant.wal",
+      "arc": "house/surface-verdant.wal",
+      "bytes": 21860
+    },
+    {
+      "name": "terrain-ledger.tld",
+      "arc": "house/terrain-ledger.tld",
+      "bytes": 1808
+    },
+    {
+      "name": "tithe.ndc",
+      "arc": "house/tithe.ndc",
+      "bytes": 575
+    },
+    {
+      "name": "twentyseven.ndc",
+      "arc": "house/twentyseven.ndc",
+      "bytes": 10393
+    },
+    {
+      "name": "vault-plan.map",
+      "arc": "house/vault-plan.map",
+      "bytes": 420
+    },
+    {
+      "name": "watertable.ndc",
+      "arc": "house/watertable.ndc",
+      "bytes": 2324
+    },
+    {
+      "name": "weather.ndc",
+      "arc": "house/weather.ndc",
+      "bytes": 4630
+    }
+  ]
+}

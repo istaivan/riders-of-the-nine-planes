@@ -1,0 +1,20 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.8",
+	"Category": "",
+	"Description": "Rider of the Nine Planes — native dual path. The browser client under ../live is the ship; this module is the same design language at native fidelity, sharing one rules kernel (Private/rider_kernel.c).",
+	"Modules": [
+		{
+			"Name": "RiderNinePlanes",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "ModelingToolsEditorMode",
+			"Enabled": true,
+			"TargetAllowList": [ "Editor" ]
+		}
+	]
+}

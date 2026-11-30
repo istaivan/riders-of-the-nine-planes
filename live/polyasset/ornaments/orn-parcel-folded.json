@@ -1,0 +1,24 @@
+{
+  "event": "parcel-folded",
+  "archetype": "pulse",
+  "blurb": "tight rhythmic quote \u2014 graze / hit",
+  "source_track": "bgm14.mp3",
+  "quoted_at": 184.68,
+  "quoted_notes": [
+    "G3",
+    "A2",
+    "F2",
+    "A#3"
+  ],
+  "quoted_hz": [
+    193.8,
+    107.7,
+    86.1,
+    236.9
+  ],
+  "salience": 0.918,
+  "seconds": 0.34,
+  "seed": 7,
+  "derived": true,
+  "excerpt": false
+}

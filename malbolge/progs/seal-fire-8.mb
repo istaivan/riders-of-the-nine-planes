@@ -1,0 +1,40 @@
+# The Ember Wastes, stanchion 8 of nine.
+# 7 fragments. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# fragment 1
+DCBA@?>=~|4Xy1UvSt,P*No'KlIj"Fg}C{Ay?`=^t:r8Yo5m3T1Rh.f,d*b(
+I&G]#[!BX|VzTxRv9OsMqKo2HlFj-h+Ae(>bOooooooooooooooooooooooo
+ooooooo$4oS9o`oS:o!o\=o`o!/o\<o!o2o`oqMo2o\<o!o`o$4o$o"o"o`o
+S@o(oS6o(o?o#o\=o+o(oS6o(o`oS?oV8oo
+# fragment 2
+DCBA@?>=~|4X2V0Tu-Q+Op(L&JkHi!Ef|Bc@aw=^t:[q7X5Vl2j0h.Oe+L)J
+`&^$E[!BX|?z=Sw:Pt7r5KoIm0FjWooooooooooooooooooooooooooooooo
+oooooooS:o!o1oS@o(oS6o(o`o\=oS9o`oV;o\<o\=o`o\=o+o(o_Go`o\=o
++o$.o\=o`oS?oV8o`oS:o!o\=oo
+# fragment 3
+DCBA@?>=~|4Xy1U/S-Qr*N(Lm%IjGh~De{Abx>_u;\r8p6n4Uk1Rh.O,Mc)J
+`&^$E[!B}@Vz=x;Qu8Nr5KoIm0FjDhBf)?c&<`#9]~6Z4XEooooooooooooo
+ooooooo$.o\Eo!o(o$.o"oqMo`oV8oS9o_Go$3o\=o+o$oS:oVDo`o$3o\Eo
+#o$3ouoV8o`o'5o\EoS9o!oS6o?o#o!-o$.oS6oS6o2oo
+# fragment 4
+DCBA@?>=~|4X2V0Tu-QrOp(Lm%IjGh~De{Ay?`v<]s9Z7Xn4l2j0Qg-N+Lb(
+`&G$E[!Y}W{>y<Rv9Os6Lp3Im0Fj-h+Ae(>b<`#9]7[Hoooooooooooooooo
+ooooooo\=o+o(o_Go`oS9oS6o`o\Eo$3o"o_>o$3o`o\=o+o(o_Go`oS9o"o
+`o\=o+o(o`oVDo\Eo$.oV8oV8o`onLoS@o(oS6o(oo
+# fragment 5
+DCBA@?>=~|4X2V0Tu-QrOp(Lm%Ij"FgDe{Ay?`=^t:[q7o5Vl2S0Qg-Nd*Ka
+'H%F\"CY}@Vz=Sw:Pt7MqKo2Hl/j-Cg*@d'b%;_"8\}5Yz2VCooooooooooo
+ooooooo\=o+o(oqMo`o!-o$.oS:o`o!/o!o`oV8o$3o$oS:o`o$.oS:o$4o`
+o!-oS9o\<oS:o\=o$3o%o!'o`onLo$3o`oS@o$.o_>o$3oo
+# fragment 6
+DCBA@?>=~|4Xy1Uv.Rs+Op(LmJk#G!Ef|Bcy?`=^t:r8Yo5m3Tj0Qg-N+Lb(
+`&^$E[!B}@VzTxRv9Os6q4JnHl/Ei,Bf)?c&<`Mooooooooooooooooooooo
+ooooooo'5oS9o\<oS:o$4o`o\=o+o$.o\=o`oS6o$o$4o$oS6oV8o`o!/o!o
+"oS6o`o\=o+o$oV8o`o!/o!o\=o\=o$3oS6oo
+# fragment 7
+DCBA@?>=~|4X2Vw/St,PqNo'K%I#Gh~DeBcy?`v<t:[q7o5Vl2S0Qg-Nd*b(
+sooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+ooooooo\=o+o$.oS:o`o\=o+o(oqMo`o$3onKo2o$3o#o\=o`o\=oS9o?oo

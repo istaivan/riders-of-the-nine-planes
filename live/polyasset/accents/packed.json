@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "pax": "bundle.pax",
+  "members": [
+    {
+      "name": "mount-dread-runeetch.webp",
+      "arc": "house/mount-dread-runeetch.webp",
+      "bytes": 7708
+    },
+    {
+      "name": "mount-nightmare-shadowfray.webp",
+      "arc": "house/mount-nightmare-shadowfray.webp",
+      "bytes": 36550
+    },
+    {
+      "name": "mount-pegasus-rimlight.webp",
+      "arc": "house/mount-pegasus-rimlight.webp",
+      "bytes": 30810
+    },
+    {
+      "name": "prop-portal-runeetch.webp",
+      "arc": "house/prop-portal-runeetch.webp",
+      "bytes": 9546
+    },
+    {
+      "name": "ui-panel-frame-9patch.webp",
+      "arc": "house/ui-panel-frame-9patch.webp",
+      "bytes": 1090
+    }
+  ]
+}

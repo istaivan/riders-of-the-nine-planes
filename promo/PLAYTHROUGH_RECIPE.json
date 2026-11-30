@@ -1,0 +1,46 @@
+{
+  "schema": "dps-playthrough-recipe/v1",
+  "game": "Riders of the Nine Planes",
+  "slug": "RidersOfTheNinePlanes",
+  "versionLastRecorded": "12.50",
+  "updatedAt": "2026-11-22",
+  "engine": "Hybrid CP437 2D Canvas + Three.js 3D Depth/Battlefield Layer (1280x720)",
+  "genre": "topdown_rpg",
+  "recorderScript": "tools/record_take.mjs",
+  "dryVerifyCommand": "DRY=1 node tools/record_take.mjs",
+  "reusedHarnesses": [
+    "recorder: tools/steam_trailer.mjs (old 62s trailer — superseded by 300s v12.50 tools/record_take.mjs)",
+    "tools/v1250_harness.mjs",
+    "tools/v1249_harness.mjs",
+    "tools/v1248_harness.mjs",
+    "tools/v1247_harness.mjs"
+  ],
+  "hooks": {
+    "indexHtml": "live/index.html",
+    "windowGlobals": ["__game", "RiderMusic", "RIDERGAME", "MUSIC_DATABASE"],
+    "hasProbeFlag": true,
+    "hasMusicManager": true,
+    "musicHudIds": ["music-hud", "track-title", "music-album"],
+    "hasRunSeed": true
+  },
+  "splashExplanations": {
+    "sourceRole": "SECONDARY AUTHORITATIVE SOURCE (in-game splash screen explanations)",
+    "files": ["live/src/screens.js"],
+    "keyRulesExtracted": [
+      "Keep the SAME heading to build SPEED (momentum) — stationary riders take DOUBLE damage.",
+      "Press 1-6 to cast: spending speed charges forward trampling the lane; near-misses GRAZE for big score.",
+      "A WARDEN stands on each stanchion: braced it shrugs off standing blows; only a CHARGE at speed opens it.",
+      "Interplanar March: terrain costs travel, roads are cheap, SPACE camps, Unmaking eats the west.",
+      "Four roads to the vacant Seat: ELECTION, CONQUEST, ACCLAMATION, PRECEDENT."
+    ]
+  },
+  "doctrine": {
+    "purposefulWinningPlay": "Straight-line momentum-corridor gallop + charge-cast spells, retinue archer volleys + Unexpected Friend + Duskbreach, overland March & walled town progression, massive 3D Total War battles (Flying Dragons, Caster Tactics reticles, Plane-Physics Siege, Dawnbreach/Duskbreach 3D portals, steep beast warbands + unit hover beam-font), v12.50 THE BILL + live Wager of Battle, Dominion/Succession, and Emperor Coronation.",
+    "waypointModel": "Seminal 15-waypoint partway-through progression model (300.0 s exact — 5x more extensive than the old 62s Steamworks trailer!).",
+    "musicDisplayVisible": "ALWAYS keep bottom #music-hud visible (NEVER display:none like old steam_trailer.mjs!) & synced 1:1 to RiderMusic.play(trackId) across 10 Douglas P. Stoothoff tracks.",
+    "versionInVideoFilespec": "RidersOfTheNinePlanes_Gameplay v12.50[ take N] - Y8 Itch GameJolt 1280 x 720.mp4 & ... - Y8 960 x 720.mp4"
+  },
+  "presets": {
+    "full_5min_300s": { "totalSecs": 300.0, "audioKbps": 128, "targetVideoKbps": 992, "estimatedMB": 40.05 }
+  }
+}

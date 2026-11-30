@@ -1,0 +1,14 @@
+"appbuild"
+{
+	"appid" "0"
+	"desc" "Riders of the Nine Planes OST — fill soundtrack appid before steamcmd"
+	"buildoutput" "..\output\soundtrack\"
+	"contentroot" "content\"
+	"setlive" ""
+	"preview" "0"
+	"local"	""
+	"depots"
+	{
+		"0" "depot_build_mp3.vdf"
+	}
+}

@@ -1,0 +1,24 @@
+{
+  "event": "parcel-threat",
+  "archetype": "toll",
+  "blurb": "low decaying quote \u2014 death / descent",
+  "source_track": "bgm03.mp3",
+  "quoted_at": 43.4,
+  "quoted_notes": [
+    "A#2",
+    "F#2",
+    "C#2",
+    "E3"
+  ],
+  "quoted_hz": [
+    117.2,
+    93.8,
+    70.3,
+    164.1
+  ],
+  "salience": 0.629,
+  "seconds": 1.6,
+  "seed": 7,
+  "derived": true,
+  "excerpt": false
+}

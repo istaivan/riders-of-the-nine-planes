@@ -1,0 +1,41 @@
+# The wrights plan, theodosian: 4 rows from row 14.
+# 7 programs. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# caption, fragment 1
+DCBA@?>=~|4Xy1Uv.-Qr*N(L&J$H"Fg}|Bc@aw=^t:r8p6Wm3k1i/Pf,Mcb(
+I_%F\"C~AW{>TSw:PtNr5Ko2m0FEiCg*e(>b%;_9]Joooooooooooooooooo
+oooooooV;oQ9oQ6PoQ7oXo!o$oXoQ6Po`olLoZ<o$o#oQ9o%oXoQ9oQ6PoQ7
+oTDo`olIoQ6PoQ9o!o$(o`oQ6PoHo`olLoZFo+oo
+# caption, fragment 2
+DCBA@?>=~|4X2V0T.Rs+Op(Lm%IjG!Ef|Bz@aw=u;s9Zp6Wm3T1Rh.Oe+c)J
+`&G]#[!BX|Vz=Sw:uOs6LKo2Hl/EiCg*@d'=aNoooooooooooooooooooooo
+ooooooolIo3o$o,oZFolLo]>o`oBoZ<o+olIojo$olLo!6o`oQ7oQ6o!olLo
+ZFoRolKo/o$(o`o?oQ6PolLoQ@oXoS@o$(oo
+# caption, fragment 3
+DCBA@?>=~|4X2V0Tu-Q+Op(LmJk#G!EfCdz@x>v<]s9Z7Xn4Uk1R/g-Nd*Ka
+'H^$E[!Y}@Vz=Swdoooooooooooooooooooooooooooooooooooooooooooo
+ooooooolLo-o.oQ@o!o]>o`oS9oDo`oQ:o%o%oT8o`o!0o$(o`oBoZEolLoQ
+BoZFoRo'#o!'oo
+# row 14
+DCBA@?>=~|YzWxUv.R,PqNoLmJk#G!E}CdAb?`=^t:r8Y6Wm3k1Rh.f,M*K(
+I&G$E[!Y}@{>y<w:PtNr5p3n1l/EiCgAeRoooooooooooooooooooooooooo
+ooooooo`oioioS9o!oioioioS9o!o!oioioioS9o!oioS@o%oS9o!oioioio
+ioS9o!oioioioS9o!oioio`oS9o!o!oo
+# row 15
+DCBA@?>=~|YzWxUv.R,PqNoLmJk#G!E}CdAb?`=^t:r8Y6Wm3k1Rh.f,M*K(
+I&G$E[!Y}@{>y<w:PtNr5p3n1l/EiCgAeRoooooooooooooooooooooooooo
+ooooooo`o`o`oS9o!o`o`o`oS9o!o!o`o`o`oS9o!o`oS@o%oS9o!o`o`o`o
+`oS9o!o`o`o`oS9o!o`o`o`oS9o!o!oo
+# row 16
+DCBA@?>=~|Yz2VwTuRsPqNo'K%IjGhEfCdz@x>_<]:[8Y6Wm3k1R/P-N+Lb(
+`&G$E"C~AW{Uy<w:u8s6q4JnHl/j-h+fSooooooooooooooooooooooooooo
+ooooooo`oS9oioioioioS9o!oioioioS9o!oioioioioS@o%oioioioS9o!o
+ioioioS9o!oioioioioS9o!o`o`o`oo
+# row 17
+DCBA@?>=~|Y3W1U/S-Q+O)M'K%I#G!E}C{Ay?w=u;s9q7o5m3k1i/g-e+c)a
+'_%]#[!Y}W{UySwQu8s6q4o2mZoooooooooooooooooooooooooooooooooo
+ooooooo`o!o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6
+o6o6o6o6o6o6o6o`o`o`o`oo

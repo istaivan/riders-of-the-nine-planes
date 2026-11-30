@@ -1,0 +1,667 @@
+{
+ "mark": "V1207_MODELS",
+ "written": "2026-11-13 11:56",
+ "dir": "./polyasset/models/",
+ "models": {
+  "beast": {
+   "file": "beast.glb",
+   "height": 1.6,
+   "name": "a beast",
+   "bytes": 1583788,
+   "triangles": 9391,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-12"
+  },
+  "beastman": {
+   "file": "beastman.glb",
+   "height": 1.7,
+   "name": "a beastman",
+   "bytes": 1300476,
+   "triangles": 9764,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-12"
+  },
+  "boggart": {
+   "file": "boggart.glb",
+   "height": 1.1,
+   "name": "a boggart",
+   "bytes": 1494648,
+   "triangles": 7934,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-12"
+  },
+  "bugbear": {
+   "file": "bugbear.glb",
+   "height": 1.8,
+   "name": "a bugbear",
+   "bytes": 884532,
+   "triangles": 9992,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-12"
+  },
+  "cinder": {
+   "file": "cinder.glb",
+   "height": 1.4,
+   "name": "a cinderling",
+   "bytes": 1157608,
+   "triangles": 6148,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-12"
+  },
+  "civil-farmhouse": {
+   "file": "civil-farmhouse.glb",
+   "height": 4.5,
+   "name": "a Reach farmhouse",
+   "bytes": 4484656,
+   "triangles": 6655,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "civil-granary": {
+   "file": "civil-granary.glb",
+   "height": 4.0,
+   "name": "a stilt granary",
+   "bytes": 4431416,
+   "triangles": 5169,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "civil-shrine": {
+   "file": "civil-shrine.glb",
+   "height": 2.0,
+   "name": "a wayside writ-shrine",
+   "bytes": 4169812,
+   "triangles": 4612,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "civil-townring": {
+   "file": "civil-townring.glb",
+   "height": 4.0,
+   "name": "a town ring of nine stones",
+   "bytes": 4607100,
+   "triangles": 4126,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "civil-watermill": {
+   "file": "civil-watermill.glb",
+   "height": 5.0,
+   "name": "a leat watermill",
+   "bytes": 4708208,
+   "triangles": 5537,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "civil-windmill": {
+   "file": "civil-windmill.glb",
+   "height": 7.0,
+   "name": "an essence windmill",
+   "bytes": 4685524,
+   "triangles": 6334,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "clerk": {
+   "file": "clerk.glb",
+   "height": 1.6,
+   "name": "a clerk of the Bureau",
+   "bytes": 1327852,
+   "triangles": 7547,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-12"
+  },
+  "construct": {
+   "file": "construct.glb",
+   "height": 2.6,
+   "name": "a construct",
+   "bytes": 1528380,
+   "triangles": 8095,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-12"
+  },
+  "core-bestial-lunge": {
+   "file": "core-bestial-lunge.glb",
+   "height": 2.0,
+   "name": "gesture core: bestial lunge",
+   "bytes": 2673068,
+   "triangles": 2583,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "core-blob-surge": {
+   "file": "core-blob-surge.glb",
+   "height": 2.0,
+   "name": "gesture core: amorphous surge",
+   "bytes": 4940888,
+   "triangles": 3768,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "core-brute-slam": {
+   "file": "core-brute-slam.glb",
+   "height": 3.0,
+   "name": "gesture core: brute club slam",
+   "bytes": 2973676,
+   "triangles": 3779,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "core-brute-stomp": {
+   "file": "core-brute-stomp.glb",
+   "height": 2.6,
+   "name": "gesture core: brute stomp",
+   "bytes": 833276,
+   "triangles": 3218,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "core-colossus-lean": {
+   "file": "core-colossus-lean.glb",
+   "height": 4.5,
+   "name": "gesture core: colossal biped lean",
+   "bytes": 2338076,
+   "triangles": 3412,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "core-human-bow": {
+   "file": "core-human-bow.glb",
+   "height": 1.8,
+   "name": "gesture core: human bow draw",
+   "bytes": 1814892,
+   "triangles": 2220,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "core-human-brace": {
+   "file": "core-human-brace.glb",
+   "height": 1.6,
+   "name": "gesture core: human shield brace",
+   "bytes": 1942856,
+   "triangles": 2004,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "core-human-charge": {
+   "file": "core-human-charge.glb",
+   "height": 1.8,
+   "name": "gesture core: human charge",
+   "bytes": 2615240,
+   "triangles": 2531,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "core-human-fall": {
+   "file": "core-human-fall.glb",
+   "height": 1.8,
+   "name": "gesture core: human fall",
+   "bytes": 898748,
+   "triangles": 2092,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "core-human-poleaxe": {
+   "file": "core-human-poleaxe.glb",
+   "height": 2.2,
+   "name": "gesture core: human poleaxe swing",
+   "bytes": 2328224,
+   "triangles": 1962,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "core-human-sword": {
+   "file": "core-human-sword.glb",
+   "height": 1.8,
+   "name": "gesture core: human sword swing",
+   "bytes": 2926884,
+   "triangles": 2547,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "core-human-throw": {
+   "file": "core-human-throw.glb",
+   "height": 1.9,
+   "name": "gesture core: human spear throw",
+   "bytes": 2647084,
+   "triangles": 2120,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "core-human-walk": {
+   "file": "core-human-walk.glb",
+   "height": 1.8,
+   "name": "gesture core: human walk",
+   "bytes": 2369372,
+   "triangles": 2728,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "core-quad-crouch": {
+   "file": "core-quad-crouch.glb",
+   "height": 1.6,
+   "name": "gesture core: quadruped crouch",
+   "bytes": 2631320,
+   "triangles": 3399,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "core-quad-pounce": {
+   "file": "core-quad-pounce.glb",
+   "height": 2.2,
+   "name": "gesture core: quadruped pounce",
+   "bytes": 3222784,
+   "triangles": 2134,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "core-serpent-coil": {
+   "file": "core-serpent-coil.glb",
+   "height": 2.4,
+   "name": "gesture core: serpent coil",
+   "bytes": 3395288,
+   "triangles": 4264,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "core-serpent-strike": {
+   "file": "core-serpent-strike.glb",
+   "height": 4.0,
+   "name": "gesture core: serpent strike",
+   "bytes": 9280396,
+   "triangles": 2590,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "core-slight-scurry": {
+   "file": "core-slight-scurry.glb",
+   "height": 1.2,
+   "name": "gesture core: slight scurry",
+   "bytes": 1802220,
+   "triangles": 3081,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "core-slight-throw": {
+   "file": "core-slight-throw.glb",
+   "height": 1.1,
+   "name": "gesture core: slight dart throw",
+   "bytes": 2168840,
+   "triangles": 2258,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "core-winged-dive": {
+   "file": "core-winged-dive.glb",
+   "height": 2.4,
+   "name": "gesture core: winged dive",
+   "bytes": 2559372,
+   "triangles": 2125,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "gloam": {
+   "file": "gloam.glb",
+   "height": 1.5,
+   "name": "a gloamkin",
+   "bytes": 1161708,
+   "triangles": 7463,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-12"
+  },
+  "gnoll": {
+   "file": "gnoll.glb",
+   "height": 1.6,
+   "name": "a gnoll",
+   "bytes": 1862356,
+   "triangles": 9559,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-12"
+  },
+  "goblin": {
+   "file": "goblin.glb",
+   "height": 1.05,
+   "name": "a goblin",
+   "bytes": 1425784,
+   "triangles": 7879,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-12"
+  },
+  "graveregal": {
+   "file": "graveregal.glb",
+   "height": 6.0,
+   "name": "the Grave-Regal",
+   "bytes": 5843060,
+   "triangles": 8427,
+   "textured": true,
+   "by": "Aura (Fable 5.1), Tripo -> UE5 -> glTF",
+   "when": "2026-11-12"
+  },
+  "hoarlevian": {
+   "file": "hoarlevian.glb",
+   "height": 7.5,
+   "name": "the Hoar-Leviathan",
+   "bytes": 5611184,
+   "triangles": 8576,
+   "textured": true,
+   "by": "Aura (Fable 5.1), Tripo -> UE5 -> glTF",
+   "when": "2026-11-12"
+  },
+  "hobgoblin": {
+   "file": "hobgoblin.glb",
+   "height": 1.6,
+   "name": "a hobgoblin",
+   "bytes": 1798820,
+   "triangles": 9668,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-12"
+  },
+  "jelly": {
+   "file": "jelly.glb",
+   "height": 1.3,
+   "name": "a jelly",
+   "bytes": 1951000,
+   "triangles": 3786,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-12"
+  },
+  "lizard": {
+   "file": "lizard.glb",
+   "height": 1.5,
+   "name": "a lizardfolk",
+   "bytes": 1872384,
+   "triangles": 9626,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-12"
+  },
+  "maulwyrm": {
+   "file": "maulwyrm.glb",
+   "height": 7.0,
+   "name": "the Maulwyrm",
+   "bytes": 6009856,
+   "triangles": 9321,
+   "textured": true,
+   "by": "Aura (Fable 5.1), Tripo -> UE5 -> glTF",
+   "when": "2026-11-12"
+  },
+  "mount-beast": {
+   "file": "mount-beast.glb",
+   "height": 1.8,
+   "name": "a great beast (mount kit: beast)",
+   "bytes": 1080472,
+   "triangles": 9815,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "mount-construct": {
+   "file": "mount-construct.glb",
+   "height": 1.9,
+   "name": "a clockwork dray (mount kit: construct)",
+   "bytes": 1648312,
+   "triangles": 9457,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "mount-drake": {
+   "file": "mount-drake.glb",
+   "height": 1.5,
+   "name": "a saddled drake (mount kit: drake)",
+   "bytes": 1660108,
+   "triangles": 9615,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "mount-drownedgrey": {
+   "file": "mount-drownedgrey.glb",
+   "height": 1.6,
+   "name": "mount-drownedgrey",
+   "bytes": 1527704,
+   "triangles": 9000,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "mount-eldritch": {
+   "file": "mount-eldritch.glb",
+   "height": 1.7,
+   "name": "an eldritch steed (mount kit: eldritch)",
+   "bytes": 1597748,
+   "triangles": 9550,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "mount-horse": {
+   "file": "mount-horse.glb",
+   "height": 1.6,
+   "name": "a courser (mount kit: horse)",
+   "bytes": 1644236,
+   "triangles": 9913,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "mount-kelpie": {
+   "file": "mount-kelpie.glb",
+   "height": 1.6,
+   "name": "mount-kelpie",
+   "bytes": 1675240,
+   "triangles": 9508,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "mount-nightmare": {
+   "file": "mount-nightmare.glb",
+   "height": 1.6,
+   "name": "mount-nightmare",
+   "bytes": 2054752,
+   "triangles": 10090,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "mount-unicorn": {
+   "file": "mount-unicorn.glb",
+   "height": 1.6,
+   "name": "mount-unicorn",
+   "bytes": 1507200,
+   "triangles": 9250,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "mount-winged": {
+   "file": "mount-winged.glb",
+   "height": 1.7,
+   "name": "a winged mount (mount kit: winged)",
+   "bytes": 1264572,
+   "triangles": 8964,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "oculant": {
+   "file": "oculant.glb",
+   "height": 6.0,
+   "name": "the Oculant Tyrant",
+   "bytes": 5700572,
+   "triangles": 8726,
+   "textured": true,
+   "by": "Aura (Fable 5.1), Tripo -> UE5 -> glTF",
+   "when": "2026-11-12"
+  },
+  "ogre": {
+   "file": "ogre.glb",
+   "height": 2.8,
+   "name": "an ogre",
+   "bytes": 4614820,
+   "triangles": 6786,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-12"
+  },
+  "pyrelisk": {
+   "file": "pyrelisk.glb",
+   "height": 5.5,
+   "name": "the Pyrelisk",
+   "bytes": 5498352,
+   "triangles": 7660,
+   "textured": true,
+   "by": "Aura (Fable 5.1), Tripo -> UE5 -> glTF",
+   "when": "2026-11-12"
+  },
+  "rime": {
+   "file": "rime.glb",
+   "height": 1.4,
+   "name": "a rimeling",
+   "bytes": 1818040,
+   "triangles": 5730,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-12"
+  },
+  "sky": {
+   "file": "sky.glb",
+   "height": 1.6,
+   "name": "a skyreaver",
+   "bytes": 1619372,
+   "triangles": 11983,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-12"
+  },
+  "troglodyte": {
+   "file": "troglodyte.glb",
+   "height": 1.5,
+   "name": "a troglodyte",
+   "bytes": 1053656,
+   "triangles": 8028,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-12"
+  },
+  "troop-bow": {
+   "file": "troop-bow.glb",
+   "height": 1.8,
+   "name": "an archer (troop kit, tintable)",
+   "bytes": 3485336,
+   "triangles": 4763,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "troop-foot": {
+   "file": "troop-foot.glb",
+   "height": 1.8,
+   "name": "a footman (troop kit, tintable)",
+   "bytes": 3632956,
+   "triangles": 3646,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "troop-horse": {
+   "file": "troop-horse.glb",
+   "height": 1.6,
+   "name": "a seated rider (troop kit; sits any mount-kit back)",
+   "bytes": 3885888,
+   "triangles": 4485,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-13"
+  },
+  "uncolossus": {
+   "file": "uncolossus.glb",
+   "height": 8.4,
+   "name": "the Un-Colossus",
+   "bytes": 4837136,
+   "triangles": 9780,
+   "textured": true,
+   "by": "Aura (Fable 5.1), Tripo -> UE5 -> glTF",
+   "when": "2026-11-12"
+  },
+  "vine": {
+   "file": "vine.glb",
+   "height": 2.2,
+   "name": "a vine horror",
+   "bytes": 16556184,
+   "triangles": 8710,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-12"
+  },
+  "wisp": {
+   "file": "wisp.glb",
+   "height": 0.9,
+   "name": "a wisp",
+   "bytes": 863976,
+   "triangles": 4052,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-12"
+  },
+  "wolf": {
+   "file": "wolf.glb",
+   "height": 1.15,
+   "name": "a dire wolf",
+   "bytes": 4731024,
+   "triangles": 6139,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-12"
+  },
+  "wraith": {
+   "file": "wraith.glb",
+   "height": 1.9,
+   "name": "a wraith",
+   "bytes": 3294772,
+   "triangles": 3871,
+   "textured": true,
+   "by": "ingest",
+   "when": "2026-11-12"
+  }
+ }
+}

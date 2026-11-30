@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "stem": "register",
+      "kind": "hyper",
+      "plot": "The Register",
+      "why": "rank-4: rider x plane x stricture x outcome. A ledger with four axes cannot be a page, so the Guild keeps it as a cube.",
+      "house": "register.ndc",
+      "twin": "register.png",
+      "house_bytes": 10393,
+      "twin_bytes": 447,
+      "motive": "both",
+      "files": [
+        "register.ndc",
+        "register.png"
+      ]
+    },
+    {
+      "stem": "greatgame",
+      "kind": "olap",
+      "plot": "The Great Game",
+      "why": "plane x family x measure. The lords are running a 4X across twenty-seven planes; this is that board, filed.",
+      "house": "greatgame.ndc",
+      "twin": "greatgame.png",
+      "house_bytes": 575,
+      "twin_bytes": 253,
+      "motive": "both",
+      "files": [
+        "greatgame.ndc",
+        "greatgame.png"
+      ]
+    },
+    {
+      "stem": "roster",
+      "kind": "ledger",
+      "plot": "The Mount Roster",
+      "why": "a Tile Ledger: the same stamps over and over, which is what a stable's paperwork actually looks like.",
+      "house": "roster.tld",
+      "twin": "roster.png",
+      "house_bytes": 1552,
+      "twin_bytes": 2787,
+      "motive": "better",
+      "files": [
+        "roster.tld",
+        "roster.png"
+      ]
+    },
+    {
+      "stem": "requisition",
+      "kind": "punchcard",
+      "plot": "The Brass Bureau",
+      "why": "a requisition, holed. The Bureau does not accept prose.",
+      "house": "requisition.pcx",
+      "twin": "requisition.png",
+      "house_bytes": 4556,
+      "twin_bytes": 468,
+      "motive": "brag",
+      "files": [
+        "requisition.pcx",
+        "requisition.png"
+      ]
+    },
+    {
+      "stem": "almanac",
+      "kind": "mac",
+      "plot": "The Almanac",
+      "why": "1-bit MacPaint. The oldest records in the archive look like the oldest records anywhere.",
+      "house": "almanac.mac",
+      "twin": "almanac.png",
+      "house_bytes": 4471,
+      "twin_bytes": 5716,
+      "motive": "both",
+      "files": [
+        "almanac.mac",
+        "almanac.png"
+      ]
+    },
+    {
+      "stem": "arms",
+      "kind": "plate",
+      "plot": "Heraldry",
+      "why": "DXF R12. The Guild grants arms and files them as a PLATE \u2014 vectors, because arms must scale from a seal to a banner.",
+      "house": "arms.dxf",
+      "twin": "arms.png",
+      "house_bytes": 1346,
+      "twin_bytes": 1972,
+      "motive": "better",
+      "files": [
+        "arms.dxf",
+        "arms.png"
+      ]
+    },
+    {
+      "stem": "survey",
+      "kind": "plotter",
+      "plot": "The March",
+      "why": "HP-GL. A pen survey of the road, drawn by a machine that only knows pen-up and pen-down.",
+      "house": "survey.plt",
+      "twin": "survey.png",
+      "house_bytes": 4386,
+      "twin_bytes": 2901,
+      "motive": "both",
+      "files": [
+        "survey.plt",
+        "survey.png"
+      ]
+    },
+    {
+      "stem": "moongate",
+      "kind": "hopf",
+      "plot": "Moongates",
+      "why": "the Hopf fibration: every pair of fibres is LINKED and none of them touch. Two moons agreeing, exactly.",
+      "house": "moongate.dxf",
+      "twin": "moongate.png",
+      "house_bytes": 27581,
+      "twin_bytes": 3225,
+      "motive": "both",
+      "files": [
+        "moongate.dxf",
+        "moongate.png"
+      ]
+    },
+    {
+      "stem": "unmaking",
+      "kind": "lorenz",
+      "plot": "The Unmaking",
+      "why": "the Lorenz attractor: a system that never repeats and never leaves. That is the shape of the thing eating the planes.",
+      "house": "unmaking.dxf",
+      "twin": "unmaking.png",
+      "house_bytes": 109174,
+      "twin_bytes": 3111,
+      "motive": "both",
+      "files": [
+        "unmaking.dxf",
+        "unmaking.png"
+      ]
+    },
+    {
+      "stem": "leyrift",
+      "kind": "quat",
+      "plot": "Leyrifts",
+      "why": "a quaternion Julia slice. Unsanctioned, unstable, and the boundary is where it hurts.",
+      "house": "leyrift.doi",
+      "twin": "leyrift.png",
+      "house_bytes": 5968,
+      "twin_bytes": 5033,
+      "motive": "brag",
+      "files": [
+        "leyrift.doi",
+        "leyrift.png"
+      ]
+    },
+    {
+      "stem": "chronicle",
+      "kind": "hilbert",
+      "plot": "The Chronicle",
+      "why": "a Hilbert curve: ONE line that reaches every cell without crossing itself. A saga with a spine.",
+      "house": "chronicle.plt",
+      "twin": "chronicle.png",
+      "house_bytes": 12116,
+      "twin_bytes": 1701,
+      "motive": "both",
+      "files": [
+        "chronicle.plt",
+        "chronicle.png"
+      ]
+    },
+    {
+      "stem": "seal",
+      "kind": "zeta",
+      "plot": "The Seal",
+      "why": "|eta(1/2 + it)| down the critical line. A boundary that holds because of where its zeros sit.",
+      "house": "seal.ndc",
+      "twin": "seal.png",
+      "house_bytes": 2324,
+      "twin_bytes": 1226,
+      "motive": "both",
+      "files": [
+        "seal.ndc",
+        "seal.png",
+        "seal.wav"
+      ]
+    },
+    {
+      "stem": "ninepoints",
+      "kind": "poincare",
+      "plot": "The Nine Points",
+      "why": "Poincare-disk geodesics. Nine points on a hyperbolic plane are further apart than nine points have any right to be.",
+      "house": "ninepoints.dxf",
+      "twin": "ninepoints.png",
+      "house_bytes": 768,
+      "twin_bytes": 2149,
+      "motive": "better",
+      "files": [
+        "ninepoints.dxf",
+        "ninepoints.png"
+      ]
+    },
+    {
+      "stem": "lattice",
+      "kind": "ulam",
+      "plot": "The Lattice",
+      "why": "the Ulam spiral. The primes fall on diagonals nobody ordered, which is the Guild's whole complaint about the planes.",
+      "house": "lattice.doi",
+      "twin": "lattice.png",
+      "house_bytes": 6414,
+      "twin_bytes": 3386,
+      "motive": "brag",
+      "files": [
+        "lattice.doi",
+        "lattice.png"
+      ]
+    },
+    {
+      "stem": "arcana",
+      "kind": "logistic",
+      "plot": "The Arcana Triangle",
+      "why": "the logistic bifurcation. One rule, doubling into three, then into chaos.",
+      "house": "arcana.doi",
+      "twin": "arcana.png",
+      "house_bytes": 4289,
+      "twin_bytes": 2341,
+      "motive": "brag",
+      "files": [
+        "arcana.doi",
+        "arcana.png"
+      ]
+    },
+    {
+      "stem": "planes",
+      "kind": "harmonic",
+      "plot": "The Nine Planes",
+      "why": "a real spherical harmonic. The planes are shells, and shells have modes.",
+      "house": "planes.doi",
+      "twin": "planes.png",
+      "house_bytes": 9778,
+      "twin_bytes": 4173,
+      "motive": "brag",
+      "files": [
+        "planes.doi",
+        "planes.png"
+      ]
+    },
+    {
+      "stem": "weave",
+      "kind": "clifford",
+      "plot": "The Weave",
+      "why": "a Clifford attractor. Dense where the world is thin.",
+      "house": "weave.doi",
+      "twin": "weave.png",
+      "house_bytes": 15544,
+      "twin_bytes": 16264,
+      "motive": "brag",
+      "files": [
+        "weave.doi",
+        "weave.png"
+      ]
+    },
+    {
+      "stem": "fodder",
+      "kind": "phyllotaxis",
+      "plot": "The Feed Tables",
+      "why": "Vogel packing at the golden angle. How a sack is packed is not a metaphor here, it is the actual problem.",
+      "house": "fodder.doi",
+      "twin": "fodder.png",
+      "house_bytes": 2871,
+      "twin_bytes": 2621,
+      "motive": "brag",
+      "files": [
+        "fodder.doi",
+        "fodder.png"
+      ]
+    },
+    {
+      "stem": "goetica",
+      "kind": "spectre",
+      "plot": "Ars Goetica",
+      "why": "time x frequency. Seventy-two demons march in order and the order is the point.",
+      "house": "goetica.ndc",
+      "twin": "goetica.png",
+      "house_bytes": 4630,
+      "twin_bytes": 1860,
+      "motive": "both",
+      "files": [
+        "goetica.ndc",
+        "goetica.png",
+        "goetica.wav"
+      ]
+    },
+    {
+      "stem": "warden-hull",
+      "kind": "qmap",
+      "plot": "Wardens",
+      "why": "brush geometry. A warden is building-sized, so it is filed the way a building is filed.",
+      "house": "warden-hull.map",
+      "twin": "warden-hull.png",
+      "house_bytes": 420,
+      "twin_bytes": 16243,
+      "motive": "better",
+      "files": [
+        "warden-hull.map",
+        "warden-hull.png"
+      ]
+    },
+    {
+      "stem": "warden-skin",
+      "kind": "wal",
+      "plot": "Warden plating",
+      "why": "a Quake 2 WAL, palette-indexed with its own mip chain. Armour is a texture problem.",
+      "house": "warden-skin.wal",
+      "twin": "warden-skin.png",
+      "house_bytes": 21860,
+      "twin_bytes": 1330,
+      "motive": "brag",
+      "files": [
+        "warden-skin.wal",
+        "warden-skin.png"
+      ]
+    },
+    {
+      "stem": "bestiary",
+      "kind": "rune",
+      "plot": "The Bestiary",
+      "why": "an invented glyph sheet. The recall plates were always glyphs.",
+      "house": "bestiary.doi",
+      "twin": "bestiary.png",
+      "house_bytes": 8024,
+      "twin_bytes": 1270,
+      "motive": "brag",
+      "files": [
+        "bestiary.doi",
+        "bestiary.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,532 @@
+{
+ "game": "riders-of-the-nine-planes",
+ "at": "2026-09-19 18:47",
+ "model": "claude-sonnet-5",
+ "cap_usd": 5.0,
+ "slices": [
+  {
+   "id": "decide:greatgame._agendaFor",
+   "kind": "decide",
+   "file": "live/src/greatgame.js",
+   "fn": "_agendaFor",
+   "line": 472,
+   "excerpt": "  _agendaFor(f) {\n    const tags = chargeTags(f && f.arms);\n    const has = (t) => tags.indexOf(t) >= 0;\n    if (has('war') && this.rng() < 0.55) return AGENDAS.war;\n    if (has('seal') && this.rng() < 0.55) return this.rng() < 0.5 ? AGENDAS.keep : AGENDAS.break;\n    if (has('bureau')) return AGENDAS.study;\n    if (has('horse') && this.rng() < 0.5) return AGENDAS.expand;\n    if ((has('heir') || has('adopted')) && this.rng() < 0.55) {\n      return this.rng() < 0.5 ? AGENDAS.expand : AGENDAS.keep;\n    }\n    return this._pick(AGENDA_LIST);\n  }",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 516,
+   "max_tokens": 400,
+   "worst_usd": 0.01258,
+   "score": 10.0,
+   "notes": [
+    "7 branches",
+    "0 listed options",
+    "6 rolls"
+   ]
+  },
+  {
+   "id": "decide:covet.rivalEcho",
+   "kind": "decide",
+   "file": "live/src/covet.js",
+   "fn": "rivalEcho",
+   "line": 370,
+   "excerpt": "export function rivalEcho(outcome) {\n  if (!outcome) return { power: 0, favour: 0 };\n  switch (outcome.tag) {\n    case 'posse':\n    case 'feud':\n    case 'duel':\n      // Open defiance of one house is a recommendation to its enemies.\n      return { power: 0, favour: 3 };\n    case 'obliged':\n    case 'retained':\n      // Being visibly owned by one house cools every other house on you.\n      return { power: 1, favour: -2 };\n    case 'grace':\n      // Generosity travels further than the house it was shown to.\n      return { power: 0, favour: 2 };\n    case 'bounty':\n      return { power: 1, favour: -1 };\n    default:\n      return { power: 0, favour: 0 };\n  }\n}",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 556,
+   "max_tokens": 400,
+   "worst_usd": 0.01278,
+   "score": 9.15,
+   "notes": [
+    "9 branches",
+    "7 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "decide:address.pickCognomens",
+   "kind": "decide",
+   "file": "live/src/address.js",
+   "fn": "pickCognomens",
+   "line": 131,
+   "excerpt": "export function pickCognomens(bag) {\n  const b = bag || {};\n  const out = [];\n  const add = (id, name) => {\n    if (!name || out.some((c) => c.id === id || c.name === name)) return;\n    if (out.length >= COGNOMEN_CAP) return;\n    out.push({ id, name });\n  };\n\n  const feats = b.feats || [];\n  for (let i = feats.length - 1; i >= 0 && out.length < 2; i--) {\n    const n = featCognomen(feats[i]);\n    if (n) add(`feat-${i}`, n);\n  }\n\n  if ((b.questsKept | 0) >= 2 && (b.questsBroke | 0) === 0) {\n    add('fidei', 'Defender of the Word');\n  } else if ((b.questsKept | 0) >= 1 && (b.questsBroke | 0) === 0) {\n    add('oath', 'Oath-Kept');\n  }\n  if ((b.errandsKept | 0) >= 2) add('errand', 'Errand-Kept');\n  if ((b.questsBroke | 0) >= 2) add('late', 'Date-Passed');\n  else if ((b.errandsBroke | 0) >= 2) add('late-errand', 'the Late');\n\n  if ((b.returnedKit | 0) >= 2) add('restorer', 'the Restorer');\n  else if ((b.returnedKit | 0) >= 1) add('owed', 'who gives back what was owed');\n  if ((b.gifts | 0) >= 3) add('open', 'Open-Handed');\n  if ((b.favourWarm | 0) >= 3) add('owed-halls', 'Well-Owed');\n  else if ((b.favourMax | 0) >= 8) add('friend', 'Friend of the Hall');\n\n  const grazes = b.grazes | 0;\n  const kills = b.kills | 0;\n  if (grazes >= 12 && grazes * 2 >= Math.max(1, kills)) add('grazer', 'the Grazer');\n  if ((b.waited | 0) >= 24 && kills < 8) add('still', 'the Still');\n  if ((b.secrets |\n  \u2026",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 803,
+   "max_tokens": 400,
+   "worst_usd": 0.014015,
+   "score": 8.1,
+   "notes": [
+    "16 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "decide:game.rivalsWork",
+   "kind": "decide",
+   "file": "live/src/game.js",
+   "fn": "rivalsWork",
+   "line": 22597,
+   "excerpt": "  rivalsWork() {\n    if (!this.greatGame || !this.greatGame.lords) return;\n    for (const lord of this.greatGame.lords) {\n      if (!lord || lord.isPlayer) continue;\n      const ceiling = lord.powerHigh != null ? lord.powerHigh : (lord.powerHigh = lord.power | 0);\n      for (const school of householdSchools(lord.id, lord.power)) {\n        const eff = STRATEGIC[school];\n        if (!eff) continue;\n        switch (eff.field) {\n          case 'power':\n            // Never past what the house was; households sustain, they do not\n            // conquer. Growth stays the Great Game's own business.\n            lord.power = Math.min(ceiling + 4, (lord.power | 0) + eff.amount);\n            break;\n          case 'favour':\n            lord.favour = (lord.favour | 0) + eff.amount;\n            break;\n          case 'sight':\n            lord.sees = (lord.sees | 0) + eff.amount;\n            break;\n          case 'reach':\n            lord.marchBonus = (lord.marchBonus | 0) + eff.amount;\n            break;\n          default:\n            break;\n        }\n      }\n    }\n    this.mendRivals();\n  }",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 696,
+   "max_tokens": 400,
+   "worst_usd": 0.01348,
+   "score": 7.65,
+   "notes": [
+    "9 branches",
+    "4 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "decide:game.rivalMeetDispName",
+   "kind": "decide",
+   "file": "live/src/game.js",
+   "fn": "rivalMeetDispName",
+   "line": 7812,
+   "excerpt": "\n  rivalMeetDispName(disp) {\n    switch (disp) {\n      case DISP_CURIOUS: return 'curious';\n      case DISP_COVETOUS: return 'covetous';\n      case DISP_PROUD: return 'proud';\n      case DISP_HOSTILE: return 'hostile';\n      case DISP_AFRAID: return 'afraid';\n      default: return 'indifferent';\n    }\n  }",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 438,
+   "max_tokens": 400,
+   "worst_usd": 0.01219,
+   "score": 7.1,
+   "notes": [
+    "6 branches",
+    "5 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "decide:game.rivalOutsiderTick",
+   "kind": "decide",
+   "file": "live/src/game.js",
+   "fn": "rivalOutsiderTick",
+   "line": 4156,
+   "excerpt": "  rivalOutsiderTick() {\n    const at = this.outsiderAtLarge;\n    if (!at) return;\n    const gg = this.greatGame;\n    if (!gg || !gg.lords) return;\n    const proto = ENEMIES[at.id] || {};\n    // THE RIDE. Each season a house rides, its riders have a chance.\n    const ride = gg.outsiderRide;\n    if (ride) {\n      const lord = gg.lords.find((l) => l.id === ride.houseId);\n      if (lord) {\n        const chance = Math.min(0.45, 0.12 + (lord.power | 0) / 220);\n        if (ROT.RNG.getUniform() < chance) {\n          lord.power = (lord.power | 0) + (proto.rank | 0) * 4;\n          this.pushLog(`${lord.name}'s riders brought down ${proto.name}. `\n            + 'The board saw who stood when it counted.', '#e8c268');\n          if (this.chronicle) {\n            this.chronicle.stamp('outsider', `${lord.name} broke the host first.`);\n          }\n          // It may be standing on this very plane; if it is, it is gone.\n          this.enemies = this.enemies.filter((e) => !e || !e.outside);\n          this.outsiderAtLarge = null;\n          this.outsiderTruce = null;\n          gg.outsiderTruce = null;\n          gg.outsiderRide = null;\n          return;\n        }\n        lord.lastAct = `rides against ${proto.name} again.`;\n      }\n    }\n    // THE DAWDLE. The truce has a term; outlast it and the strongest house\n    // stops pretending the call was ever its cause.\n    const ages = (this.turns | 0) - \n  \u2026",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 802,
+   "max_tokens": 400,
+   "worst_usd": 0.01401,
+   "score": 6.95,
+   "notes": [
+    "7 branches",
+    "0 listed options",
+    "1 rolls"
+   ]
+  },
+  {
+   "id": "decide:game.rivalMeetOptions",
+   "kind": "decide",
+   "file": "live/src/game.js",
+   "fn": "rivalMeetOptions",
+   "line": 7825,
+   "excerpt": "  rivalMeetOptions() {\n    const r = this.rivalMeet;\n    if (!r) return [];\n    switch (r.kind) {\n      case ENC_CLAIM: return [\n        { key: 'y', ans: ANS_YIELD, label: 'Yield: hand it over.' },\n        { key: 'r', ans: ANS_REFUSE, label: 'Refuse: it is yours.' },\n        { key: 'f', ans: ANS_FIGHT, label: 'Fight for it.' },\n        { key: 'i', ans: ANS_IGNORE, label: 'Ride past.' },\n      ];\n      case ENC_CHALLENGE: return [\n        { key: 'f', ans: ANS_FIGHT, label: 'Take the course.' },\n        { key: 'r', ans: ANS_REFUSE, label: 'Decline; yield the road.' },\n        { key: 'i', ans: ANS_IGNORE, label: 'Ride past.' },\n      ];\n      case ENC_HAILED: return [\n        { key: 'g', ans: ANS_GREET, label: 'Greet them.' },\n        { key: 'i', ans: ANS_IGNORE, label: 'Ride past.' },\n      ];\n      case ENC_AMBUSH: return [\n        { key: 'f', ans: ANS_FIGHT, label: 'Meet them.' },\n        { key: 'y', ans: ANS_YIELD, label: 'Yield.' },\n      ];\n      default: return [];\n    }\n  }",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 665,
+   "max_tokens": 400,
+   "worst_usd": 0.013325,
+   "score": 6.6,
+   "notes": [
+    "6 branches",
+    "4 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "decide:game.rivalMeetLine",
+   "kind": "decide",
+   "file": "live/src/game.js",
+   "fn": "rivalMeetLine",
+   "line": 7797,
+   "excerpt": "  rivalMeetLine(enc, read) {\n    const name = rivalMeetName(read);\n    switch (enc.kind) {\n      case ENC_CLAIM:\n        return `${name} eyes what you carry. \\u201cThat is mine, by the way.\\u201d`;\n      case ENC_CHALLENGE:\n        return `${name} wants a course. The ground is flat enough.`;\n      case ENC_HAILED:\n        return `${name} hails you \u2014 and waits to see what the road makes of you.`;\n      case ENC_AMBUSH:\n        return `${name} comes at you, and the road is suddenly not wide enough.`;\n      default:\n        return `${name} sits their mount and watches you.`;\n    }\n  }",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 532,
+   "max_tokens": 400,
+   "worst_usd": 0.01266,
+   "score": 6.25,
+   "notes": [
+    "5 branches",
+    "4 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "decide:game.fileRivals",
+   "kind": "decide",
+   "file": "live/src/game.js",
+   "fn": "fileRivals",
+   "line": 11123,
+   "excerpt": "  fileRivals(planeId) {\n    if (!this.greatGame || !planeId) return 0;\n    const plane = this.registerPlaneOf(planeId);\n    if (plane < 0) return 0;\n    if (!this._filedRivals) this._filedRivals = {};\n    if (this._filedRivals[planeId]) return 0;\n    this._filedRivals[planeId] = true;\n\n    const mine = (this.ascent.holdings || [])\n      .filter((h) => h.planeId === planeId && h.parcelIdx != null);\n    if (!mine.length) return 0;\n\n    let filed = 0;\n    const lords = (this.greatGame.lords || []).filter((l) => {\n      if (l.isPlayer || !l.holdings) return false;\n      for (const r of l.holdings) if (String(r).startsWith(`${planeId}:`)) return true;\n      return false;\n    });\n    for (const lord of lords) {\n      // House 0 is the player. Rivals are numbered from one, and the number\n      // has to survive so `designFor` can be asked about them later.\n      const house = 1 + (this._rivalHouse ? Object.keys(this._rivalHouse).length : 0);\n      if (!this._rivalHouse) this._rivalHouse = {};\n      const rights = SURVEY.bornRights(planeId, lord.name, this.runSeed | 0);\n      const idx = SURVEY.add(plane, house, rights, 4, true);\n      if (idx < 0) break;                       // the plate is full; eight is eight\n      this._rivalHouse[lord.name] = { plane, house, idx };\n      // They touch the ground you hold here. That is what a rival ON a plane\n      // means, and it is what makes y\n  \u2026",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 802,
+   "max_tokens": 400,
+   "worst_usd": 0.01401,
+   "score": 6.0,
+   "notes": [
+    "10 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "decide:game.spawnMarchRivals",
+   "kind": "decide",
+   "file": "live/src/game.js",
+   "fn": "spawnMarchRivals",
+   "line": 3759,
+   "excerpt": "  spawnMarchRivals() {\n    const m = this.march;\n    if (!m) return;\n    const open = this.marchOpenTiles();\n    if (!open.length) return;\n    const seed = (this.runSeed + (m.depth | 0) * 8191 + 4242) >>> 0;\n    let houses = [];\n    if (this.greatGame && typeof this.greatGame.roamers === 'function' && this.regionId) {\n      const here = this.greatGame.roamers().filter((l) => l.holdings.has(this.regionId));\n      houses = here.slice(0, 3).map((l) => ({ id: l.id, name: l.name, arms: l.arms }));\n    }\n    const taken = new Set();\n    for (const f of (this.marchFolk || [])) taken.add(`${f.x},${f.y}`);\n    const free = (x, y) => {\n      if (moveCost(m, x, y) == null) return false;\n      if (objectAt(m, x, y)) return false;\n      if (x === m.x && y === m.y) return false;\n      if (taken.has(`${x},${y}`)) return false;\n      return true;\n    };\n    this._rivalsMade = rivalsBegin(seed, houses, open, m.depth | 0, free);\n    if ((this._rivalsMade | 0) > 0 && this.marchMsg == null) {\n      const n = this._rivalsMade | 0;\n      const how = rivalsBackingName();\n      this.setMarchMsg(`${n} rival rider${n === 1 ? '' : 's'} on the road`\n        + (how === 'wasm' ? ' \u2014 read by the AssemblyScript roster.' : ' \u2014 read by its twin.'),\n        '#d4af37');\n    }\n  }",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 755,
+   "max_tokens": 400,
+   "worst_usd": 0.013775,
+   "score": 6.0,
+   "notes": [
+    "10 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "decide:game.workRetinueIntent",
+   "kind": "decide",
+   "file": "live/src/game.js",
+   "fn": "workRetinueIntent",
+   "line": 24006,
+   "excerpt": "  workRetinueIntent(c, intent, target, power, gate) {\n    const spend = () => {\n      c.workedThisPlane = (c.workedThisPlane | 0) + 1;\n      c.cd = c.cooldown || 4;\n      if (intent.say) this.pushLog(intent.say, c.color || '#9fb0c0');\n    };\n\n    switch (intent.act) {\n      case 'chirurgy': {\n        const amt = Math.min(Math.round(intent.heal * power),\n                             this.player.hpMax - this.player.hp);\n        if (amt <= 0) return false;\n        this.player.hp += amt;\n        c.hp = Math.max(1, c.hp - intent.cost);\n        // THE PERMANENT COST \u2014 Call of Cthulhu's POW, and the only thing in\n        // this game that takes something and does not give it back.\n        if (gate.permanentCost) c.hpMax = Math.max(6, (c.hpMax | 0) - gate.permanentCost);\n        this.spawnFloat(this.player.x, this.player.y, `+${amt}`, '#8fd694');\n        this.spawnFloat(c.x, c.y, `-${intent.cost}`, '#ff8a8a');\n        audio.synth('relic');\n        spend();\n        return true;\n      }\n\n      case 'hedgecraft': {\n        if (!target) return false;\n        // The satchel, rerolled every plane, and he does not choose it.\n        const bag = satchelFor(this.runSeed | 0, this.depth | 0, c.id || c.name);\n        const cantrip = bag[(c.workedThisPlane | 0) % bag.length];\n        const dmg = Math.max(1, Math.round((cantrip.power + (intent.power | 0) / 2) * power));\n        this.damageEnemy(tar\n  \u2026",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 812,
+   "max_tokens": 400,
+   "worst_usd": 0.01406,
+   "score": 5.95,
+   "notes": [
+    "7 branches",
+    "2 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "speak:game.doParley",
+   "kind": "speak",
+   "file": "live/src/game.js",
+   "fn": "doParley",
+   "line": 10134,
+   "excerpt": "  doParley(act) {\n    const pane = this.parley;\n    if (!pane) return;\n    const f = pane.who;\n    switch (act) {\n      case PARLEY_ACT.leave:\n        this.parley = null;\n        this.pushLog('You ride on. They watch you go.', '#7f8a96');\n        return;\n\n      case PARLEY_ACT.take: {\n        this.parley = null;\n        // The hire path is the one `answerFolk` already ran, reused verbatim\n        // rather than copied: one way for somebody to join, and it is tested.\n        this.pendingHire = f;\n        this.answerFolk(true);\n        return;\n      }\n\n      case PARLEY_ACT.ask: {\n        const rung = RUNGS[Math.max(0, Math.min(RUNGS.length - 1, f.rung | 0))];\n        const kit = f.calling ? `They have been ${f.calling}.` : '';\n        const worth = this.wouldHire(f)\n          // v5.15 \u2014 asked of the retinue module when it has loaded. The wage\n          // ladder decides whether somebody rides with you, and it is read\n          // both here and in `parley.js`; one answer, one place.\n          ? `They would ride for ${PG.wageOf(f.rung | 0) ?? wageOf(f)} coin the season.`\n          : 'They are not looking for a place.';\n        this.pushLog(`${f.name}: a ${rung}. ${kit} ${worth}`.replace(/\\s+/g, ' ').trim(),\n                     '#8fd6c8');\n        f.impressed = (f.impressed | 0) + 1;\n        // Asking costs the time, and time on a plane is not nothing.\n        if (this.state === '\n  \u2026",
+   "why": "the code puts words in a mouth; Jev could choose among the house's own lines by situation",
+   "ask": "From this house's own line table, pick the line that fits this situation, or say none fits.",
+   "shape": "{\"lineId\": \"<id or none>\", \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 789,
+   "max_tokens": 400,
+   "worst_usd": 0.013945,
+   "score": 5.8,
+   "notes": [
+    "8 branches",
+    "3 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "speak:heraldry.heraldrySelfCheck",
+   "kind": "speak",
+   "file": "live/src/heraldry.js",
+   "fn": "heraldrySelfCheck",
+   "line": 648,
+   "excerpt": "export function heraldrySelfCheck() {\n  const miss = allChargeNames().filter((n) => !chargeFamily(n));\n  if (miss.length) return 'unpainted: ' + miss.slice(0, 12).join(', ');\n  const noPaint = [...new Set(allChargeNames().map(chargeFamily))]\n    .filter((f) => f && !PAINTED_FAMILIES.has(f));\n  if (noPaint.length) return 'no painter: ' + noPaint.join(', ');\n  if (!ARMORY_BALANCE.balanced) return 'moiety unbalanced';\n\n  const seen = { seme: 0, between: 0, counterchanged: 0, overall: 0, cotised: 0, gemel: 0, fieldOnly: 0 };\n  for (let i = 0; i < 80; i++) {\n    const a = generateArms(benchRng(2000 + i * 13), { fantasyBias: 0.4 });\n    if (!a.blazon || a.blazon.length < 4) return 'empty blazon';\n    if (a.chargeName && !chargeFamily(a.chargeName) && !a.chargeFamily) {\n      return 'orphan charge: ' + a.chargeName;\n    }\n    if (a.seme) {\n      seen.seme++;\n      if (!/sem\u00e9|crusilly|billety|bezanty|goutt\u00e9/.test(a.blazon)) return 'seme not blazoned';\n    }\n    if (a.dressing && !/chap\u00e9|chauss\u00e9|v\u00eatu/.test(a.blazon)) return 'dressing not blazoned';\n    if (a.papelonne && !/papelonn\u00e9/.test(a.blazon)) return 'papelonne not blazoned';\n    if (a.cantonDiff && !/canton/.test(a.blazon)) return 'canton not blazoned';\n    if (a.naissant && !/naissant/.test(a.blazon)) return 'naissant not blazoned';\n    if (a.cotisedPotenty && !/potenty/.test(a.blazon)) return 'potenty cotise not blazoned';\n    \n  \u2026",
+   "why": "the code puts words in a mouth; Jev could choose among the house's own lines by situation",
+   "ask": "From this house's own line table, pick the line that fits this situation, or say none fits.",
+   "shape": "{\"lineId\": \"<id or none>\", \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 792,
+   "max_tokens": 400,
+   "worst_usd": 0.01396,
+   "score": 5.7,
+   "notes": [
+    "12 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "decide:game.campaignSeason",
+   "kind": "decide",
+   "file": "live/src/game.js",
+   "fn": "campaignSeason",
+   "line": 25132,
+   "excerpt": "  campaignSeason() {\n    if (this._restoring) return null;\n    const gg = this.greatGame;\n    if (!gg || !gg.lords || !gg.map || !gg.map.regions) return null;\n    const holderOf = (r) => {\n      if (!r) return null;\n      const byRegion = gg.claimed.get(r.id);\n      if (byRegion) return byRegion;\n      const byRealm = gg.claimed.get(r.realm);\n      if (byRealm) return byRealm;\n      return r.holder || null;\n    };\n    const season = this._season | 0;\n    let planesRan = 0, acted = 0, moved = 0;\n    const lines = [];\n    const homes = PLANES.filter((p) => p.home).slice(0, CAMPAIGN.HOME_PLANES);\n    let playerLost = 0;\n    let saidFacts = false;\n    let playerCampaigned = 0;\n    const order = this.campaignOrder && this.campaignOrder.coin > 0 ? this.campaignOrder : null;\n    for (let pi = 0; pi < homes.length; pi++) {\n      const plane = homes[pi];\n      const regions = [...gg.map.regions.values()].filter((r) => r.plane === plane.id || r.realm === plane.id);\n      if (regions.length < 2) continue;\n      const plan = CAMPAIGN.planPlane(regions, holderOf, gg.lords, this.ascent && this.ascent.power,\n        (r) => this.garrisonOnRegion(r));\n      const playerLocal = plan.houses.indexOf('you');\n      const playerBudget = order ? Math.round(order.coin * 1.5 + (this.ascent.power | 0)) : 0;\n      const out = CAMPAIGN.runPlane(PG, pi, plan, season, playerLocal, playerBudget);\n      if (ou\n  \u2026",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 801,
+   "max_tokens": 400,
+   "worst_usd": 0.014005,
+   "score": 5.65,
+   "notes": [
+    "9 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "decide:game.resolveRivalMeet",
+   "kind": "decide",
+   "file": "live/src/game.js",
+   "fn": "resolveRivalMeet",
+   "line": 7861,
+   "excerpt": "  resolveRivalMeet(ans) {\n    const r = this.rivalMeet;\n    if (!r) return;\n    this.rivalMeet = null;\n    const { i, kind } = r;\n    const read = r.read || {};\n    const name = rivalMeetName(read);\n    const delta = rivalsAnswer(i, kind, ans);\n    if (delta) {\n      this.score = Math.max(0, (this.score | 0) + delta * 10);\n      this.pushLog(delta > 0\n        ? 'The road will tell it your way.'\n        : 'The road will tell it theirs.', delta > 0 ? '#8fd694' : '#7f8a96');\n    }\n    if (kind === ENC_CLAIM && ans === ANS_YIELD) {\n      const arts = this.artifacts || [];\n      if (arts.length) {\n        const gone = arts.shift();\n        this.pushLog(`${name} takes ${gone.name}.`, '#c9a86a');\n      }\n    }\n    // A fight is a course: bind the roster rider into the Lists and open the\n    // real, playable duel. The roster settles the outcome on close.\n    if (ans === ANS_FIGHT) {\n      rivalsEnterLists(i);\n      const L = this.openDuel(this.rivalAsFolk(r), {\n        stake: 2 + Math.max(0, Math.min(8, Math.round((read.standing | 0) / 12))),\n      });\n      if (L) {\n        L.who.rivalIndex = i;\n        this.pushLog(`A course against ${name}, in the open road.`, '#e8c268');\n      }\n      return;\n    }\n    // Closing words per kind, so every answer lands somewhere visible.\n    if (kind === ENC_CLAIM && ans === ANS_REFUSE) {\n      this.pushLog(`${name} will not forget being refused.`, \n  \u2026",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 803,
+   "max_tokens": 400,
+   "worst_usd": 0.014015,
+   "score": 5.65,
+   "notes": [
+    "9 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "decide:game.rivalMayPress",
+   "kind": "decide",
+   "file": "live/src/game.js",
+   "fn": "rivalMayPress",
+   "line": 8766,
+   "excerpt": "  rivalMayPress() {\n    if (!this.greatGame || !this.ascent || this.ascent.emperor) return null;\n    if (!this.successionOpen()) return null;\n    const rivals = this.rivalClaims();\n    if (!rivals.length) return null;\n    const mine = contestedWeight(this.myClaim().scores, this.myCoalition().weight);\n    const best = rivals\n      .map((r) => Object.assign({ w: contestedWeight(r.scores, 0).weight }, r))\n      .sort((a, b) => b.w - a.w)[0];\n    if (!best || !pressable(best.scores)) return null;\n    if (best.w <= mine.weight) return null;\n    // Even then, they hesitate \u2014 a house that presses and is refused is\n    // finished, and they know it. Two turns of leading before they move.\n    best.led = (this._rivalLed && this._rivalLed.id === best.id)\n      ? (this._rivalLed.turns | 0) + 1 : 1;\n    this._rivalLed = { id: best.id, turns: best.led };\n    if (best.led < 3) {\n      this.pushLog(`${best.name} is being spoken of as the next Emperor. `\n        + `They are ahead of you by ${best.w - mine.weight}.`, '#ff8a8a');\n      return null;\n    }\n    // THEY PRESS, AND THEY CARRY IT.\n    this.pushLog(`${best.name} presses their claim, and the Assize hears it. `\n      + 'The Known Multiverse has an Emperor, and it is not you.', '#ff5566');\n    if (this.chronicle) {\n      this.chronicle.stamp('ascent', `${best.name} took the Imperial Seat.`);\n    }\n    this.lostToRival = best.name;\n    audi\n  \u2026",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 801,
+   "max_tokens": 400,
+   "worst_usd": 0.014005,
+   "score": 5.3,
+   "notes": [
+    "8 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "decide:surveyor.designFor",
+   "kind": "decide",
+   "file": "live/src/surveyor.js",
+   "fn": "designFor",
+   "line": 770,
+   "excerpt": "export function designFor(plane, house) {\n  const m = useOdin && odin();\n  if (m && typeof m.cp_design_aim === 'function') {\n    const aim = m.cp_design_aim(plane | 0, house | 0);\n    return {\n      aim,\n      target: m.cp_design_target(plane | 0, house | 0),\n      from: -1,\n      worth: m.cp_design_worth(plane | 0, house | 0),\n      feasible: aim !== 0,\n    };\n  }\n  const b = boards[plane | 0];\n  const none = { aim: 0, target: -1, from: -1, worth: 0, feasible: false };\n  if (!b || !b.parcels.length) return none;\n  const h = house | 0;\n  let d = none;\n\n  // 1. RELIEVE MY OWN CUT-OFF GROUND.\n  for (let i = 0; i < b.parcels.length; i++) {\n    if (b.parcels[i].holder !== h || !cutOff(plane, i)) continue;\n    for (let j = 0; j < b.parcels.length; j++) {\n      if (b.parcels[j].holder === h || !b.adj[i][j]) continue;\n      const w = potentialYield(plane, i) * 3 + 6;\n      if (w > d.worth) d = { aim: 1, target: j, from: i, worth: w, feasible: true };\n    }\n  }\n  if (d.feasible) return d;\n\n  // 2. OTHERWISE TAKE SOMETHING WORTH HAVING, and weigh what it is defended by.\n  for (let i = 0; i < b.parcels.length; i++) {\n    if (b.parcels[i].holder !== h) continue;\n    for (let j = 0; j < b.parcels.length; j++) {\n      if (b.parcels[j].holder === h || !b.adj[i][j]) continue;\n      let w = potentialYield(plane, j) * 2 + b.parcels[j].ground;\n      w += Math.floor(b.parcels[j].unrest / 10);\n   \n  \u2026",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 805,
+   "max_tokens": 400,
+   "worst_usd": 0.014025,
+   "score": 5.3,
+   "notes": [
+    "8 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "decide:surveyor.designLine",
+   "kind": "decide",
+   "file": "live/src/surveyor.js",
+   "fn": "designLine",
+   "line": 853,
+   "excerpt": "export function designLine(plane, house, detail, nameOfParcel) {\n  const d = designFor(plane, house);\n  const lvl = Math.max(0, Math.min(3, detail | 0));\n  if (lvl === 0) return '';\n  if (!d.feasible) {\n    return lvl >= 2 ? 'they intend to sit still this season' : 'their people are quiet';\n  }\n  if (lvl === 1) return 'something is being got ready';\n  const naming = (i) => (typeof nameOfParcel === 'function'\n    ? nameOfParcel(i) : String.fromCharCode(65 + (i | 0)));\n  const what = d.aim === 1\n    ? `to break through to their own stranded ${naming(d.from)}`\n    : `to take ${naming(d.target)}`;\n  if (lvl === 2) return `they mean ${what}`;\n  return `they mean ${what}`\n    + (prospects(plane, house, d.target)\n        ? ' \u2014 and they have the men for it'\n        : ' \u2014 and they have not got the men for it, yet');\n}",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 618,
+   "max_tokens": 400,
+   "worst_usd": 0.01309,
+   "score": 5.3,
+   "notes": [
+    "8 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "speak:game.heraldOfficeKey",
+   "kind": "speak",
+   "file": "live/src/game.js",
+   "fn": "heraldOfficeKey",
+   "line": 31243,
+   "excerpt": "\n  heraldOfficeKey(k) {\n    const office = this.heraldOffice;\n    if (!office) return;\n    if (k === 'Escape' || k === 'Backspace') {\n      this.heraldOffice = null;\n      this.pushLog('The Herald sands the page and waits.', '#7f8a96');\n      return;\n    }\n    const deedCount = Math.max(1, this.heraldDeeds().length);\n    if (k === 'ArrowUp' || k === 'ArrowLeft') { office.sel = (office.sel + deedCount - 1) % deedCount; return; }\n    if (k === 'ArrowDown' || k === 'ArrowRight') { office.sel = (office.sel + 1) % deedCount; return; }\n    if (k === '1') {\n      this.heraldOffice = null;\n      if (!this.mount) return;\n      if (this.mount.given && !mayReplace(this.mount.given.route | 0, ROUTE.herald)) {\n        this.pushLog(`The roll already calls her ${callHer(this.mount)}. The Herald will not overwrite it.`, '#ff8a8a');\n        return;\n      }\n      if (!this.worldNames(ROUTE.herald, 'the Herald', 'The Herald enters the mount on the roll.')) {\n        this.pushLog('The Herald finds no name that can be entered.', '#ff8a8a');\n      }\n      return;\n    }\n    if (k === '2') {\n      const deeds = this.heraldDeeds();\n      if (!deeds.length) {\n        this.pushLog('There is no unfiled deed in your keeping.', '#7f8a96');\n        return;\n      }\n      const d = deeds[Math.max(0, Math.min(deeds.length - 1, office.sel | 0)) % deeds.length];\n      this.heraldedDeeds.push({ source: d.id, label\n  \u2026",
+   "why": "the code puts words in a mouth; Jev could choose among the house's own lines by situation",
+   "ask": "From this house's own line table, pick the line that fits this situation, or say none fits.",
+   "shape": "{\"lineId\": \"<id or none>\", \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 791,
+   "max_tokens": 400,
+   "worst_usd": 0.013955,
+   "score": 5.0,
+   "notes": [
+    "10 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "decide:covet.pickPretext",
+   "kind": "decide",
+   "file": "live/src/covet.js",
+   "fn": "pickPretext",
+   "line": 325,
+   "excerpt": "export function pickPretext(item, rng) {\n  const pool = pretextsFor(item);\n  if (!pool.length) return null;\n  return pool[Math.floor(rng() * pool.length) % pool.length];\n}",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 393,
+   "max_tokens": 400,
+   "worst_usd": 0.011965,
+   "score": 4.85,
+   "notes": [
+    "1 branches",
+    "0 listed options",
+    "1 rolls"
+   ]
+  },
+  {
+   "id": "decide:secrets.pickWeighted",
+   "kind": "decide",
+   "file": "live/src/secrets.js",
+   "fn": "pickWeighted",
+   "line": 352,
+   "excerpt": "\nfunction pickWeighted(list, rng, mapWeight) {\n  let total = 0;\n  for (const it of list) total += mapWeight(it);\n  let r = rng.getUniform() * total;\n  for (const it of list) {\n    r -= mapWeight(it);\n    if (r <= 0) return it;\n  }\n  return list[list.length - 1];\n}",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 428,
+   "max_tokens": 400,
+   "worst_usd": 0.01214,
+   "score": 4.85,
+   "notes": [
+    "1 branches",
+    "0 listed options",
+    "1 rolls"
+   ]
+  },
+  {
+   "id": "decide:campaign.planPlane",
+   "kind": "decide",
+   "file": "live/src/campaign.js",
+   "fn": "planPlane",
+   "line": 93,
+   "excerpt": "export function planPlane(regions, holderOf, lords, ascentPower, holdingGarrison) {\n  // held ground first, so a plane of nine regions never drops a holding to\n  // fit the Odin's eight; the free ground is what gets left out\n  const held = regions.filter((r) => holderOf(r) != null);\n  const free = regions.filter((r) => holderOf(r) == null);\n  const parcels = held.concat(free).slice(0, MAX_PARCELS);\n  const houses = [];               // local index \u2192 lord id\n  const local = new Map();         // lord id \u2192 local index\n  const lordById = new Map((lords || []).map((l) => [l.id, l]));\n  const seated = new Set();\n  const label = (r) => r.name || (r.biome ? `${String(r.biome).replace(/_/g, ' ')} (${r.rx | 0},${r.ry | 0})` : r.id);\n  const rows = parcels.map((r) => {\n    const lordId = holderOf(r);\n    let h = NO_HOUSE;\n    if (lordId != null) {\n      if (!local.has(lordId) && houses.length < MAX_HOUSES) { local.set(lordId, houses.length); houses.push(lordId); }\n      h = local.has(lordId) ? local.get(lordId) : NO_HOUSE;\n    }\n    const lord = lordId != null ? lordById.get(lordId) : null;\n    // a house's SEAT on this plane is the first ground it holds here: a\n    // seatless house is cut off everywhere (the Odin's own proof), and would\n    // spend every season \"relieving\" itself\n    const isSeat = !!(lord && !seated.has(lordId));\n    if (lord) seated.add(lordId);\n    // v8.30 \u2014 the p\n  \u2026",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 819,
+   "max_tokens": 400,
+   "worst_usd": 0.014095,
+   "score": 4.6,
+   "notes": [
+    "6 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "decide:rivals.rivalsStep",
+   "kind": "decide",
+   "file": "live/src/rivals.js",
+   "fn": "rivalsStep",
+   "line": 1154,
+   "excerpt": "export function rivalsStep(g) {\n  const eng = pickModule();\n  const out = { fresh: [], arrived: [] };\n  const m = g && g.march;\n  if (!m || STATE.count === 0) return out;\n\n  eng.rehash();\n  eng.separate(1);\n  eng.stepAll(1, 1);\n  eng.tickReplans(m.w, m.h);\n  eng.tickCooldowns();\n\n  const lookBonus = 0;\n  const fresh = eng.sweepRecognition(m.x | 0, m.y | 0, lookBonus);\n  const depth = STATE.depth;\n\n  for (let i = 0; i < STATE.count; i++) {\n    const mm = meta(i);\n    const seenNow = eng.hasFlag(i, RF_SEEN);\n    const x = eng.getX(i), y = eng.getY(i);\n    const arrived = (x === eng.getDestX(i) && y === eng.getDestY(i)\n      && !(mm.prevX === eng.getDestX(i) && mm.prevY === eng.getDestY(i)));\n    mm.prevX = x; mm.prevY = y;\n\n    if (seenNow && !mm.seen) {\n      mm.seen = true;\n      mm.certain = eng.recognise(i, chebDist(x, y, m.x | 0, m.y | 0), lookBonus) >= 2;\n      const d = chebDist(x, y, m.x | 0, m.y | 0);\n      const houseName = mm.house >= 0 && STATE.houses[mm.house]\n        ? STATE.houses[mm.house].name : 'no house';\n      const how = mm.certain ? 'You know the arms' : 'You read the arms';\n      const loco = LOCOMOTION[(eng.getLoco(i) | 0) % LOCOMOTION.length];\n      out.fresh.push({\n        i,\n        line: `${how} of ${mm.name}${mm.house >= 0 ? ` \u2014 ${houseName}` : ''}, `\n          + `${loco.name}, ${d} tile${d === 1 ? '' : 's'} off.`,\n        certain: mm.certain,\n      }\n  \u2026",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 801,
+   "max_tokens": 400,
+   "worst_usd": 0.014005,
+   "score": 4.6,
+   "notes": [
+    "6 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  },
+  {
+   "id": "speak:heraldry.paintMarshalled",
+   "kind": "speak",
+   "file": "live/src/heraldry.js",
+   "fn": "paintMarshalled",
+   "line": 2565,
+   "excerpt": "\nfunction paintMarshalled(ctx, a, x, y, w, h) {\n  const cut = (coat, sx, sy, sw, sh) => {\n    ctx.save();\n    ctx.beginPath(); ctx.rect(sx, sy, sw, sh); ctx.clip();\n    paintCoat(ctx, coat, x, y, w, h);\n    ctx.restore();\n  };\n  const squash = (coat, sx, sy, sw, sh) => {\n    ctx.save();\n    ctx.beginPath(); ctx.rect(sx, sy, sw, sh); ctx.clip();\n    paintCoat(ctx, coat, sx, sy, sw, sh);\n    ctx.restore();\n  };\n\n  switch (a.marshalling) {\n    case 'impaled':\n      squash(a.dexter, x, y, w / 2, h);\n      squash(a.sinister, x + w / 2, y, w / 2, h);\n      // Fox-Davies ch. XXXIII: a bordure on an impaled coat stops at the pale.\n      erasePalarBordure(ctx, a.dexter, x, y, w, h, true);\n      erasePalarBordure(ctx, a.sinister, x, y, w, h, false);\n      ctx.save();\n      ctx.strokeStyle = 'rgba(11,11,16,0.85)';\n      ctx.lineWidth = Math.max(1, w * 0.02);\n      ctx.beginPath(); ctx.moveTo(x + w / 2, y); ctx.lineTo(x + w / 2, y + h); ctx.stroke();\n      ctx.restore();\n      break;\n\n    case 'dimidiated':\n      cut(a.dexter, x, y, w / 2, h);\n      cut(a.sinister, x + w / 2, y, w / 2, h);\n      ctx.save();\n      ctx.strokeStyle = 'rgba(11,11,16,0.85)';\n      ctx.lineWidth = Math.max(1, w * 0.02);\n      ctx.beginPath(); ctx.moveTo(x + w / 2, y); ctx.lineTo(x + w / 2, y + h); ctx.stroke();\n      ctx.restore();\n      break;\n\n    case 'quarterly': {\n      const q = a.quarters;\n      squash(q[\n  \u2026",
+   "why": "the code puts words in a mouth; Jev could choose among the house's own lines by situation",
+   "ask": "From this house's own line table, pick the line that fits this situation, or say none fits.",
+   "shape": "{\"lineId\": \"<id or none>\", \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 798,
+   "max_tokens": 400,
+   "worst_usd": 0.01399,
+   "score": 4.4,
+   "notes": [
+    "4 branches",
+    "3 listed options",
+    "0 rolls"
+   ]
+  }
+ ],
+ "roadmap_hits": [
+  {
+   "line": 3597,
+   "text": "can never have, because they spent it on the tutorial."
+  },
+  {
+   "line": 8368,
+   "text": "| 2026-08-23 | 6.47 -> **6.48** | **+0.01. THE COLUMN CLOSES.** The retainers had squads (\"7, and they know it\") but every man beyond the party was a Census number: in a monster fight they stood and w"
+  },
+  {
+   "line": 8374,
+   "text": "| 2026-08-23 | 6.41 -> **6.42** | **+0.02. THE TOWNS GROW, THE FACES COME BACK, AND THE BANK TRIPLES.** Four builds in one shipping: **THE TOWNS** \u2014 the March's towns stop being one rectangular plan: "
+  },
+  {
+   "line": 8423,
+   "text": "| 2026-08-19 | 4.20 -> **4.30** | **+0.10. THE RETINUE STOPS BEING SCENERY.** Roadmap item 5 closed after eleven versions, and four reports that turned out to be one feature. **NOBODY BUT THE FOOTMAN "
+  },
+  {
+   "line": 8424,
+   "text": "| 2026-08-19 | 4.10 -> **4.20** | **+0.10. POLYASSET SWEEP: THE DECODER NO PAGE COULD REACH.** An hour after the polyitch audit found 91% of the graft missing from the build, the same question was ask"
+  },
+  {
+   "line": 8429,
+   "text": "| 2026-08-19 | 3.74 -> **3.78** | **+0.04. CACHES THAT PAY IN WHAT YOU SPEND, A CROWDED FIRST PLANE, SIX WAYS DOWN, AND THE REACH WALKED OVERLAND.** **CACHES.** A hollow wall paid in essence, hitpoint"
+  },
+  {
+   "line": 8494,
+   "text": "| 2026-08-14 | 2.22 -> **2.23** | **+0.01. SHOPS \u2014 the front of the work, deliberately telescoped.** `live/src/market.js`: **eight houses** on the classic taxonomy, reflavoured \u2014 the Provisioner, Harn"
+  },
+  {
+   "line": 8502,
+   "text": "| 2026-08-13 | 2.14 -> **2.15** | **+0.01. ENTER RIDES AGAIN.** ENTER on the title had regressed to `openFiles('new')`, dumping the player into the save-state menu and **skipping the mount DRAW entire"
+  },
+  {
+   "line": 14541,
+   "text": "enough not to interrupt the next decision. Tied to the existing"
+  }
+ ],
+ "learnings": [
+  "128 candidate places across 136 files: advise 7, decide 82, speak 36, tune 3",
+  "4 decisions are ROLLED (rng inside) \u2014 the cheapest, safest slices: Jev replaces a coin, the coin stays as the fallback. First candidates: decide:greatgame._agendaFor, decide:game.rivalOutsiderTick, decide:covet.pickPretext",
+  "worst case per question at claude-sonnet-5: $0.0120\u2013$0.0141; a $5 sweep buys 354+ questions of the dearest shape",
+  "the ROADMAP names 9 deferred decision/advice promises \u2014 read them before the code; a promised advisor is a better slice than a found rng"
+ ]
+}

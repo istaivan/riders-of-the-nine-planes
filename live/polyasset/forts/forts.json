@@ -1,0 +1,223 @@
+{
+ "mark": "V1208_FORT_MODELS",
+ "unit": "fortress walls (scaledoctrine FORTRESS_WALL)",
+ "parts": {
+  "stone-course": {
+   "file": "stone-course.glb",
+   "bytes": 606388,
+   "material": "stone",
+   "part": "course",
+   "tall": 1.0,
+   "widthCap": 6.0,
+   "due": "Aura AI Fable 5.1"
+  },
+  "stone-gate": {
+   "file": "stone-gate.glb",
+   "bytes": 1679328,
+   "material": "stone",
+   "part": "gate",
+   "tall": 1.3,
+   "widthCap": 2.4,
+   "due": "Aura AI Fable 5.1"
+  },
+  "stone-keep": {
+   "file": "stone-keep.glb",
+   "bytes": 1698060,
+   "material": "stone",
+   "part": "keep",
+   "tall": 1.8,
+   "widthCap": 2.2,
+   "due": "Aura AI Fable 5.1"
+  },
+  "stone-tower": {
+   "file": "stone-tower.glb",
+   "bytes": 1213896,
+   "material": "stone",
+   "part": "tower",
+   "tall": 1.35,
+   "widthCap": 1.4,
+   "due": "Aura AI Fable 5.1"
+  },
+  "timber-course": {
+   "file": "timber-course.glb",
+   "bytes": 681788,
+   "material": "timber",
+   "part": "course",
+   "tall": 1.0,
+   "widthCap": 6.0,
+   "due": "Aura AI Fable 5.1"
+  },
+  "timber-gate": {
+   "file": "timber-gate.glb",
+   "bytes": 1327676,
+   "material": "timber",
+   "part": "gate",
+   "tall": 1.3,
+   "widthCap": 2.4,
+   "due": "Aura AI Fable 5.1"
+  },
+  "timber-keep": {
+   "file": "timber-keep.glb",
+   "bytes": 1503788,
+   "material": "timber",
+   "part": "keep",
+   "tall": 1.8,
+   "widthCap": 2.2,
+   "due": "Aura AI Fable 5.1"
+  },
+  "timber-tower": {
+   "file": "timber-tower.glb",
+   "bytes": 1316948,
+   "material": "timber",
+   "part": "tower",
+   "tall": 1.35,
+   "widthCap": 1.4,
+   "due": "Aura AI Fable 5.1"
+  },
+  "earth-course": {
+   "file": "earth-course.glb",
+   "bytes": 1404252,
+   "material": "earth",
+   "part": "course",
+   "tall": 1.0,
+   "widthCap": 6.0,
+   "due": "Aura AI Fable 5.1"
+  },
+  "earth-gate": {
+   "file": "earth-gate.glb",
+   "bytes": 1128336,
+   "material": "earth",
+   "part": "gate",
+   "tall": 1.3,
+   "widthCap": 2.4,
+   "due": "Aura AI Fable 5.1"
+  },
+  "earth-keep": {
+   "file": "earth-keep.glb",
+   "bytes": 1123704,
+   "material": "earth",
+   "part": "keep",
+   "tall": 1.8,
+   "widthCap": 2.2,
+   "due": "Aura AI Fable 5.1"
+  },
+  "earth-tower": {
+   "file": "earth-tower.glb",
+   "bytes": 1268996,
+   "material": "earth",
+   "part": "tower",
+   "tall": 1.35,
+   "widthCap": 1.4,
+   "due": "Aura AI Fable 5.1"
+  },
+  "brass-course": {
+   "file": "brass-course.glb",
+   "bytes": 1356732,
+   "material": "brass",
+   "part": "course",
+   "tall": 1.0,
+   "widthCap": 6.0,
+   "due": "Aura AI Fable 5.1"
+  },
+  "brass-gate": {
+   "file": "brass-gate.glb",
+   "bytes": 1233020,
+   "material": "brass",
+   "part": "gate",
+   "tall": 1.3,
+   "widthCap": 2.4,
+   "due": "Aura AI Fable 5.1"
+  },
+  "brass-keep": {
+   "file": "brass-keep.glb",
+   "bytes": 1570252,
+   "material": "brass",
+   "part": "keep",
+   "tall": 1.8,
+   "widthCap": 2.2,
+   "due": "Aura AI Fable 5.1"
+  },
+  "brass-tower": {
+   "file": "brass-tower.glb",
+   "bytes": 1546308,
+   "material": "brass",
+   "part": "tower",
+   "tall": 1.35,
+   "widthCap": 1.4,
+   "due": "Aura AI Fable 5.1"
+  },
+  "brick-course": {
+   "file": "brick-course.glb",
+   "bytes": 1910912,
+   "material": "brick",
+   "part": "course",
+   "tall": 1.0,
+   "widthCap": 6.0,
+   "due": "Aura AI Fable 5.1"
+  },
+  "brick-gate": {
+   "file": "brick-gate.glb",
+   "bytes": 1757244,
+   "material": "brick",
+   "part": "gate",
+   "tall": 1.3,
+   "widthCap": 2.4,
+   "due": "Aura AI Fable 5.1"
+  },
+  "brick-keep": {
+   "file": "brick-keep.glb",
+   "bytes": 1768096,
+   "material": "brick",
+   "part": "keep",
+   "tall": 1.8,
+   "widthCap": 2.2,
+   "due": "Aura AI Fable 5.1"
+  },
+  "brick-tower": {
+   "file": "brick-tower.glb",
+   "bytes": 1472888,
+   "material": "brick",
+   "part": "tower",
+   "tall": 1.35,
+   "widthCap": 1.4,
+   "due": "Aura AI Fable 5.1"
+  },
+  "ice-course": {
+   "file": "ice-course.glb",
+   "bytes": 1093140,
+   "material": "ice",
+   "part": "course",
+   "tall": 1.0,
+   "widthCap": 6.0,
+   "due": "Aura AI Fable 5.1"
+  },
+  "ice-gate": {
+   "file": "ice-gate.glb",
+   "bytes": 1481800,
+   "material": "ice",
+   "part": "gate",
+   "tall": 1.3,
+   "widthCap": 2.4,
+   "due": "Aura AI Fable 5.1"
+  },
+  "ice-keep": {
+   "file": "ice-keep.glb",
+   "bytes": 839196,
+   "material": "ice",
+   "part": "keep",
+   "tall": 1.8,
+   "widthCap": 2.2,
+   "due": "Aura AI Fable 5.1"
+  },
+  "ice-tower": {
+   "file": "ice-tower.glb",
+   "bytes": 1419972,
+   "material": "ice",
+   "part": "tower",
+   "tall": 1.35,
+   "widthCap": 1.4,
+   "due": "Aura AI Fable 5.1"
+  }
+ },
+ "count": 24
+}

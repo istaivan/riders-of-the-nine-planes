@@ -1,0 +1,41 @@
+# The Aetheric Nodes, stanchion 7 of nine.
+# 7 fragments. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# fragment 1
+DCBA@?>=~|4Xy1Uv.Rs+Op(LmJk#G!E}CdAbx>v<]s9q7Xn4l2S0Qg-e+Lb(
+I&G]#[!Y}@{>Tx;Qu8Nr5Ko2Hl/EiCg*@d>b%;_9]Joooooooooooooooooo
+ooooooo!-oS9o\<oS:o\=o`o\=o+o(o`oS:o!o$4o$oV8oBo`oS:o!o\=o`o
+\=o+o(o`oV8o\=o$.oS:o!-oS@o$oS9o"oV8oAoo
+# fragment 2
+DCBA@?>=~|4X2V0TuRs+Op(Lm%Ij"Fg}Cdz@x>_u;s9Zp6W4Uk1i/g-e+Lb(
+I_%F#DZ~AW{>Tx;v9Os6Lp3Im0k.DhBfSooooooooooooooooooooooooooo
+ooooooo\=o+o(o`oV8o\=o$.oS:o!-oS@o$oS9o"oV8o`o\=o!oJoNo$3o\E
+o`o$.oS:o$4o`o!-o$.oS:o`o!/o!oo
+# fragment 3
+DCBA@?>=~|4Xy1Uv.Rs+Op(Lm%I#GhEf|Bcy?`v<]s9q7Xn4U2Si/g-e+L)J
+`&^$E[!Y}@Vz=x;Qu8NrLp3n1GkEi,Bf@d'=aNoooooooooooooooooooooo
+ooooooo!-oS9o\<oS:o\=o$3o%o`o\=onLoS?o!-o#o!'o`o\=o+o(o`oS:o
+!o$4o$oV8o`o$.oS6o(o`oS:o$oS:o(o$(oo
+# fragment 4
+DCBA@?>=~|4Xy1Uv.Rs+OpMn&Jk#Gh~De{Abx>v<]:[q7o5m3Tj0Q.Oe+c)J
+`&^$E[!B}@Vz=Sw:Pt7r5KoIm0k.DhBf)?c&a$:^!7[|4Xy1UBoooooooooo
+oooooooS@o$.o_>o$3o`o$.o\EonLo$.oqMo-o`o!/o!o$oS:o`oS:o$oS:o
+(o$(o`o$.oS:o$4o`oS?o'o`oqMo2o\<o`o$3o_>o$3oS6oo
+# fragment 5
+DCBA@?>=~|4Xy1Uv.Rs+Op(LmJk#Gh~D|Bcy?w=^;\r8p6Wm3T1Rh.Oe+Lb(
+I&G]#DZ~X|?z=Sw:Pt7Mq4o2HlFj-h+Ae?c=a$:^Kooooooooooooooooooo
+oooooooV8o\=o$.oS:o$4o`onLoS@o(oS6o(o`oqMo2o\<o`o!-o$.oS:o`o
+V8o$3o$o`o\=o$3oS:o`oS9o'o`o\=o+o(o_Goo
+# fragment 6
+DCBA@?>=~|4X2V0TuRs+O)M'Kl$Hi!EfCdz@x>_u;\r8p6W4Uk1Rh.Oe+L)J
+`&^$E[!BX|Vz=Sw:u8NrLpJn1l/EiCg*e(>b<`#9]Joooooooooooooooooo
+ooooooo\=o+o(o`o\=o+o$oS:oVDo`o!/o!o\EoS9o1o`oS@o$.oV8o`oS9o
+#o$3oS:o(o$4o`oS9o"o(o`oS9o'o`oS?o"oV8oo
+# fragment 7
+DCBA@?>=~|4X2V0TuRs+Op(Lm%IjGh~D|Bcy?`=^t:[q7Xn4Uk1R/Pf,d*Ka
+'H^$E[!B}@Vz=Sw:u8Nr5Ko2HlFjDhUooooooooooooooooooooooooooooo
+oooooooS9o1o1o`o$.oS:o$4o`oqMo2o\<o`oS@o$.o_>o$3o`o$.o$oS9o\
+<o\=o`o$.oS:o`oS@oS9o\<o!o?oo

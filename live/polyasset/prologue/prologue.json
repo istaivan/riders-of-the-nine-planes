@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "furniture": [
+    {
+      "stem": "crawl-field",
+      "kind": "starfield",
+      "note": "the field the crawl rises through",
+      "house": "crawl-field.doi",
+      "twin": "crawl-field.png",
+      "bytes": 18096
+    },
+    {
+      "stem": "crawl-vellum",
+      "kind": "silk",
+      "note": "the vellum the words are on",
+      "house": "crawl-vellum.qoi",
+      "twin": "crawl-vellum.png",
+      "bytes": 54273
+    },
+    {
+      "stem": "card-title",
+      "kind": "plate",
+      "note": "the title card, ruled",
+      "house": "card-title.dxf",
+      "twin": "card-title.png",
+      "bytes": 1789
+    },
+    {
+      "stem": "card-seal",
+      "kind": "rune",
+      "note": "the Registrar seal stamped on each card",
+      "house": "card-seal.doi",
+      "twin": "card-seal.png",
+      "bytes": 8127
+    },
+    {
+      "stem": "still-oath",
+      "kind": "crt",
+      "note": "still: the oath taken",
+      "house": "still-oath.doi",
+      "twin": "still-oath.png",
+      "bytes": 30874
+    },
+    {
+      "stem": "still-fire",
+      "kind": "plasma",
+      "note": "still: the burning of the rolls",
+      "house": "still-fire.doi",
+      "twin": "still-fire.png",
+      "bytes": 44003
+    },
+    {
+      "stem": "still-winter",
+      "kind": "dither",
+      "note": "still: the winter of the escheat",
+      "house": "still-winter.scr",
+      "twin": "still-winter.png",
+      "bytes": 6912
+    },
+    {
+      "stem": "still-crowd",
+      "kind": "automata",
+      "note": "still: the crowd at the Seat",
+      "house": "still-crowd.tld",
+      "twin": "still-crowd.png",
+      "bytes": 66064
+    },
+    {
+      "stem": "still-holdings",
+      "kind": "voronoi",
+      "note": "still: the holdings divided",
+      "house": "still-holdings.qoi",
+      "twin": "still-holdings.png",
+      "bytes": 1110
+    },
+    {
+      "stem": "still-gate",
+      "kind": "starfield",
+      "note": "still: the gate opened",
+      "house": "still-gate.doi",
+      "twin": "still-gate.png",
+      "bytes": 16213
+    },
+    {
+      "stem": "still-firstpress",
+      "kind": "mac",
+      "note": "still: the first press, 1-bit",
+      "house": "still-firstpress.mac",
+      "twin": "still-firstpress.png",
+      "bytes": 2192
+    },
+    {
+      "stem": "still-filing",
+      "kind": "punchcard",
+      "note": "still: the filing",
+      "house": "still-filing.pcx",
+      "twin": "still-filing.png",
+      "bytes": 4412
+    },
+    {
+      "stem": "crawl-strip",
+      "kind": "ledger",
+      "note": "the repeating border strip",
+      "house": "crawl-strip.tld",
+      "twin": "crawl-strip.png",
+      "bytes": 1552
+    },
+    {
+      "stem": "crawl-rule",
+      "kind": "plotter",
+      "note": "the pen rule between stanzas",
+      "house": "crawl-rule.plt",
+      "twin": "crawl-rule.png",
+      "bytes": 4386
+    },
+    {
+      "stem": "crawl-vanish",
+      "kind": "poincare",
+      "note": "the vanishing geometry of a crawl",
+      "house": "crawl-vanish.dxf",
+      "twin": "crawl-vanish.png",
+      "bytes": 681
+    },
+    {
+      "stem": "card-plain",
+      "kind": "harmonic",
+      "note": "the plain card, for an unremarkable past",
+      "house": "card-plain.doi",
+      "twin": "card-plain.png",
+      "bytes": 1331
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "version": 1,
+  "plates": [
+    {
+      "stem": "charge-blast",
+      "kind": "plate",
+      "subject": "Cinder Burst",
+      "note": "Charge, then the blast. The plate is a DXF because a drill diagram is measured, and a measured thing is drawn in lines.",
+      "house": "charge-blast.dxf",
+      "twin": "charge-blast.png",
+      "house_bytes": 1478,
+      "motive": "better",
+      "files": [
+        "charge-blast.dxf",
+        "charge-blast.png"
+      ]
+    },
+    {
+      "stem": "nova",
+      "kind": "plotter",
+      "subject": "Frost Nova",
+      "note": "Radial. The pen draws the ring at the radius the rule gives: 2 + speed/2, and no artistic licence.",
+      "house": "nova.plt",
+      "twin": "nova.png",
+      "house_bytes": 4386,
+      "motive": "both",
+      "files": [
+        "nova.plt",
+        "nova.png"
+      ]
+    },
+    {
+      "stem": "lance",
+      "kind": "poincare",
+      "subject": "Chain Bolt",
+      "note": "Geodesics. A lance follows the straightest line the ground allows, which on a curved plane is not a straight line.",
+      "house": "lance.dxf",
+      "twin": "lance.png",
+      "house_bytes": 930,
+      "motive": "better",
+      "files": [
+        "lance.dxf",
+        "lance.png"
+      ]
+    },
+    {
+      "stem": "wake",
+      "kind": "hilbert",
+      "subject": "Verdant Snare",
+      "note": "The wake, drawn as the curve that never crosses itself \u2014 which is exactly what a rooting wake must not do.",
+      "house": "wake.plt",
+      "twin": "wake.png",
+      "house_bytes": 3028,
+      "motive": "both",
+      "files": [
+        "wake.plt",
+        "wake.png"
+      ]
+    },
+    {
+      "stem": "cleave",
+      "kind": "hopf",
+      "subject": "Umbral Cleave",
+      "note": "Both flanks at once, linked and never touching. The fibration was the only honest drawing of a two-sided sweep.",
+      "house": "cleave.dxf",
+      "twin": "cleave.png",
+      "house_bytes": 27583,
+      "motive": "both",
+      "files": [
+        "cleave.dxf",
+        "cleave.png"
+      ]
+    },
+    {
+      "stem": "sunder",
+      "kind": "lorenz",
+      "subject": "Sundering Charge",
+      "note": "Everything at once. Filed as the attractor because the Instructor could not draw it any other way and said so.",
+      "house": "sunder.dxf",
+      "twin": "sunder.png",
+      "house_bytes": 108942,
+      "motive": "both",
+      "files": [
+        "sunder.dxf",
+        "sunder.png"
+      ]
+    },
+    {
+      "stem": "withheld",
+      "kind": "hyper",
+      "subject": "The Withheld Six",
+      "note": "Rank 4: stricture x contradiction x speed x outcome. The Guild teaches six and files twelve.",
+      "house": "withheld.ndc",
+      "twin": "withheld.png",
+      "house_bytes": 10393,
+      "motive": "both",
+      "files": [
+        "withheld.ndc",
+        "withheld.png"
+      ]
+    },
+    {
+      "stem": "sunspear",
+      "kind": "quat",
+      "subject": "Sunspear",
+      "note": "Range-only. The boundary of the set is where the spear bites; inside it, nothing happens at all.",
+      "house": "sunspear.doi",
+      "twin": "sunspear.png",
+      "house_bytes": 5899,
+      "motive": "brag",
+      "files": [
+        "sunspear.doi",
+        "sunspear.png"
+      ]
+    },
+    {
+      "stem": "rimewall",
+      "kind": "harmonic",
+      "subject": "Rimewall",
+      "note": "A standing mode. Ice raised across a facing is a wall only while the mode holds.",
+      "house": "rimewall.doi",
+      "twin": "rimewall.png",
+      "house_bytes": 1331,
+      "motive": "brag",
+      "files": [
+        "rimewall.doi",
+        "rimewall.png"
+      ]
+    },
+    {
+      "stem": "nightstep",
+      "kind": "clifford",
+      "subject": "Nightstep",
+      "note": "Dense where the world is thin \u2014 which is the only place a rider can step through it.",
+      "house": "nightstep.doi",
+      "twin": "nightstep.png",
+      "house_bytes": 3358,
+      "motive": "better",
+      "files": [
+        "nightstep.doi",
+        "nightstep.png"
+      ]
+    },
+    {
+      "stem": "quickening",
+      "kind": "phyllotaxis",
+      "subject": "Quickening",
+      "note": "The green pays back in the packing order it always used. Nothing is wasted and nothing overlaps.",
+      "house": "quickening.doi",
+      "twin": "quickening.png",
+      "house_bytes": 2888,
+      "motive": "brag",
+      "files": [
+        "quickening.doi",
+        "quickening.png"
+      ]
+    },
+    {
+      "stem": "pyreseed",
+      "kind": "ulam",
+      "subject": "Pyre Seed",
+      "note": "Where the fire ripens is not random and is not ordered. The diagonals are the Instructor's whole lecture.",
+      "house": "pyreseed.doi",
+      "twin": "pyreseed.png",
+      "house_bytes": 6391,
+      "motive": "brag",
+      "files": [
+        "pyreseed.doi",
+        "pyreseed.png"
+      ]
+    },
+    {
+      "stem": "matchup",
+      "kind": "olap",
+      "subject": "The Arcana Matchup",
+      "note": "Attacker x defender x measure. Five arcana, one triangle and one dyad, filed as the table it has always been.",
+      "house": "matchup.ndc",
+      "twin": "matchup.png",
+      "house_bytes": 575,
+      "motive": "both",
+      "files": [
+        "matchup.ndc",
+        "matchup.png"
+      ]
+    },
+    {
+      "stem": "falloff",
+      "kind": "spectre",
+      "subject": "Damage Falloff",
+      "note": "Time x distance. What a blast does at the rim is not what it does at the centre, and the Bureau wanted numbers.",
+      "house": "falloff.ndc",
+      "twin": "falloff.png",
+      "house_bytes": 4630,
+      "motive": "both",
+      "files": [
+        "falloff.ndc",
+        "falloff.png",
+        "falloff.wav"
+      ]
+    },
+    {
+      "stem": "momentum",
+      "kind": "logistic",
+      "subject": "The Momentum Ladder",
+      "note": "One rule, doubling. Speed 1 to 9 is a bifurcation and the last rung is weather.",
+      "house": "momentum.doi",
+      "twin": "momentum.png",
+      "house_bytes": 4283,
+      "motive": "brag",
+      "files": [
+        "momentum.doi",
+        "momentum.png"
+      ]
+    },
+    {
+      "stem": "graze",
+      "kind": "zeta",
+      "subject": "The Graze",
+      "note": "A boundary case. Whether a passing blow lands sits on a line, and the line is where the interesting zeros are.",
+      "house": "graze.ndc",
+      "twin": "graze.png",
+      "house_bytes": 2324,
+      "motive": "both",
+      "files": [
+        "graze.ndc",
+        "graze.png",
+        "graze.wav"
+      ]
+    },
+    {
+      "stem": "trample",
+      "kind": "alias",
+      "subject": "Trample",
+      "note": "An alias mesh. The Instructor insisted the students see the hull that does the trampling.",
+      "house": "trample.mdl",
+      "twin": "trample.png",
+      "house_bytes": 4388,
+      "motive": "better",
+      "files": [
+        "trample.mdl",
+        "trample.png"
+      ]
+    },
+    {
+      "stem": "warden-stagger",
+      "kind": "q2",
+      "subject": "The Stagger",
+      "note": "A warden is not trampled, it is STAGGERED. This is the posture, in the only format that carries a keyframe.",
+      "house": "warden-stagger.md2",
+      "twin": "warden-stagger.png",
+      "house_bytes": 384,
+      "motive": "better",
+      "files": [
+        "warden-stagger.md2",
+        "warden-stagger.png"
+      ]
+    },
+    {
+      "stem": "vfx-cinder",
+      "kind": "spr",
+      "subject": "Cinder, in flight",
+      "note": "A sprite in a sprite slot. Effects were always sprites and the Practicum sees no reason to pretend otherwise.",
+      "house": "vfx-cinder.spr",
+      "twin": "vfx-cinder.png",
+      "house_bytes": 1080,
+      "motive": "both",
+      "files": [
+        "vfx-cinder.spr",
+        "vfx-cinder.png"
+      ]
+    },
+    {
+      "stem": "vfx-rime",
+      "kind": "wal",
+      "subject": "Rime, on contact",
+      "note": "An indexed texture with its own chain of reductions, because a frost must read at every distance.",
+      "house": "vfx-rime.wal",
+      "twin": "vfx-rime.png",
+      "house_bytes": 21860,
+      "motive": "brag",
+      "files": [
+        "vfx-rime.wal",
+        "vfx-rime.png"
+      ]
+    },
+    {
+      "stem": "spread",
+      "kind": "automata",
+      "subject": "Spread",
+      "note": "Life-like. How a field effect propagates was solved by a grid rule before anyone asked the Guild.",
+      "house": "spread.tld",
+      "twin": "spread.png",
+      "house_bytes": 66064,
+      "motive": "brag",
+      "files": [
+        "spread.tld",
+        "spread.png"
+      ]
+    },
+    {
+      "stem": "threat",
+      "kind": "voronoi",
+      "subject": "The Threat Map",
+      "note": "Site-coloured cells. Every point on the plane belongs to whichever thing reaches it first. That is threat.",
+      "house": "threat.qoi",
+      "twin": "threat.png",
+      "house_bytes": 1091,
+      "motive": "brag",
+      "files": [
+        "threat.qoi",
+        "threat.png"
+      ]
+    }
+  ]
+}

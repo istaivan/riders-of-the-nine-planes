@@ -1,0 +1,41 @@
+# The Material Steppe, stanchion 4 of nine.
+# 7 fragments. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# fragment 1
+DCBA@?>=~|4X2V0TuRs+O)M'Kl$HiFg}Cdz@a>_u;s9q7Xn4Uk1Rh.O,Mc)J
+`&G]#D!BX|Vz=x;Qu8Nr5p3ImGk.DhUooooooooooooooooooooooooooooo
+ooooooo\=o+o(o`oS6o!o$o$3o`oS?oV8o`oV8o&o,oV;o\Eo$3o`o$.oS:o
+$4o`oS?o"o`oS?oV8o`oS:o!o\=oo
+# fragment 2
+DCBA@?>=~|4X2Vw/S-Qr*N(Lm%I#Gh~De{Abx>_<]s9q7Xn4l2S0Qg-e+c)J
+'H^$\"CY}W{>Tx;v9OsMq4Jn1Gk.DhUooooooooooooooooooooooooooooo
+oooooooS:o(oVDo#o\=o*o$.o$o\Eo$3o!'o`oS6o$o$4o$o`o\=o+o(o`o\
+Eo*oS:o(o$(o`oS:o(o_>o$3oS6oo
+# fragment 3
+DCBA@?>=~|4Xy1Uv.Rs+Op(Lm%IjGh~D|Bz@x>_u;\9Zp6n4Uk1i/Pf,M*Ka
+'H^$E[!B}@Vz=Sw:Pt7Mq4Jn1Gk.Dh+f)?c=a;_Loooooooooooooooooooo
+ooooooo$.o!-oS6oS9oV8oV8o`oS?o"oEo#o$.o`oS6o$o$4o$oS6o`onLoS
+@oS9o`o!-oS6oS9oV8oV8o$3oV8o`o\=o+o(oo
+# fragment 4
+DCBA@?>=~|4X2Vw/S-QrOp(Lm%IjGh~D|Bcy?`=^t:[q7Xn4l2Si/Pf,d*Ka
+'H^$E"CY}@{>TxRv9OsMq4Jn1l/Ei,Bf)?cPoooooooooooooooooooooooo
+ooooooo\Eo*oS:o(o`oS?oV8o`oS:o!o\=o`oV;o\<oS:o$oV8oS@o(o$4o!
+'o`o$.o`oS6o$o$4o$oS6o`onLoS@oS9oo
+# fragment 5
+DCBA@?>=~|4Xy1Uv.Rs+Op(Lm%Ij"FgDe{Ay?w=^;\r8p6Wm3k1R/Pf,Mc)J
+'H^$\"Z~AW{>Tx;Qu8s6LpJn1l/EiCgAeRoooooooooooooooooooooooooo
+ooooooo!-oS6oS9oV8oV8o$3oV8o`o\=o+o(o`o\Eo*oS:o(o`oS?oV8o`oV
+8o&o,oV;o\EoqMo`oS9o"o`o\=o+o(oo
+# fragment 6
+DCBA@?>=~|4Xy1U/S-Qr*NoLm%I#Gh~D|Bcy?`=^t:[q7o5Vl2Si/P-Nd*Ka
+'H%F\"Z~AW{>Tx;Qu8s6LpJn1Gk.Dh+f)?c&<`#9]Joooooooooooooooooo
+oooooooS9o\=o+o(oS6o`oV8o&o$4o$o$(o`onLoS@o$o!-oS@o`oS?oV8o`
+onLo0oS6oV8o$3o`o\=o+o$.oS:o`o$.oS:oqMoo
+# fragment 7
+DCBA@?>=~|4Xy1Uv.R,Pq)Mn&Jk#Gh~De{Abx>_<]s9Zp6W4Uk1Rh.Oe+c)J
+`&G$E[!BX|?Uy<Rv9t7MqKo2Hl/Ei,Bf)?c=a$_"8\6Z4XEooooooooooooo
+oooooooV;o\<oS:o$oV8oS@o_Go$3oS:o\=o`onLo$3o`o!-oS9o\<o$o$4o
+`oS@o$.o_>o$3o`o\=o+oS9o\<oVDoS@o"o`oS9o'o?oo

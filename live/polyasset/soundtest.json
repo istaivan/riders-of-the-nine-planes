@@ -1,0 +1,2048 @@
+{
+  "version": 1,
+  "title": "SOUND TEST",
+  "subtitle": "ROM TEST · SELECT AND PLAY",
+  "footer": "Ornaments are short phrases QUOTED from the score and re-voiced for an event. The music itself is untouched.",
+  "entries": [
+    {
+      "kind": "ornament",
+      "id": "orn-portal",
+      "label": "ORNAMENT PORTAL",
+      "file": "./polyasset/ornaments/orn-portal.wav",
+      "house": "./polyasset/ornaments/orn-portal.doa",
+      "note": "quotes bgm07.mp3 @94.17s — E3 F#3 F4 C6"
+    },
+    {
+      "kind": "ornament",
+      "id": "orn-graze",
+      "label": "ORNAMENT GRAZE",
+      "file": "./polyasset/ornaments/orn-graze.wav",
+      "house": "./polyasset/ornaments/orn-graze.doa",
+      "note": "quotes bgm12.mp3 @74.9s — E4 F2 G4 C2"
+    },
+    {
+      "kind": "ornament",
+      "id": "orn-burst",
+      "label": "ORNAMENT BURST",
+      "file": "./polyasset/ornaments/orn-burst.wav",
+      "house": "./polyasset/ornaments/orn-burst.doa",
+      "note": "quotes bgm03.mp3 @70.07s — F#3 G#3 C#2 C5"
+    },
+    {
+      "kind": "ornament",
+      "id": "orn-mastery",
+      "label": "ORNAMENT MASTERY",
+      "file": "./polyasset/ornaments/orn-mastery.wav",
+      "house": "./polyasset/ornaments/orn-mastery.doa",
+      "note": "quotes titlebgm.mp3 @90.85s — C#5 D#5 C5 B4"
+    },
+    {
+      "kind": "ornament",
+      "id": "orn-descend",
+      "label": "ORNAMENT DESCEND",
+      "file": "./polyasset/ornaments/orn-descend.wav",
+      "house": "./polyasset/ornaments/orn-descend.doa",
+      "note": "quotes bgm14.mp3 @80.16s — C2 F2 D3 A#3"
+    },
+    {
+      "kind": "ornament",
+      "id": "orn-achievement",
+      "label": "ORNAMENT ACHIEVEMENT",
+      "file": "./polyasset/ornaments/orn-achievement.wav",
+      "house": "./polyasset/ornaments/orn-achievement.doa",
+      "note": "quotes hiscore.mp3 @27.49s — A4 C#4 D4 A#4"
+    },
+    {
+      "kind": "ornament",
+      "id": "orn-parcel-promise",
+      "label": "ORNAMENT PARCEL-PROMISE",
+      "file": "./polyasset/ornaments/orn-parcel-promise.wav",
+      "house": "./polyasset/ornaments/orn-parcel-promise.doa",
+      "note": "quotes bgm05.mp3 @6.19s — G4 A4 F#4 G#4"
+    },
+    {
+      "kind": "ornament",
+      "id": "orn-parcel-conquest",
+      "label": "ORNAMENT PARCEL-CONQUEST",
+      "file": "./polyasset/ornaments/orn-parcel-conquest.wav",
+      "house": "./polyasset/ornaments/orn-parcel-conquest.doa",
+      "note": "quotes bgm11.mp3 @53.45s — D4 C#4 G3 F3"
+    },
+    {
+      "kind": "ornament",
+      "id": "orn-parcel-folded",
+      "label": "ORNAMENT PARCEL-FOLDED",
+      "file": "./polyasset/ornaments/orn-parcel-folded.wav",
+      "house": "./polyasset/ornaments/orn-parcel-folded.doa",
+      "note": "quotes bgm14.mp3 @184.68s — G3 A2 F2 A#3"
+    },
+    {
+      "kind": "ornament",
+      "id": "orn-rung-ascent",
+      "label": "ORNAMENT RUNG-ASCENT",
+      "file": "./polyasset/ornaments/orn-rung-ascent.wav",
+      "house": "./polyasset/ornaments/orn-rung-ascent.doa",
+      "note": "quotes bgm04.mp3 @43.5s — C#2 A#3 F#2 G#3"
+    },
+    {
+      "kind": "ornament",
+      "id": "orn-parcel-threat",
+      "label": "ORNAMENT PARCEL-THREAT",
+      "file": "./polyasset/ornaments/orn-parcel-threat.wav",
+      "house": "./polyasset/ornaments/orn-parcel-threat.doa",
+      "note": "quotes bgm03.mp3 @43.4s — A#2 F#2 C#2 E3"
+    },
+    {
+      "kind": "ornament",
+      "id": "orn-stanchiar",
+      "label": "ORNAMENT STANCHIAR",
+      "file": "./polyasset/ornaments/orn-stanchiar.wav",
+      "house": "./polyasset/ornaments/orn-stanchiar.doa",
+      "note": "quotes bgm07.mp3 @94.17s — E3 F#3 F4 C6"
+    },
+    {
+      "kind": "ornament",
+      "id": "orn-marcher",
+      "label": "ORNAMENT MARCHER",
+      "file": "./polyasset/ornaments/orn-marcher.wav",
+      "house": "./polyasset/ornaments/orn-marcher.doa",
+      "note": "quotes bgm14.mp3 @77.4s — F3 G3 D3 A3"
+    },
+    {
+      "kind": "ornament",
+      "id": "orn-great-person",
+      "label": "ORNAMENT GREAT-PERSON",
+      "file": "./polyasset/ornaments/orn-great-person.wav",
+      "house": "./polyasset/ornaments/orn-great-person.doa",
+      "note": "quotes bgm05.mp3 @6.19s — G4 A4 F#4 G#4"
+    },
+    {
+      "kind": "ornament",
+      "id": "orn-governor-posted",
+      "label": "ORNAMENT GOVERNOR-POSTED",
+      "file": "./polyasset/ornaments/orn-governor-posted.wav",
+      "house": "./polyasset/ornaments/orn-governor-posted.doa",
+      "note": "quotes bgm02.mp3 @7.28s — C2 F2 A2 A#4"
+    },
+    {
+      "kind": "ornament",
+      "id": "orn-governor-established",
+      "label": "ORNAMENT GOVERNOR-ESTABLISHED",
+      "file": "./polyasset/ornaments/orn-governor-established.wav",
+      "house": "./polyasset/ornaments/orn-governor-established.doa",
+      "note": "quotes bgm07.mp3 @94.17s — E3 F#3 F4 C6"
+    },
+    {
+      "kind": "ornament",
+      "id": "orn-workshop",
+      "label": "ORNAMENT WORKSHOP",
+      "file": "./polyasset/ornaments/orn-workshop.wav",
+      "house": "./polyasset/ornaments/orn-workshop.doa",
+      "note": "quotes bgm03.mp3 @22.71s — A#2 C#2 F#2 C4"
+    },
+    {
+      "kind": "ornament",
+      "id": "orn-factor-sale",
+      "label": "ORNAMENT FACTOR-SALE",
+      "file": "./polyasset/ornaments/orn-factor-sale.wav",
+      "house": "./polyasset/ornaments/orn-factor-sale.doa",
+      "note": "quotes bgm08.mp3 @31.36s — C5 F5 F#4 C#4"
+    },
+    {
+      "kind": "sfx",
+      "id": "cast",
+      "label": "CAST",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "hoof",
+      "label": "HOOF",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "graze",
+      "label": "GRAZE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "portal",
+      "label": "PORTAL",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "all synthesised",
+      "label": "ALL SYNTHESISED",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "none reused\n  'lists-flap",
+      "label": "NONE REUSED\n  'LISTS FLAP",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "lists-clash",
+      "label": "LISTS CLASH",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "lists-clash-advantage",
+      "label": "LISTS CLASH ADVANTAGE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "lists-clash-disadvantage",
+      "label": "LISTS CLASH DISADVANTAGE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "lists-bounce",
+      "label": "LISTS BOUNCE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "lists-unhorse",
+      "label": "LISTS UNHORSE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "herald-call",
+      "label": "HERALD CALL",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "ground-closes",
+      "label": "GROUND CLOSES",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "crowd-jeer",
+      "label": "CROWD JEER",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "crowd-riot",
+      "label": "CROWD RIOT",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "momentum-up",
+      "label": "MOMENTUM UP",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "momentum-lost",
+      "label": "MOMENTUM LOST",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "charge",
+      "label": "CHARGE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "trample",
+      "label": "TRAMPLE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "arcana-advantage",
+      "label": "ARCANA ADVANTAGE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "arcana-disadvantage",
+      "label": "ARCANA DISADVANTAGE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "hit-taken",
+      "label": "HIT TAKEN",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "kill",
+      "label": "KILL",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "stationary-warning",
+      "label": "STATIONARY WARNING",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "shatter",
+      "label": "SHATTER",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "secret-sense",
+      "label": "SECRET SENSE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "pickup",
+      "label": "PICKUP",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "relic",
+      "label": "RELIC",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "levelup",
+      "label": "LEVELUP",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "achievement",
+      "label": "ACHIEVEMENT",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "stamp",
+      "label": "STAMP",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "trainer",
+      "label": "TRAINER",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "seal-break",
+      "label": "SEAL BREAK",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "shuffle-tick",
+      "label": "SHUFFLE TICK",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "shuffle-lock",
+      "label": "SHUFFLE LOCK",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "shuffle-ding",
+      "label": "SHUFFLE DING",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "spell-cleave",
+      "label": "SPELL CLEAVE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "spell-sunder",
+      "label": "SPELL SUNDER",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "gallop-heavy",
+      "label": "GALLOP HEAVY",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "gallop-light",
+      "label": "GALLOP LIGHT",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "top-speed",
+      "label": "TOP SPEED",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "rein-up",
+      "label": "REIN UP",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "arc-ember",
+      "label": "ARC EMBER",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "arc-rime",
+      "label": "ARC RIME",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "arc-verdure",
+      "label": "ARC VERDURE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "arc-umbra",
+      "label": "ARC UMBRA",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "arc-aether",
+      "label": "ARC AETHER",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "warden-brace",
+      "label": "WARDEN BRACE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "warden-breach",
+      "label": "WARDEN BREACH",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "warden-wrath",
+      "label": "WARDEN WRATH",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "warden-fall",
+      "label": "WARDEN FALL",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "stairs-down",
+      "label": "STAIRS DOWN",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "stairs-up",
+      "label": "STAIRS UP",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "moongate",
+      "label": "MOONGATE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "leyrift",
+      "label": "LEYRIFT",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "march-camp",
+      "label": "MARCH CAMP",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "unmaking-near",
+      "label": "UNMAKING NEAR",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "code-sworn",
+      "label": "CODE SWORN",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "code-broken",
+      "label": "CODE BROKEN",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "register-entry",
+      "label": "REGISTER ENTRY",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "promotion",
+      "label": "PROMOTION",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "recruit",
+      "label": "RECRUIT",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "trick-sprung",
+      "label": "TRICK SPRUNG",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "deadfall",
+      "label": "DEADFALL",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "root-snap",
+      "label": "ROOT SNAP",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "essence",
+      "label": "ESSENCE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "weather",
+      "label": "WEATHER",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "levelup-big",
+      "label": "LEVELUP BIG",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "ticker",
+      "label": "TICKER",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "chain-drag",
+      "label": "CHAIN DRAG",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "grind",
+      "label": "GRIND",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "steam-vent",
+      "label": "STEAM VENT",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "ember-gutter",
+      "label": "EMBER GUTTER",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "gear-fasten",
+      "label": "GEAR FASTEN",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "sitting",
+      "label": "SITTING",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "coronation",
+      "label": "CORONATION",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "seizure",
+      "label": "SEIZURE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "cast-boom",
+      "label": "CAST BOOM",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "coin",
+      "label": "COIN",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "slay",
+      "label": "SLAY",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "cast-hit",
+      "label": "CAST HIT",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "cast-fizzle",
+      "label": "CAST FIZZLE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "unmaking",
+      "label": "UNMAKING",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "market-open",
+      "label": "MARKET OPEN",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "market-buy",
+      "label": "MARKET BUY",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "market-sell",
+      "label": "MARKET SELL",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "market-haggle",
+      "label": "MARKET HAGGLE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "market-empty",
+      "label": "MARKET EMPTY",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "forge-lit",
+      "label": "FORGE LIT",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "forge-strike",
+      "label": "FORGE STRIKE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "forge-quench",
+      "label": "FORGE QUENCH",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "provender-issue",
+      "label": "PROVENDER ISSUE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "herald-quill",
+      "label": "HERALD QUILL",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "inn-rest",
+      "label": "INN REST",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "inn-door",
+      "label": "INN DOOR",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "town-arrive",
+      "label": "TOWN ARRIVE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "town-leave",
+      "label": "TOWN LEAVE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "gate-creak",
+      "label": "GATE CREAK",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "bell-toll",
+      "label": "BELL TOLL",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "crowd-murmur",
+      "label": "CROWD MURMUR",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "bridge-creak",
+      "label": "BRIDGE CREAK",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "house-door",
+      "label": "HOUSE DOOR",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "plaza-fountain",
+      "label": "PLAZA FOUNTAIN",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "street-hoof",
+      "label": "STREET HOOF",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "town-grow",
+      "label": "TOWN GROW",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "hall-doors",
+      "label": "HALL DOORS",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "blade-hit",
+      "label": "BLADE HIT",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "blade-miss",
+      "label": "BLADE MISS",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "shield-bash",
+      "label": "SHIELD BASH",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "armor-clink",
+      "label": "ARMOR CLINK",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "arrow-loosed",
+      "label": "ARROW LOOSED",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "arrow-thud",
+      "label": "ARROW THUD",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "javelin",
+      "label": "JAVELIN",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "rock-hurl",
+      "label": "ROCK HURL",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "charge-hit",
+      "label": "CHARGE HIT",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "crit-blow",
+      "label": "CRIT BLOW",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "dodge",
+      "label": "DODGE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "block",
+      "label": "BLOCK",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "foe-roar",
+      "label": "FOE ROAR",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "foe-death",
+      "label": "FOE DEATH",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "cast-fire",
+      "label": "CAST FIRE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "cast-frost",
+      "label": "CAST FROST",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "cast-storm",
+      "label": "CAST STORM",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "cast-light",
+      "label": "CAST LIGHT",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "cast-dark",
+      "label": "CAST DARK",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "cast-heal",
+      "label": "CAST HEAL",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "cast-buff",
+      "label": "CAST BUFF",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "cast-curse",
+      "label": "CAST CURSE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "spell-ward",
+      "label": "SPELL WARD",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "spell-teleport",
+      "label": "SPELL TELEPORT",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "war-declared",
+      "label": "WAR DECLARED",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "war-won",
+      "label": "WAR WON",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "war-lost",
+      "label": "WAR LOST",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "treaty-signed",
+      "label": "TREATY SIGNED",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "betrayal",
+      "label": "BETRAYAL",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "marriage-bells",
+      "label": "MARRIAGE BELLS",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "heir-born",
+      "label": "HEIR BORN",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "land-granted",
+      "label": "LAND GRANTED",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "land-lost",
+      "label": "LAND LOST",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "seat-filled",
+      "label": "SEAT FILLED",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "board-tick",
+      "label": "BOARD TICK",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "claim-denied",
+      "label": "CLAIM DENIED",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "parcel-promise",
+      "label": "PARCEL PROMISE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "parcel-conquest",
+      "label": "PARCEL CONQUEST",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "parcel-folded",
+      "label": "PARCEL FOLDED",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "rung-ascent",
+      "label": "RUNG ASCENT",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "parcel-threat",
+      "label": "PARCEL THREAT",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "marcher",
+      "label": "MARCHER",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "coin-loss",
+      "label": "COIN LOSS",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "wind-gust",
+      "label": "WIND GUST",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "rain",
+      "label": "RAIN",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "thunder",
+      "label": "THUNDER",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "campfire",
+      "label": "CAMPFIRE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "river",
+      "label": "RIVER",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "cave-drip",
+      "label": "CAVE DRIP",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "avalanche",
+      "label": "AVALANCHE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "quicksand",
+      "label": "QUICKSAND",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "dust-devil",
+      "label": "DUST DEVIL",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "menu-open",
+      "label": "MENU OPEN",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "menu-close",
+      "label": "MENU CLOSE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "tab",
+      "label": "TAB",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "select",
+      "label": "SELECT",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "error",
+      "label": "ERROR",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "save-scribed",
+      "label": "SAVE SCRIBED",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "load-unsealed",
+      "label": "LOAD UNSEALED",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "journal-page",
+      "label": "JOURNAL PAGE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "atlas-pin",
+      "label": "ATLAS PIN",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "bell-chime",
+      "label": "BELL CHIME",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "recruit-cheer",
+      "label": "RECRUIT CHEER",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "payday-coin",
+      "label": "PAYDAY COIN",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "officer-promoted",
+      "label": "OFFICER PROMOTED",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "muster-march",
+      "label": "MUSTER MARCH",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "squad-cheer",
+      "label": "SQUAD CHEER",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "mount-saddled",
+      "label": "MOUNT SADDLED",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "mount-nicker",
+      "label": "MOUNT NICKER",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "feed-crunch",
+      "label": "FEED CRUNCH",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "the craft casts",
+      "label": "THE CRAFT CASTS",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "the mend\n  // settles. One voice each",
+      "label": "THE MEND\n  // SETTLES. ONE VOICE EACH",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "so the back rank is heard as well as seen.\n  'muster-shot",
+      "label": "SO THE BACK RANK IS HEARD AS WELL AS SEEN.\n  'MUSTER SHOT",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "muster-craft",
+      "label": "MUSTER CRAFT",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "muster-mend",
+      "label": "MUSTER MEND",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "and falls.\n  'outsider-roar",
+      "label": "AND FALLS.\n  'OUTSIDER ROAR",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "outsider-fall",
+      "label": "OUTSIDER FALL",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "oars",
+      "label": "OARS",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "hulls",
+      "label": "HULLS",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "harbours.\n  'tide-roll",
+      "label": "HARBOURS.\n  'TIDE ROLL",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "oar-stroke",
+      "label": "OAR STROKE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "ship-horn",
+      "label": "SHIP HORN",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "harbor-bell",
+      "label": "HARBOR BELL",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "ledger-sort",
+      "label": "LEDGER SORT",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "ledger-row",
+      "label": "LEDGER ROW",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "arsenal-open",
+      "label": "ARSENAL OPEN",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "sfx",
+      "id": "town-wane",
+      "label": "TOWN WANE",
+      "file": "",
+      "house": "",
+      "note": "game bank"
+    },
+    {
+      "kind": "music",
+      "id": "bgm01",
+      "label": "BGM01",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm02",
+      "label": "BGM02",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm03",
+      "label": "BGM03",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm04",
+      "label": "BGM04",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm05",
+      "label": "BGM05",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm06",
+      "label": "BGM06",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm07",
+      "label": "BGM07",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm08",
+      "label": "BGM08",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm09",
+      "label": "BGM09",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm10",
+      "label": "BGM10",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm11",
+      "label": "BGM11",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm12",
+      "label": "BGM12",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm13",
+      "label": "BGM13",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm14",
+      "label": "BGM14",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm15",
+      "label": "BGM15",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm16",
+      "label": "BGM16",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm17",
+      "label": "BGM17",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm18",
+      "label": "BGM18",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm19",
+      "label": "BGM19",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm20",
+      "label": "BGM20",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm21",
+      "label": "BGM21",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm22",
+      "label": "BGM22",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm23",
+      "label": "BGM23",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm24",
+      "label": "BGM24",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm25",
+      "label": "BGM25",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm26",
+      "label": "BGM26",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm27",
+      "label": "BGM27",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm28",
+      "label": "BGM28",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm29",
+      "label": "BGM29",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm30",
+      "label": "BGM30",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm31",
+      "label": "BGM31",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm32",
+      "label": "BGM32",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm33",
+      "label": "BGM33",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm34",
+      "label": "BGM34",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm35",
+      "label": "BGM35",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm36",
+      "label": "BGM36",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm37",
+      "label": "BGM37",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm38",
+      "label": "BGM38",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "bgm39",
+      "label": "BGM39",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "hiscore",
+      "label": "HISCORE",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "music",
+      "id": "titlebgm",
+      "label": "TITLEBGM",
+      "file": "",
+      "house": "",
+      "note": "catalogue — played by the game's music system"
+    },
+    {
+      "kind": "sfx",
+      "id": "v1131-reach-air",
+      "label": "SKYWAY · SINGING AIR",
+      "file": "./polyasset/thoroughfares/reach-air.wav",
+      "house": "./polyasset/thoroughfares/reach-air.doa",
+      "note": "Seeded thoroughfare environment; original music catalogue unchanged."
+    },
+    {
+      "kind": "sfx",
+      "id": "v1131-march-under",
+      "label": "HOLLOW MILE · DEEP ROAD",
+      "file": "./polyasset/thoroughfares/march-under.wav",
+      "house": "./polyasset/thoroughfares/march-under.doa",
+      "note": "Seeded thoroughfare environment; original music catalogue unchanged."
+    },
+    {
+      "kind": "sfx",
+      "id": "v1131-march-wheel",
+      "label": "HOLLOW MILE · PASSING WHEELS",
+      "file": "./polyasset/thoroughfares/march-wheel.wav",
+      "house": "./polyasset/thoroughfares/march-wheel.gld",
+      "note": "Seeded thoroughfare environment; original music catalogue unchanged."
+    }
+  ]
+}

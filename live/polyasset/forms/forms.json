@@ -1,0 +1,224 @@
+{
+ "about": "polyasset forms shelf index (1.39.0, 2026-11-16): the house's speed dial of 2D and 3D forms a DPS game can take at once - house recipes (recipes.json, built by js/bodykit.js), house 2D forms (js/beamfont.js), and vetted external sources usable in a COMMERCIAL game, each with its licence class and its attribution kept here for re-use. `polyasset forms list | check | tones | install | credits | harvest | gaps`. polyitch reads this same file (`polyitch forms`).",
+ "policy": {
+  "rule": "A form is on the shelf only if a DPS game may sell with it. Every external form keeps its attribution record below, credited or not; a game's CREDITS block is written from it (`polyasset forms credits`). This is the house's handling rule, not legal advice: when a licence reads unclearly, the class is 'ask'.",
+  "classes": {
+   "house": {
+    "what": "made by the house (these recipes, the beam letters)",
+    "use": "any",
+    "credit": "none owed"
+   },
+   "free": {
+    "licences": [
+     "CC0-1.0",
+     "Public-Domain",
+     "Unlicense",
+     "MIT-0"
+    ],
+    "use": "any: adapt, recolour, rig, re-pose",
+    "credit": "not required; kept anyway (house custom)"
+   },
+   "credit": {
+    "licences": [
+     "CC-BY-3.0",
+     "CC-BY-4.0",
+     "MIT",
+     "BSD-2-Clause",
+     "BSD-3-Clause",
+     "Apache-2.0",
+     "ISC",
+     "Zlib",
+     "OFL-1.1"
+    ],
+    "use": "any, adaptations allowed",
+    "credit": "REQUIRED: the credit line in the game's credits, and the licence notice where the licence asks (MIT/BSD/Apache: the notice ships with the files)"
+   },
+   "verbatim": {
+    "licences": [
+     "CC-BY-ND-3.0",
+     "CC-BY-ND-4.0"
+    ],
+    "use": "THE VERBATIM SILO: shown exactly as published - placed, scaled uniformly, turned to the camera, lit - never recoloured, ramped, re-posed, rigged, re-meshed, cropped, retimed or merged into another form",
+    "credit": "REQUIRED",
+    "enforced": "bodykit.build() refuses a 'verbatim' form; install copies it byte-for-byte with a .LICENCE file beside it and marks it read-only in the manifest; check fails a game that tints, ramps or deforms one"
+   },
+   "ask": {
+    "licences": [
+     "CC-BY-SA-3.0",
+     "CC-BY-SA-4.0",
+     "GPL-2.0",
+     "GPL-3.0",
+     "LGPL-2.1",
+     "LGPL-3.0"
+    ],
+    "use": "Douglas decides per form (share-alike: an adapted form must be shared under the same licence)",
+    "credit": "REQUIRED"
+   },
+   "refused": {
+    "licences": [
+     "CC-BY-NC-3.0",
+     "CC-BY-NC-4.0",
+     "CC-BY-NC-SA-4.0",
+     "CC-BY-NC-ND-4.0",
+     "personal-use-only",
+     "editorial-only",
+     "unknown"
+    ],
+    "use": "never on the shelf (not for commercial games)"
+   }
+  }
+ },
+ "house": {
+  "recipes": "recipes.json",
+  "runtime": "../js/bodykit.js",
+  "forms2d": [
+   {
+    "id": "beam-letters",
+    "file": "../js/beamfont.js",
+    "what": "a thin, faint, glowing stroke alphabet (A-Z, 0-9, punctuation) drawn for the house on a 4 x 6 grid - chamfered rounds, slashed zero - for MTW-style unit hovers, arcade HUDs, vector titles",
+    "origin": "Riders of the Nine Planes 12.30 (vectorfont.js), Douglas's ask: 'vector light faint font yet luminescent and thin ... noninfringingly our own'"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "id": "kenney",
+   "name": "Kenney",
+   "url": "https://kenney.nl/assets",
+   "kinds": [
+    "2d",
+    "3d",
+    "audio",
+    "ui",
+    "fonts"
+   ],
+   "licence": "CC0-1.0",
+   "class": "free",
+   "checked": "2026-11-16",
+   "evidence": "https://kenney.nl/support (all asset pages: public domain, CC0, commercial use allowed); confirm the licence on each pack page",
+   "credit_line": "<pack> by Kenney (kenney.nl), CC0"
+  },
+  {
+   "id": "quaternius",
+   "name": "Quaternius",
+   "url": "https://quaternius.com",
+   "kinds": [
+    "3d",
+    "animated 3d"
+   ],
+   "licence": "CC0-1.0",
+   "class": "free",
+   "checked": "2026-11-16",
+   "evidence": "https://quaternius.com/packs/fantasypropsmegakit.html (pack pages state CC0, free for commercial projects); confirm per pack",
+   "credit_line": "<pack> by Quaternius (quaternius.com), CC0"
+  },
+  {
+   "id": "polyhaven",
+   "name": "Poly Haven",
+   "url": "https://polyhaven.com",
+   "kinds": [
+    "3d models",
+    "textures",
+    "hdris"
+   ],
+   "licence": "CC0-1.0",
+   "class": "free",
+   "checked": "2026-11-16",
+   "evidence": "https://polyhaven.com/license and https://docs.polyhaven.com/en/faq (all assets CC0; do not claim authorship or re-license the assets themselves)",
+   "credit_line": "<asset> by Poly Haven (polyhaven.com), CC0"
+  }
+ ],
+ "credits": [
+  {
+   "form": "kenney-space-kit/astronautA",
+   "title": "Space Kit — Astronaut A",
+   "author": "Kenney",
+   "source_url": "https://kenney.nl/assets/space-kit",
+   "licence": "CC0-1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "class": "free",
+   "retrieved": "2026-11-16",
+   "credit_line": "Space Kit by Kenney (kenney.nl), CC0",
+   "modified": true,
+   "notes": "Voidcut SM_MinaPell (kind 58); recentred, uniformly scaled, rotated to Voidcut author space, triangulated, materials collapsed to Hull/Trim/Glow/Dark slots."
+  },
+  {
+   "form": "kenney-space-kit/astronautB",
+   "title": "Space Kit — Astronaut B",
+   "author": "Kenney",
+   "source_url": "https://kenney.nl/assets/space-kit",
+   "licence": "CC0-1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "class": "free",
+   "retrieved": "2026-11-16",
+   "credit_line": "Space Kit by Kenney (kenney.nl), CC0",
+   "modified": true,
+   "notes": "Voidcut SM_JossFarlight (kind 59); recentred, uniformly scaled, rotated to Voidcut author space, triangulated, materials collapsed to Hull/Trim/Glow/Dark slots."
+  },
+  {
+   "form": "kenney-space-kit/alien",
+   "title": "Space Kit — Alien",
+   "author": "Kenney",
+   "source_url": "https://kenney.nl/assets/space-kit",
+   "licence": "CC0-1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "class": "free",
+   "retrieved": "2026-11-16",
+   "credit_line": "Space Kit by Kenney (kenney.nl), CC0",
+   "modified": true,
+   "notes": "Voidcut SM_NixVellum (kind 60); recentred, uniformly scaled, rotated to Voidcut author space, triangulated, materials collapsed to Hull/Trim/Glow/Dark slots."
+  },
+  {
+   "form": "kenney-space-kit/craft_cargoA",
+   "title": "Space Kit — Cargo Craft A",
+   "author": "Kenney",
+   "source_url": "https://kenney.nl/assets/space-kit",
+   "licence": "CC0-1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "class": "free",
+   "retrieved": "2026-11-16",
+   "credit_line": "Space Kit by Kenney (kenney.nl), CC0",
+   "modified": true,
+   "notes": "Voidcut SM_ReelHauler (kind 65); recentred, uniformly scaled, rotated to Voidcut author space, triangulated, materials collapsed to Hull/Trim/Glow/Dark slots."
+  },
+  {
+   "form": "kenney-space-kit/craft_miner",
+   "title": "Space Kit — Miner Craft",
+   "author": "Kenney",
+   "source_url": "https://kenney.nl/assets/space-kit",
+   "licence": "CC0-1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "class": "free",
+   "retrieved": "2026-11-16",
+   "credit_line": "Space Kit by Kenney (kenney.nl), CC0",
+   "modified": true,
+   "notes": "Voidcut SM_SeamMiner (kind 66); recentred, uniformly scaled, rotated to Voidcut author space, triangulated, materials collapsed to Hull/Trim/Glow/Dark slots."
+  },
+  {
+   "form": "kenney-space-kit/craft_racer",
+   "title": "Space Kit — Racer Craft",
+   "author": "Kenney",
+   "source_url": "https://kenney.nl/assets/space-kit",
+   "licence": "CC0-1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "class": "free",
+   "retrieved": "2026-11-16",
+   "credit_line": "Space Kit by Kenney (kenney.nl), CC0",
+   "modified": true,
+   "notes": "Voidcut SM_MarginRacer (kind 67); recentred, uniformly scaled, rotated to Voidcut author space, triangulated, materials collapsed to Hull/Trim/Glow/Dark slots."
+  }
+ ],
+ "credit_template": {
+  "form": "<shelf id>",
+  "title": "<the work's own title>",
+  "author": "<as the source names them>",
+  "source_url": "<the page it came from>",
+  "licence": "<SPDX id>",
+  "licence_url": "<the licence text>",
+  "class": "free|credit|verbatim|ask",
+  "retrieved": "YYYY-MM-DD",
+  "credit_line": "<exactly what the game prints>",
+  "modified": false,
+  "notes": ""
+ }
+}

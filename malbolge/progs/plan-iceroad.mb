@@ -1,0 +1,40 @@
+# The wrights plan, iceroad: 4 rows from row 14.
+# 7 programs. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# caption, fragment 1
+DCBA@?>=~|4Xy1Uv.-Qr*N(L&J$H"Fg}|Bcy?w=u;\r8p6n4Uk1i/g-Nd*Ka
+'H%F\[!Y}@{>Tx;QuOsMqKoImGkEi,Bf)?c&<`Mooooooooooooooooooooo
+oooooooV;oQ9oQ6PoQ7oXo!o$oXoQ6PoQ7oXo$oQBo%oXoZ<o!oPoTDo$(o`
+oQ6PoHo`olLoZFo+oXo4o3o$o,oZFolLo]>oo
+# caption, fragment 2
+DCBA@?>=~|4Xy1U/St,P*N(Lm%Ij"FgDe{Abx>v<]s9Zp6n4Uk1i/Pf,M*b(
+I_^$E[!BX|Vz=Sw:Pt7r5KoImGk.DhBf)?c&a$:^8\Iooooooooooooooooo
+oooooooTDoZ<o+olIojo$olLo!6o`oQ7oQ6o!olLoZFoRolKo/o$(o`o?oQ6
+PolLoQ@oXoS@o$(o`olLo-o.oQ@o!o]>o`oS9oDoo
+# caption, fragment 3
+DCBA@?>=~|4X2V0Tu-QrOp(Lm%IjG!Ef|Bcy?`v<]s9q7Xn4Uk1|oooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooQ:o%o%oT8o`o!0o$(o`oBoZEolLoQBoZFoRo'#o!'oo
+# row 14
+DCBA@?>=~|Y3W1U/S-Q+O)M'K%I#G!E}C{Ay?w=u;s9q7o5m3k1i/g-e+c)a
+'_%]#[!Y}W{UySwQuOsMqKo2mZoooooooooooooooooooooooooooooooooo
+ooooooo`o!o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6
+o6o6o6o6o6o6o6o6o6o6o~oo
+# row 15
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7X5V3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2mZoooooooooooooooooooooooooooooooooo
+ooooooo`o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~
+o~o~o~o~o~o~o~o~o~o~o`oo
+# row 16
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7X5V3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2mZoooooooooooooooooooooooooooooooooo
+ooooooo`o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~o~
+o~o~o~o~o~o~o~o~o~o~o`oo
+# row 17
+DCBA@?>=~|Y3W1U/S-Q+O)M'K%I#G!E}C{Ay?w=u;s9q7o5m3k1i/g-e+c)a
+'_%]#[!Y}W{UySwQuOsMqKo2mZoooooooooooooooooooooooooooooooooo
+ooooooo`o!o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6
+o6o6o6o6o6o6o6o6o6o6o`oo

@@ -1,0 +1,71 @@
+# The wrights plan, weir: 10 rows from row 11.
+# 13 programs. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# caption, fragment 1
+DCBA@?>=~|4Xy1Uv.-Qr*N(L&J$H"Fg}|Bc@aw=^t:r8Yo5m3k1Rh.Oe+Lb(
+`&G]\"C~X|?Uy<RvPt7Mq4JnHl/EDh+Ae(>b%`#98\6ZGooooooooooooooo
+oooooooV;oQ9oQ6PoQ7oXo!o$oXoQ6Po`olIoQ@o*oZ<oRo4oZEolLoZFoRo
+Q6Po`o9oZEoQ9o!o!)oQ9o%oQ6PolLo$(o`oQ6PoHoo
+# caption, fragment 2
+DCBA@?>=~|4Xy1U/S-Q+O)M'K%Ij"Fg}Cdz@a>v<]s9q7Xn4l2j0Qg-Nd*K(
+I_%F\"Z~AW{>TxRv9OsMq4Jn1lFj-CBf)?c&<`:^!7[|4XEooooooooooooo
+ooooooolLoZFo+oXo4o3o$o,oZFolLo]>o`oBoZ<o+olIojo$olLo!6o`oQ7
+oQ6o!olLoZFoRolKo/o$(o`o?oQ6PolLoQ@oXoS@o$(oo
+# caption, fragment 3
+DCBA@?>=~|4X2V0Tu-Q+Op(LmJk#G!EfCdz@x>v<]s9Z7Xn4Uk1R/g-Nd*Ka
+'H^$E[!Y}@Vz=Swdoooooooooooooooooooooooooooooooooooooooooooo
+ooooooolLo-o.oQ@o!o]>o`oS9oDo`oQ:o%o%oT8o`o!0o$(o`oBoZEolLoQ
+BoZFoRo'#o!'oo
+# row 11
+DCBA@?>=~|Yz2V0T.R,P*NoLmJkHiFgDeBc@a>_<]:[8Y6W4U2S0Q.O,M*K(
+I&G$E"C~A|?z=x;v9t7r5p3n1lYooooooooooooooooooooooooooooooooo
+ooooooo`o!0o!o!o!o!o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o
+`o`o`o`o`o`o`o`o`o`o`o`oo
+# row 12
+DCBA@?>=~|Yz2VwTuRsPq)MnKlIjGhEfCdAb?`=^;\9Z7X5V3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2m0kXoooooooooooooooooooooooooooooooo
+ooooooo`o!0o`o`o`o!0o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`
+o`o`o`o`o`o`o`o`o`o`o`o`oo
+# row 13
+DCBA@?>=~|Yz2VwTuRsPq)MnKlIjGhEfCdAb?`=^;\9Z7X5V3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2m0kXoooooooooooooooooooooooooooooooo
+ooooooo`o!0o`o`o`o!0o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`
+o`o`o`o`o`o`o`o`o`o`o`o`oo
+# row 14
+DCBA@?>=~|Yz2V0T.R,P*No'&J$H"F~D|Bc@a>_<]:[8Y6W4U2S0Q.O,M*K(
+I&G$E"C~A|?z=x;v9t7r5p3n1l/jWooooooooooooooooooooooooooooooo
+ooooooo`o!0o!o!o!o!oQ6koQoQoQoQo`o`o`o`o`o`o`o`o`o`o`o`o`o`o
+`o`o`o`o`o`o`o`o`o`o`o`o`oo
+# row 15
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGh~}C{Ay?`=^;\9Z7X5V3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2m0kXoooooooooooooooooooooooooooooooo
+ooooooo`o`o`o`o`o`o`o`o`o`oQ6koQoQo`o`o`o`o`o`o`o`o`o`o`o`o`
+o`o`o`o`o`o`o`o`o`o`o`o`oo
+# row 16
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAbxw=u;s9Z7X5V3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2m0kXoooooooooooooooooooooooooooooooo
+ooooooo`o`o`o`o`o`o`o`o`o`o`o`o`oQ6koQoQo`o`o`o`o`o`o`o`o`o`
+o`o`o`o`o`o`o`o`o`o`o`o`oo
+# row 17
+DCBA@?>=~|YzWxUvS-Q+O)M'K%I#G!E}C{Ay?w=u;\rq7X5Vl2j0h.f,d*b(
+`&^$\"Z~X|VzTxRvPtNrLpJnHlFjWooooooooooooooooooooooooooooooo
+ooooooo`o`o`o`o!o6o6o6o6o6o6o6o6o6o6o6oQ6koio'#o6o6o6o6o6o6o
+6o6o6o6o6o6o6o6o6o6o6o6o6oo
+# row 18
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7X5V3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2mZoooooooooooooooooooooooooooooooooo
+ooooooo`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`oio~o~o~o~o~o~o`o`o`
+o`o`o`o`o`o`o`o`o`o`o`oo
+# row 19
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7X5V3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2mZoooooooooooooooooooooooooooooooooo
+ooooooo`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`oio~o~o~o~o~o~o`o`o`
+o`o`o`o`o`o`o`o`o`o`o`oo
+# row 20
+DCBA@?>=~|YzWxUvS-Q+O)M'K%I#G!E}C{Ay?w=u;s9Z7Xn4l2j0h.f,d*b(
+`&^$\"Z~X|VzTxRvPtNrLpJnHlYooooooooooooooooooooooooooooooooo
+ooooooo`o`o`o`o!o6o6o6o6o6o6o6o6o6o6o6o6oio'#o6o6o6o6o6o6o6o
+6o6o6o6o6o6o6o6o6o6o6o6oo

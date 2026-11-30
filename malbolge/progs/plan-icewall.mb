@@ -1,0 +1,31 @@
+# The wrights plan, icewall: 2 rows from row 15.
+# 5 programs. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# caption, fragment 1
+DCBA@?>=~|4Xy1Uv.-Qr*N(L&J$H"Fg}|Bc@x>_u;\r8Yo5m3Tj0h.Oe+L)J
+`&G]\"CY}W{>ySwQuOsMq4JnHl/Ei,g*@?c=a$_"8\}5Y3WDoooooooooooo
+oooooooV;oQ9oQ6PoQ7oXo!o$oXoQ6Po`oDoQ6oQ9oQ6o#o]>oHoQ9o`olIo
+Q6PoQ9o!o`o8o$oXo$oQBo%o$(o`oQ6PoHo`olLoZFo+oo
+# caption, fragment 2
+DCBA@?>=~|4X2V0T.Rs+Op(Lm%IjG!Ef|Bz@aw=u;s9Zp6Wm3T1Rh.Oe+c)J
+`&G]#[!BX|Vz=Sw:uOs6LKo2Hl/EiCg*@d'=aNoooooooooooooooooooooo
+ooooooolIo3o$o,oZFolLo]>o`oBoZ<o+olIojo$olLo!6o`oQ7oQ6o!olLo
+ZFoRolKo/o$(o`o?oQ6PolLoQ@oXoS@o$(oo
+# caption, fragment 3
+DCBA@?>=~|4X2V0Tu-Q+Op(LmJk#G!EfCdz@x>v<]s9Z7Xn4Uk1R/g-Nd*Ka
+'H^$E[!Y}@Vz=Swdoooooooooooooooooooooooooooooooooooooooooooo
+ooooooolLo-o.oQ@o!o]>o`oS9oDo`oQ:o%o%oT8o`o!0o$(o`oBoZEolLoQ
+BoZFoRo'#o!'oo
+# row 15
+DCBA@?>=~|Yz2V0TuRsPqNoLmJkHiFgDeBcy?w=^;\9Z7X5Vl2j0Q.O,M*K(
+I_%]#D!B}@{>y<w:u8s6q4o2HlFjDhUooooooooooooooooooooooooooooo
+ooooooo`oS9o!oioioioioioioioioioS9o!oioioioioS@o%oioioioioS9
+o!oioioioioioioioioioS9o!o!oo
+# row 16
+DCBA@?>=~|Yz2V0TuRsPqNoLmJkHiFgDeBcy?w=^;\9Z7X5Vl2j0Q.O,M*K(
+I_%]#D!B}@{>y<w:u8s6q4o2HlFjDhUooooooooooooooooooooooooooooo
+ooooooo`oS9o!oioioioioioioioioioS9o!oioioioioS@o%oioioioioS9
+o!oioioioioioioioioioS9o!o!oo

@@ -1,0 +1,21 @@
+# The Guild papers for yardengine.
+# 3 programs. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# papers, fragment 1
+DCBA@?>=~|4Xy1Uv.Rs+O)MnK%I#G!Ef|Bz@aw=^;s9Zp6n4l2Si/Pfe+c)J
+`&G$E[!BX|?UySwQuOs6Lp3n1Gk.DhBf@d>b%;_9]~6ZGooooooooooooooo
+oooooooVDolKoZEoQ9o)o`o6oNoNoQ@o!o]>o`oAoQ6o!oRoqMoQ6PoJoTDo
+`o$3oQ7oTAo,o"o%o!6o`olLoZEo+o!oRo!$o$o$(oo
+# papers, fragment 2
+DCBA@?>=~|4X2V0T.Rs+OpM'Kl$#Gh~De{Abx>_<]s9Zp6n4Uk1R/Pf,d*b(
+I_%F\"Z~X|Vz=Sw:PtNrLp3Im0k.Dh+Ae?c&<`:^8\}5YFoooooooooooooo
+oooooooTAo#o$o"oTDo`o?oQ6PoZEolLo$(o`oQCoZ<o+oTDo`olLo-oXolL
+oZFo+oXo+oT;oQCo%o!o!'o`o$3oQ7o1oQ@o!o+oTDoo
+# papers, fragment 3
+DCBA@?>=~|4X2V0Tu-Qr*N(L&Jk#Gh~De{Abx>_<]sr8Yo5Vl2S0h.Oe+Lba
+'H^$\"CY}@{UySwQu8Nr5KoImGk.Dh+Ae(>b<`:^!7[|4XEooooooooooooo
+oooooooZEo"oXolLoZFo+oXoQCoQ6oQ6oQ:o`oQ6PoQ7oTDo`o<oQ@oQ6PoQ
+9o%oTDo`oGo"oXolLoZFo+oXo]>oQBoZ<o$o#olLo!'oo

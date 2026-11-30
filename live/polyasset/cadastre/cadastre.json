@@ -1,0 +1,315 @@
+{
+  "version": 1,
+  "sheets": [
+    {
+      "stem": "lith-bramble",
+      "kind": "automata",
+      "subject": "Bramble",
+      "note": "Verdure stone. A grid rule grew it and a grid rule is how it spreads; ember is what answers it.",
+      "house": "lith-bramble.tld",
+      "twin": "lith-bramble.png",
+      "house_bytes": 66064,
+      "motive": "brag",
+      "files": [
+        "lith-bramble.tld",
+        "lith-bramble.png"
+      ]
+    },
+    {
+      "stem": "lith-ice",
+      "kind": "dither",
+      "subject": "Ice Plug",
+      "note": "Rime stone, on a Bayer ramp because that is how a freeze actually banded on the old presses. Verdure cracks it.",
+      "house": "lith-ice.scr",
+      "twin": "lith-ice.png",
+      "house_bytes": 6912,
+      "motive": "brag",
+      "files": [
+        "lith-ice.scr",
+        "lith-ice.png"
+      ]
+    },
+    {
+      "stem": "lith-slag",
+      "kind": "plasma",
+      "subject": "Slag",
+      "note": "Ember stone, cooled. Rime quenches it, and the survey notes that this is the only courteous arcana.",
+      "house": "lith-slag.doi",
+      "twin": "lith-slag.png",
+      "house_bytes": 44271,
+      "motive": "brag",
+      "files": [
+        "lith-slag.doi",
+        "lith-slag.png"
+      ]
+    },
+    {
+      "stem": "lith-brass",
+      "kind": "silk",
+      "subject": "Brass Lattice",
+      "note": "Aether stone. Moire, because a lattice seen through a lattice is what the Bureau's floors do to the eye.",
+      "house": "lith-brass.qoi",
+      "twin": "lith-brass.png",
+      "house_bytes": 54262,
+      "motive": "brag",
+      "files": [
+        "lith-brass.qoi",
+        "lith-brass.png"
+      ]
+    },
+    {
+      "stem": "lith-void",
+      "kind": "starfield",
+      "subject": "Void-Knot",
+      "note": "Umbra stone. Sparse and mostly absence, which is the difficulty in surveying it at all.",
+      "house": "lith-void.doi",
+      "twin": "lith-void.png",
+      "house_bytes": 16311,
+      "motive": "brag",
+      "files": [
+        "lith-void.doi",
+        "lith-void.png"
+      ]
+    },
+    {
+      "stem": "relief-steppe",
+      "kind": "relief",
+      "subject": "The Steppe, in relief",
+      "note": "A height field, filed as a MESH. You cannot survey a slope with a picture of a slope.",
+      "house": "relief-steppe.stl",
+      "twin": "relief-steppe.png",
+      "house_bytes": 732483,
+      "motive": "both",
+      "files": [
+        "relief-steppe.stl",
+        "relief-steppe.png"
+      ]
+    },
+    {
+      "stem": "relief-caverns",
+      "kind": "relief",
+      "subject": "The Caverns, in relief",
+      "note": "The same instrument, pointed down. The Guild owns the surface and disputes the rest.",
+      "house": "relief-caverns.stl",
+      "twin": "relief-caverns.png",
+      "house_bytes": 732483,
+      "motive": "both",
+      "files": [
+        "relief-caverns.stl",
+        "relief-caverns.png"
+      ]
+    },
+    {
+      "stem": "cadastral-sheet",
+      "kind": "plate",
+      "subject": "A Cadastral Sheet",
+      "note": "Title block, north mark, parcel bounds. The form every surveyor in every world converges on.",
+      "house": "cadastral-sheet.dxf",
+      "twin": "cadastral-sheet.png",
+      "house_bytes": 1333,
+      "motive": "better",
+      "files": [
+        "cadastral-sheet.dxf",
+        "cadastral-sheet.png"
+      ]
+    },
+    {
+      "stem": "boundary-run",
+      "kind": "plotter",
+      "subject": "A Boundary Run",
+      "note": "Pen-up, pen-down, once around the parcel. The Bureau accepts no other proof of a walked boundary.",
+      "house": "boundary-run.plt",
+      "twin": "boundary-run.png",
+      "house_bytes": 4386,
+      "motive": "both",
+      "files": [
+        "boundary-run.plt",
+        "boundary-run.png"
+      ]
+    },
+    {
+      "stem": "march-geometry",
+      "kind": "poincare",
+      "subject": "The March, in geometry",
+      "note": "Hyperbolic. The road between planes is longer than the planes are wide, and this is why.",
+      "house": "march-geometry.dxf",
+      "twin": "march-geometry.png",
+      "house_bytes": 685,
+      "motive": "better",
+      "files": [
+        "march-geometry.dxf",
+        "march-geometry.png"
+      ]
+    },
+    {
+      "stem": "twentyseven",
+      "kind": "hyper",
+      "subject": "The Twenty-Seven",
+      "note": "Plane x holder x tithe x season. Nine are home; eighteen are grander and pay differently.",
+      "house": "twentyseven.ndc",
+      "twin": "twentyseven.png",
+      "house_bytes": 10393,
+      "motive": "both",
+      "files": [
+        "twentyseven.ndc",
+        "twentyseven.png"
+      ]
+    },
+    {
+      "stem": "tithe",
+      "kind": "olap",
+      "subject": "The Tithe Roll",
+      "note": "Plane by family by measure. What each holding owes, and to whom, before anyone starts arguing.",
+      "house": "tithe.ndc",
+      "twin": "tithe.png",
+      "house_bytes": 575,
+      "motive": "both",
+      "files": [
+        "tithe.ndc",
+        "tithe.png"
+      ]
+    },
+    {
+      "stem": "weather",
+      "kind": "spectre",
+      "subject": "The Weather Book",
+      "note": "Time x band. A plane's weather is a spectrum and the Almanac has always drawn it as one.",
+      "house": "weather.ndc",
+      "twin": "weather.png",
+      "house_bytes": 4630,
+      "motive": "both",
+      "files": [
+        "weather.ndc",
+        "weather.png",
+        "weather.wav"
+      ]
+    },
+    {
+      "stem": "watertable",
+      "kind": "zeta",
+      "subject": "The Water Table",
+      "note": "Depth against a critical line. Where it crosses, the caverns flood, and the Guild files a different form.",
+      "house": "watertable.ndc",
+      "twin": "watertable.png",
+      "house_bytes": 2324,
+      "motive": "both",
+      "files": [
+        "watertable.ndc",
+        "watertable.png",
+        "watertable.wav"
+      ]
+    },
+    {
+      "stem": "vault-plan",
+      "kind": "qmap",
+      "subject": "A Sealed Vault, in plan",
+      "note": "Brush geometry. A vault is a building before it is a prize, and buildings are filed in plan.",
+      "house": "vault-plan.map",
+      "twin": "vault-plan.png",
+      "house_bytes": 420,
+      "motive": "better",
+      "files": [
+        "vault-plan.map",
+        "vault-plan.png"
+      ]
+    },
+    {
+      "stem": "node-shrine",
+      "kind": "alias",
+      "subject": "A Node Shrine",
+      "note": "An alias mesh. Small, standing, and surveyed from four sides because it is never square to the road.",
+      "house": "node-shrine.mdl",
+      "twin": "node-shrine.png",
+      "house_bytes": 4388,
+      "motive": "better",
+      "files": [
+        "node-shrine.mdl",
+        "node-shrine.png"
+      ]
+    },
+    {
+      "stem": "surface-verdant",
+      "kind": "wal",
+      "subject": "Verdant surfacing",
+      "note": "An indexed texture with its own reductions. Ground must read from the saddle and from the Atlas both.",
+      "house": "surface-verdant.wal",
+      "twin": "surface-verdant.png",
+      "house_bytes": 21860,
+      "motive": "brag",
+      "files": [
+        "surface-verdant.wal",
+        "surface-verdant.png"
+      ]
+    },
+    {
+      "stem": "first-survey",
+      "kind": "mac",
+      "subject": "The First Survey",
+      "note": "1-bit. The oldest sheet in the drawer, from when the press could hold one bit and the Guild held nine planes.",
+      "house": "first-survey.mac",
+      "twin": "first-survey.png",
+      "house_bytes": 4468,
+      "motive": "both",
+      "files": [
+        "first-survey.mac",
+        "first-survey.png"
+      ]
+    },
+    {
+      "stem": "parcel-card",
+      "kind": "punchcard",
+      "subject": "A Parcel Card",
+      "note": "Holes in card. Every parcel in the Nine has one and the Bureau will not discuss the ones it has lost.",
+      "house": "parcel-card.pcx",
+      "twin": "parcel-card.png",
+      "house_bytes": 4268,
+      "motive": "brag",
+      "files": [
+        "parcel-card.pcx",
+        "parcel-card.png"
+      ]
+    },
+    {
+      "stem": "terrain-ledger",
+      "kind": "ledger",
+      "subject": "The Terrain Ledger",
+      "note": "The same stamps, repeated. Ground is repetitive and the ledger does not flatter it.",
+      "house": "terrain-ledger.tld",
+      "twin": "terrain-ledger.png",
+      "house_bytes": 1808,
+      "motive": "better",
+      "files": [
+        "terrain-ledger.tld",
+        "terrain-ledger.png"
+      ]
+    },
+    {
+      "stem": "shells",
+      "kind": "harmonic",
+      "subject": "The Shells",
+      "note": "A harmonic mode. Twenty-seven planes are not stacked, they are nested, and nesting has modes.",
+      "house": "shells.doi",
+      "twin": "shells.png",
+      "house_bytes": 9778,
+      "motive": "brag",
+      "files": [
+        "shells.doi",
+        "shells.png"
+      ]
+    },
+    {
+      "stem": "gate-network",
+      "kind": "hopf",
+      "subject": "The Gate Network",
+      "note": "Linked fibres, none touching. Every moongate pairs with exactly one other and never with itself.",
+      "house": "gate-network.dxf",
+      "twin": "gate-network.png",
+      "house_bytes": 27599,
+      "motive": "both",
+      "files": [
+        "gate-network.dxf",
+        "gate-network.png"
+      ]
+    }
+  ]
+}

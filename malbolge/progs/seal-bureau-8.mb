@@ -1,0 +1,45 @@
+# The Brass Bureau, stanchion 8 of nine.
+# 8 fragments. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# fragment 1
+DCBA@?>=~|4Xy1U/StQr*N(L&J$HiFg}Cdz@x>_<]s9q7Xn4Uk1Rh.Oe+c)J
+'H^$E[!BX|?z=SwQuOsMq4Jn1l/Ei,Bf)?c&<`#9]Joooooooooooooooooo
+oooooooS9o\<o!o`o$4o$o"o"o`o$.oS6o(o`o_Go,oS:o\<o\=o$3o%o`o$
+.oS:o$4o`o\=o+o(o$oS6o`oS:o$.o_Go$3oV8oo
+# fragment 2
+DCBA@?>=~|4X2VwTu-Qr*No'Kl$HiFg}C{Ay?`=^t:[q7o5Vl2Si/Pf,d*K(
+I_%F\"Z~AW{>Tx;v9Os6LpJn1Gk.Dh+f)?c=a;_"8\Iooooooooooooooooo
+oooooooVDo#o`oS?oS:o\=oS9o`o\=o+o(o`o\Eo$3o%oVDo$3oS6oDo`onL
+oS@o$o!-oS@o`o_Go$3o"oS:oV8o`o\=o+o(oqMoo
+# fragment 3
+DCBA@?>=~|4Xy1U/StQr*No'K%I#G!EfCdz@x>v<t:[8Yo5m3T1Rh.f,d*K(
+I_%F\"CY}@Vz=SwQuOs6LpJnHl/Ei,g*@d'=aNoooooooooooooooooooooo
+ooooooo$.oS6o(o`oV8o\=o*o*o$o`oV;oHoJo"o`oS9o'o`o\=o+o(o`o!-
+oS9o\<oS:o\=oEo#o\=o+o$oV8o`oS?oV8oo
+# fragment 4
+DCBA@?>=~|4X2V0TuRs+O)Mn&Jk#GhEf|Bcy?`v<]s9Zp6n4l2j0h.O,Mc)a
+'_%F#DZ~AW{UySw:Pt7Mq4o2HlFjDhBf)?c&<`Mooooooooooooooooooooo
+ooooooo\=o+o(o`oS9o"o\EoqMo`o$.o'5o\=o$3oS6o*o*o'o(o`o\=o+o(
+o`o!/o\<o!o(o$.o\<o`oS9o'o'o(oS6oV8oo
+# fragment 5
+DCBA@?>=~|4Xy1Uv.RsPq)M'KlIj"Fg}CdAbx>_u;\r8p6W4Uk1i/g-Nd*Ka
+'_%F\"C~AW{Uy<Rv9Os6q4Jn1Gk.Dh+f)?c&<`:^8\}5YFoooooooooooooo
+ooooooo$.oS:o$4o`oS?o"o`oS?oV8o`o_GoS9oS6o(o`o\Eo*o"o$3oS6oJ
+o\Eo`o\=o+o$.oS:o`o$.oS:oqMo`oS9o\=o+o(oS6oo
+# fragment 6
+DCBA@?>=~|4Xy1Uv.Rs+O)MnKl$H"F~De{Ay?w=^t:[8Yo5Vl2j0Q.Oe+Lb(
+`&^$\"C~AW{>Tx;Qu8Nr5Ko2Hl/Ei,g*@d>b<`Mooooooooooooooooooooo
+oooooooV;o\Eo$.oS:o(ouoV8oAo#o\=o+o(oqMo`o$.oS6o(o`oV8o\=o*o
+*o$o`oS@oS9o\Eo$4oS?oS:oVDo`o\=o+o(oo
+# fragment 7
+DCBA@?>=~|4Xy1U/St,P*N(Lm%Ij"FgDe{Abx>_u;s9Z7Xn4l2j0Q.Oe+Lb(
+I_%]#[!Y}W{>Tx;v9Os6Lp3n1Gk.Dh+Ae(c&<`:^Kooooooooooooooooooo
+oooooooV8o$3o"o\EoEo#onLo$3o`o\=o$3o\Eo$o`o\=o+o(o`o'5o$.o_G
+o,o*o*o(oV8o`oV8oS9o`o$.oS:o$4o`oS?o"oo
+# fragment 8
+DCBA@?>=~|4Xy1UvSt,P*N(Lm%Ij"F3ooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooS?oV8o`o\=o!o!o$3o!'oo

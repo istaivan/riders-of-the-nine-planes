@@ -1,0 +1,35 @@
+# The Ember Wastes, stanchion 7 of nine.
+# 6 fragments. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# fragment 1
+DCBA@?>=~|4X2VwTu-Q+O)MnKl$Hi!Ef|Bz@aw=^t:[8Yo5m3Tj0Q.Oe+Lb(
+I_%]#[!Y}@Vz=x;QuOsMq4o2Hl/EiCg*@d'b%;_"8\Iooooooooooooooooo
+oooooooS?o'o`o\=o+o(o`o$3o_Go!/o!oS6oV8o`oS6o!oS:o`o\<oV;oS@
+o$o*o$o$(o`o\=o+o(o`oV8o$3o"o\Eo`oS?oV8oo
+# fragment 2
+DCBA@?>=~|4X2Vw/S-Q+Op(Lm%I#G!Ef|Bz@a>_u;s9q7X5Vl2Si/Pf,d*Ka
+'H^$E"CY}W{Uy<w:Pt7MqKoImGk.DhUooooooooooooooooooooooooooooo
+ooooooonLo0oS6o+o*oS:oVDoAo#oS?o'o`o\=o+o(o`o$3o_Go!/o!oS6oV
+8o`o\Eo*o(o`oV8o\=o*o*o$o$(oo
+# fragment 3
+DCBA@?>=~|4Xy1Uv.Rs+Op(L&J$Hi!Ef|Bc@aw=u;\r8Yo5m3T1Rh.Oe+L)J
+`&G]#DZ~AW{>Tx;Qu8Nr5p3ImGk.Dh+f)?c&<`:^!7[|4X2V0TAooooooooo
+oooooooV8oS9o_Go$3o\=o+o$oS:oVDo`o!/o!o\EoS9o1o`oS?oV8o`oS@o
+S9o\Eo$4oS?oS:oVDo`oS?o"oV8o`o!/oS6o(o$.o\=o+o?oo
+# fragment 4
+DCBA@?>=~|4X2Vw/St,PqNo'Kl$HiFg}C{Ay?`=^t:r8Yo5Vl2S0Qg-Nd*Ka
+'H^$\"CY}@Vz=x;QuOsMq4Jn1l/Ei,Bf)?c&<`:^Kooooooooooooooooooo
+ooooooo\=o+o$.o\=o`oS?oV8o`o\=o+o(o`oS9o"o\EoqMo`onLo$.oS6oS
+:o$oS:oVDo`o\=o+o$oV8o`oV;o\Eo$.oS:o(oo
+# fragment 5
+DCBA@?>=~|4X2V0Tu-Qr*NoLm%Ij"Fg}CdAbx>v<]:[q7o5m3Tj0Qg-N+Lb(
+`&G$E[!Y}@Vz=Sw:Pt7r5Ko2HlFj-CgToooooooooooooooooooooooooooo
+oooooooVDo&o#o$3oV8o`o$.oS:o$4o`oS?o"o`oVDo&o#o$3oV8o`oS?o"o
+`o$.o$oS9o\<o\=o`o\EoS9o"oVDoo
+# fragment 6
+DCBA@?>=~|4Xy1U/St,Pq)Mn&JkHi!Ef|Bc@aw=^t:[q7Xn4Uk1i/zoooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+ooooooo$3oS:o!o\<oVDoS@o`o\=oS9o`o_GoS9o\<oS:o\=oEoo

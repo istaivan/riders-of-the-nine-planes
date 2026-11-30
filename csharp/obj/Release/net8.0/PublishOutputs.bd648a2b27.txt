@@ -1,0 +1,3 @@
+D:\tmp\rider-csharp-out\RiderCatalog.runtimeconfig.json
+D:\tmp\rider-csharp-out\emcc-props.json
+D:\tmp\rider-csharp-out\web.config

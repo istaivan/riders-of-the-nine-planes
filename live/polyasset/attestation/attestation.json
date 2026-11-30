@@ -1,0 +1,291 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "stem": "form-a",
+      "kind": "plate",
+      "subject": "FORM A \u2014 ATTESTATION OF ORIGIN",
+      "house": "form-a.dxf",
+      "twin": "form-a.png",
+      "house_bytes": 1493,
+      "motive": "better",
+      "files": [
+        "form-a.dxf",
+        "form-a.png"
+      ]
+    },
+    {
+      "stem": "pedigree",
+      "kind": "hyper",
+      "subject": "The Pedigree Cube",
+      "house": "pedigree.ndc",
+      "twin": "pedigree.png",
+      "house_bytes": 10393,
+      "motive": "both",
+      "files": [
+        "pedigree.ndc",
+        "pedigree.png"
+      ]
+    },
+    {
+      "stem": "deg-guildbred",
+      "kind": "ledger",
+      "subject": "Guild-bred",
+      "house": "deg-guildbred.tld",
+      "twin": "deg-guildbred.png",
+      "house_bytes": 1552,
+      "motive": "better",
+      "files": [
+        "deg-guildbred.tld",
+        "deg-guildbred.png"
+      ]
+    },
+    {
+      "stem": "deg-clerk",
+      "kind": "punchcard",
+      "subject": "A Clerk's Get",
+      "house": "deg-clerk.pcx",
+      "twin": "deg-clerk.png",
+      "house_bytes": 4880,
+      "motive": "brag",
+      "files": [
+        "deg-clerk.pcx",
+        "deg-clerk.png"
+      ]
+    },
+    {
+      "stem": "deg-attainted",
+      "kind": "rune",
+      "subject": "Attainted",
+      "house": "deg-attainted.doi",
+      "twin": "deg-attainted.png",
+      "house_bytes": 8253,
+      "motive": "brag",
+      "files": [
+        "deg-attainted.doi",
+        "deg-attainted.png"
+      ]
+    },
+    {
+      "stem": "deg-bonded",
+      "kind": "automata",
+      "subject": "Bonded",
+      "house": "deg-bonded.tld",
+      "twin": "deg-bonded.png",
+      "house_bytes": 66064,
+      "motive": "brag",
+      "files": [
+        "deg-bonded.tld",
+        "deg-bonded.png"
+      ]
+    },
+    {
+      "stem": "deg-soldier",
+      "kind": "crt",
+      "subject": "A Soldier's Get",
+      "house": "deg-soldier.doi",
+      "twin": "deg-soldier.png",
+      "house_bytes": 31118,
+      "motive": "brag",
+      "files": [
+        "deg-soldier.doi",
+        "deg-soldier.png"
+      ]
+    },
+    {
+      "stem": "deg-foundling",
+      "kind": "mac",
+      "subject": "Foundling",
+      "house": "deg-foundling.mac",
+      "twin": "deg-foundling.png",
+      "house_bytes": 2192,
+      "motive": "both",
+      "files": [
+        "deg-foundling.mac",
+        "deg-foundling.png"
+      ]
+    },
+    {
+      "stem": "deg-unregistered",
+      "kind": "dither",
+      "subject": "Unregistered",
+      "house": "deg-unregistered.scr",
+      "twin": "deg-unregistered.png",
+      "house_bytes": 6912,
+      "motive": "brag",
+      "files": [
+        "deg-unregistered.scr",
+        "deg-unregistered.png"
+      ]
+    },
+    {
+      "stem": "kind-human",
+      "kind": "silk",
+      "subject": "Human",
+      "house": "kind-human.qoi",
+      "twin": "kind-human.png",
+      "house_bytes": 54222,
+      "motive": "brag",
+      "files": [
+        "kind-human.qoi",
+        "kind-human.png"
+      ]
+    },
+    {
+      "stem": "kind-ashling",
+      "kind": "plasma",
+      "subject": "Ashling",
+      "house": "kind-ashling.doi",
+      "twin": "kind-ashling.png",
+      "house_bytes": 45265,
+      "motive": "brag",
+      "files": [
+        "kind-ashling.doi",
+        "kind-ashling.png"
+      ]
+    },
+    {
+      "stem": "kind-stonewrought",
+      "kind": "voronoi",
+      "subject": "Stonewrought",
+      "house": "kind-stonewrought.qoi",
+      "twin": "kind-stonewrought.png",
+      "house_bytes": 1073,
+      "motive": "better",
+      "files": [
+        "kind-stonewrought.qoi",
+        "kind-stonewrought.png"
+      ]
+    },
+    {
+      "stem": "kind-thornborn",
+      "kind": "phyllotaxis",
+      "subject": "Thornborn",
+      "house": "kind-thornborn.doi",
+      "twin": "kind-thornborn.png",
+      "house_bytes": 2902,
+      "motive": "brag",
+      "files": [
+        "kind-thornborn.doi",
+        "kind-thornborn.png"
+      ]
+    },
+    {
+      "stem": "kind-rimeling",
+      "kind": "harmonic",
+      "subject": "Rimeling",
+      "house": "kind-rimeling.doi",
+      "twin": "kind-rimeling.png",
+      "house_bytes": 9564,
+      "motive": "brag",
+      "files": [
+        "kind-rimeling.doi",
+        "kind-rimeling.png"
+      ]
+    },
+    {
+      "stem": "kind-duskborn",
+      "kind": "starfield",
+      "subject": "Duskborn",
+      "house": "kind-duskborn.doi",
+      "twin": "kind-duskborn.png",
+      "house_bytes": 17755,
+      "motive": "brag",
+      "files": [
+        "kind-duskborn.doi",
+        "kind-duskborn.png"
+      ]
+    },
+    {
+      "stem": "kind-fenkin",
+      "kind": "clifford",
+      "subject": "Fen-kin",
+      "house": "kind-fenkin.doi",
+      "twin": "kind-fenkin.png",
+      "house_bytes": 12155,
+      "motive": "better",
+      "files": [
+        "kind-fenkin.doi",
+        "kind-fenkin.png"
+      ]
+    },
+    {
+      "stem": "kind-brasskin",
+      "kind": "logistic",
+      "subject": "Brasskin",
+      "house": "kind-brasskin.doi",
+      "twin": "kind-brasskin.png",
+      "house_bytes": 4199,
+      "motive": "brag",
+      "files": [
+        "kind-brasskin.doi",
+        "kind-brasskin.png"
+      ]
+    },
+    {
+      "stem": "born-march",
+      "kind": "poincare",
+      "subject": "Whelped on the March",
+      "house": "born-march.dxf",
+      "twin": "born-march.png",
+      "house_bytes": 933,
+      "motive": "better",
+      "files": [
+        "born-march.dxf",
+        "born-march.png"
+      ]
+    },
+    {
+      "stem": "born-moongate",
+      "kind": "hopf",
+      "subject": "Whelped under a Moongate",
+      "house": "born-moongate.dxf",
+      "twin": "born-moongate.png",
+      "house_bytes": 27536,
+      "motive": "both",
+      "files": [
+        "born-moongate.dxf",
+        "born-moongate.png"
+      ]
+    },
+    {
+      "stem": "born-escheat",
+      "kind": "ulam",
+      "subject": "Whelped in Escheat",
+      "house": "born-escheat.doi",
+      "twin": "born-escheat.png",
+      "house_bytes": 6352,
+      "motive": "brag",
+      "files": [
+        "born-escheat.doi",
+        "born-escheat.png"
+      ]
+    },
+    {
+      "stem": "born-snarl",
+      "kind": "quat",
+      "subject": "Whelped in the Snarl",
+      "house": "born-snarl.doi",
+      "twin": "born-snarl.png",
+      "house_bytes": 6012,
+      "motive": "brag",
+      "files": [
+        "born-snarl.doi",
+        "born-snarl.png"
+      ]
+    },
+    {
+      "stem": "born-nowhere",
+      "kind": "plotter",
+      "subject": "Nowhere In Particular",
+      "house": "born-nowhere.plt",
+      "twin": "born-nowhere.png",
+      "house_bytes": 4386,
+      "motive": "both",
+      "files": [
+        "born-nowhere.plt",
+        "born-nowhere.png"
+      ]
+    }
+  ]
+}

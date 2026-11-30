@@ -1,0 +1,45 @@
+# The Ember Wastes, stanchion 3 of nine.
+# 8 fragments. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# fragment 1
+DCBA@?>=~|4X2V0TuRs+Op(Lm%Ij"Fg}Cdz@a>_u;\r8Y6Wm3k1Rh.O,Mc)J
+`&G]#DZ~A|?Uy<Rv9Os6LpJnHl/Ei,Bf)d'=a$:^!7[|4XEooooooooooooo
+ooooooo\=o+o(o`onLo$.oV8o\=o$3oV8o`o$4oS9o`oS:o!o\=o`onLo$.o
+S:o\=o`o$.oS:oqMo\=o+o$oS:oVDo`o'5oS6oS9o_Goo
+# fragment 2
+DCBA@?>=~|4X2Vw/S-Q+Op(L&J$Hi!EfCdz@aw=^;\r8p6n4U2Si/Pf,Mc)a
+'H^$E[!BX|?z=SwQuOsMq4o2Hl/Ei,BfSooooooooooooooooooooooooooo
+oooooooqMo2o\<oEo#o\=o+o$oV8o`oS?oV8o`o\=o+o(o`oS@o$.oS6oPo$
+3oV8o\=o`oV;oHoJo"o`o'5oS9oS6oo
+# fragment 3
+DCBA@?>=~|4X2Vw/S-Qr*No'KlIj"Fg}Cdz@aw=^;\r8p6n4U2Si/Pf,Mc)J
+`&^$E[!B}@Vz=Sw:u8Nr5Ko2HlFj-Cg*@d'=a$:^!7[|4Xy1UBoooooooooo
+oooooooS6o$o$4o$oS6oV8o`o'5oS6oS9o_Go`o\=o+o(o`oV8o\=o$3oV;o
+!o$3o`o\=oS9o`o\<oS:o$4o$oS6oV8o\=o$.oS:o$4o!'oo
+# fragment 4
+DCBA@?>=~|4X2V0Tu-Q+OpMn&Jk#GhEf|Bz@a>_u;s9Zp6n4Uk1Rh.Oe+L)J
+`&G]#[!BX|Vz=SwQu8Nr5Ko2Hl/j-CgAe?cPoooooooooooooooooooooooo
+ooooooo\=o+o(oS6o(o`oS?oV8o`oS:o!o`o!/o%oS6o)o$.oS?oS:o`o$.o
+_>oNoS?o*o$.o$o\Eo$3o!'o`o\=o+o(oo
+# fragment 5
+DCBA@?>=~|4Xy1Uv.Rs+Op(Lm%IjGh~De{Ab?`v<t:[q7X5Vl2Si/Pf,Mc)a
+'H%F\"CY}@Vz=x;QuOs6q4Jn1Gk.i,Bf@d'=aNoooooooooooooooooooooo
+oooooooVDoS6oS9o\<oS:o$4o`oS?oV8o`oS:o!o\=o`o$.oS:oVDoS6o2o`
+o$.oS:o$4o`oS?o"o`oS?oV8o`oS:o!o\=oo
+# fragment 6
+DCBA@?>=~|4Xy1Uv.R,P*No'Kl$H"F~De{Ay?`=^t:[q7X5Vl2j0h.Oe+Lb(
+I_%F#DZ~AW{>Tx;Qu8Nr5Ko2m0FjDh+Ae(>b%`#9]7[|4XEooooooooooooo
+ooooooonLo$.oS?o"o*oS:oVDoAo#oS?o"o`oS?oV8o`oV8o&o,oV;o\EoqM
+o`oS@oS9o\=o\=o$3oS6o`o\=o+o$.oS:o`oqMo2o\<oo
+# fragment 7
+DCBA@?>=~|4Xy1Uv.RsPq)M'KlIj"Fg}C{Ay?`=^t:r8Y6Wm3Tj0Qg-Nd*Ka
+'H^$E"CY}W{>Tx;Qu8s6LpJn1GkXoooooooooooooooooooooooooooooooo
+ooooooo$.oS:o$4o`oS?o"o`onLoS?o*o$o`o!/o!o`oS@oS9o\=o\=o$3oS
+6o`o\=o+o$.oS:o`oqMo2o\<oo
+# fragment 8
+DCBA@?>=~|4Xy1Uv.Rs+Op(Lm%Ij"F~De{A.oooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+ooooooo\=oS9o_GoS9oS6oS6oS9o1o!'oo

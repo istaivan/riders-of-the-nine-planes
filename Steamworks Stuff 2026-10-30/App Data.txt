@@ -1,0 +1,28 @@
+Created package "Riders Of The Nine Planes Developer Comp" with ID 1910087
+Created package "Riders Of The Nine Planes for Beta Testing" with ID 1910088
+Created package "Riders Of The Nine Planes" with ID 1910089
+Added auto-grant to publisher Douglas Paul Stoothoff
+Created store item '1416552'
+Created store package for store item '1416552'
+
+GROK's PROFESSIONAL OPINION:
+$14.99 in the US, for Riders of the Nine Planes v11.82 as it stands. Let Steam derive the other currencies from that.
+
+The game is a full traditional roguelike: ninety-six mounts, the March, house politics, field battles, and a coronation. That scope sits with games people pay the mid-teens for. Caves of Qud, the one with a decade of reputation and an Overwhelmingly Positive score, is $29.99. Riders does not have that reputation yet, and the play screen is still a dense first hour. $14.99 is the price a stranger will pay to find out whether they like it, and the price that still respects how much game is in the box.
+
+A launch discount of 15% for the first week ($12.74) is worth doing. Keep the listed price at $14.99. One edition is enough. Raise it toward $19.99 only after the store page has reviews and the ride screen reads more clearly.
+
+On the partner site, set Steam Input to Custom Configuration (Bundled with game) at steam/input/actions.vdf, and opt in Xbox, PlayStation 4, PlayStation 5, and Steam Deck. PlayStation 4 covers DualShock over USB and Bluetooth. steamworks.js 0.4.0 has no manifest-path call, so that partner setting is what makes Steam open the file.
+
+from the riders directory, to upload:
+steamcmd +login exedexesBuild +run_app_build "D:\DPS Phaser Projects\Rider Of The Nine Planes\steam\app_build.vdf" +quit
+
+
+IF YOU MESS UP THE EXECUTABLE NAME FIXING THE LAUNCH OPTIONS EXE NAME MAY NOT FIX UNTIL YOU CACHE CLEAR:
+The download-cache button is the wrong cache. The executable name is stored in Steam's app info file, and that file is only rebuilt after Steam is fully closed.
+
+1. Right-click the Steam icon in the system tray and choose Exit. If Steam is still in Task Manager, end it.
+2. Open C:\Program Files (x86)\Steam\appcache\.
+3. Delete appinfo.vdf. Leave the game folder and steamapps alone.
+4. Start Steam again. It downloads a fresh copy of that file, including the launch executable.
+5. Press Play on Riders.

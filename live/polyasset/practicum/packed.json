@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "pax": "bundle.pax",
+  "members": [
+    {
+      "name": "charge-blast.dxf",
+      "arc": "house/charge-blast.dxf",
+      "bytes": 1478
+    },
+    {
+      "name": "cleave.dxf",
+      "arc": "house/cleave.dxf",
+      "bytes": 27583
+    },
+    {
+      "name": "falloff.ndc",
+      "arc": "house/falloff.ndc",
+      "bytes": 4630
+    },
+    {
+      "name": "graze.ndc",
+      "arc": "house/graze.ndc",
+      "bytes": 2324
+    },
+    {
+      "name": "lance.dxf",
+      "arc": "house/lance.dxf",
+      "bytes": 930
+    },
+    {
+      "name": "matchup.ndc",
+      "arc": "house/matchup.ndc",
+      "bytes": 575
+    },
+    {
+      "name": "momentum.doi",
+      "arc": "house/momentum.doi",
+      "bytes": 4283
+    },
+    {
+      "name": "nightstep.doi",
+      "arc": "house/nightstep.doi",
+      "bytes": 3358
+    },
+    {
+      "name": "nova.plt",
+      "arc": "house/nova.plt",
+      "bytes": 4386
+    },
+    {
+      "name": "pyreseed.doi",
+      "arc": "house/pyreseed.doi",
+      "bytes": 6391
+    },
+    {
+      "name": "quickening.doi",
+      "arc": "house/quickening.doi",
+      "bytes": 2888
+    },
+    {
+      "name": "rimewall.doi",
+      "arc": "house/rimewall.doi",
+      "bytes": 1331
+    },
+    {
+      "name": "spread.tld",
+      "arc": "house/spread.tld",
+      "bytes": 66064
+    },
+    {
+      "name": "sunder.dxf",
+      "arc": "house/sunder.dxf",
+      "bytes": 108942
+    },
+    {
+      "name": "sunspear.doi",
+      "arc": "house/sunspear.doi",
+      "bytes": 5899
+    },
+    {
+      "name": "threat.qoi",
+      "arc": "house/threat.qoi",
+      "bytes": 1091
+    },
+    {
+      "name": "trample.mdl",
+      "arc": "house/trample.mdl",
+      "bytes": 4388
+    },
+    {
+      "name": "vfx-cinder.spr",
+      "arc": "house/vfx-cinder.spr",
+      "bytes": 1080
+    },
+    {
+      "name": "vfx-rime.wal",
+      "arc": "house/vfx-rime.wal",
+      "bytes": 21860
+    },
+    {
+      "name": "wake.plt",
+      "arc": "house/wake.plt",
+      "bytes": 3028
+    },
+    {
+      "name": "warden-stagger.md2",
+      "arc": "house/warden-stagger.md2",
+      "bytes": 384
+    },
+    {
+      "name": "withheld.ndc",
+      "arc": "house/withheld.ndc",
+      "bytes": 10393
+    }
+  ]
+}

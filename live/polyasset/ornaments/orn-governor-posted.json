@@ -1,0 +1,24 @@
+{
+  "event": "toll",
+  "archetype": "toll",
+  "blurb": "low decaying quote \u2014 death / descent",
+  "source_track": "bgm02.mp3",
+  "quoted_at": 7.28,
+  "quoted_notes": [
+    "C2",
+    "F2",
+    "A2",
+    "A#4"
+  ],
+  "quoted_hz": [
+    64.6,
+    86.1,
+    107.7,
+    473.7
+  ],
+  "salience": 0.859,
+  "seconds": 1.6,
+  "seed": 874,
+  "derived": true,
+  "excerpt": false
+}

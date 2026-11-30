@@ -1,0 +1,175 @@
+"controller_mappings"
+{
+	"version"		"3"
+	"revision"		"1"
+	"title"			"Official"
+	"description"		"Riders of the Nine Planes"
+	"creator"		"76561197960287930"
+	"progenitor"		""
+	"major_revision"	"1"
+	"minor_revision"	"0"
+	"controller_type"	"controller_generic"
+	"controller_mode"	"1"
+	"localization"
+	{
+		"english"
+		{
+			"title"		"Official"
+			"description"	"Ride, menus, and the register, on a standard pad."
+		}
+	}
+	"group"
+	{
+		"id"		"0"
+		"mode"		"four_buttons"
+		"name"		"Face"
+		"description"	""
+		"inputs"
+		{
+			"button_a"	"game_action Confirm"
+			"button_b"	"game_action Back"
+			"button_x"	"game_action Wait"
+			"button_y"	"game_action Look"
+		}
+	}
+	"group"
+	{
+		"id"		"1"
+		"mode"		"dpad"
+		"name"		"DPad"
+		"description"	""
+		"inputs"
+		{
+			"dpad_north"	"game_action Up"
+			"dpad_south"	"game_action Down"
+			"dpad_west"	"game_action Left"
+			"dpad_east"	"game_action Right"
+		}
+	}
+	"group"
+	{
+		"id"		"2"
+		"mode"		"joystick_move"
+		"name"		"Move"
+		"description"	""
+		"inputs"
+		{
+			"click"		"game_action Kit"
+		}
+		"settings"
+		{
+			"output_joystick"	"joystick_move Move"
+		}
+	}
+	"group"
+	{
+		"id"		"3"
+		"mode"		"joystick_move"
+		"name"		"Verb"
+		"description"	""
+		"inputs"
+		{
+			"click"		"game_action Honour"
+		}
+		"settings"
+		{
+			"output_joystick"	"joystick_move Verb"
+		}
+	}
+	"group"
+	{
+		"id"		"4"
+		"mode"		"trigger"
+		"name"		"Pickup"
+		"description"	""
+		"inputs"
+		{
+			"click"		"game_action Pickup"
+		}
+	}
+	"group"
+	{
+		"id"		"5"
+		"mode"		"trigger"
+		"name"		"Loose"
+		"description"	""
+		"inputs"
+		{
+			"click"		"game_action Loose"
+		}
+	}
+	"group"
+	{
+		"id"		"6"
+		"mode"		"single_button"
+		"name"		"Page left"
+		"description"	""
+		"inputs"
+		{
+			"click"		"game_action Prev"
+		}
+	}
+	"group"
+	{
+		"id"		"7"
+		"mode"		"single_button"
+		"name"		"Page right"
+		"description"	""
+		"inputs"
+		{
+			"click"		"game_action Next"
+		}
+	}
+	"group"
+	{
+		"id"		"8"
+		"mode"		"single_button"
+		"name"		"Pause"
+		"description"	""
+		"inputs"
+		{
+			"click"		"game_action Pause"
+		}
+	}
+	"group"
+	{
+		"id"		"9"
+		"mode"		"single_button"
+		"name"		"Plates"
+		"description"	""
+		"inputs"
+		{
+			"click"		"game_action Help"
+		}
+	}
+	"group"
+	{
+		"id"		"10"
+		"mode"		"single_button"
+		"name"		"Look around"
+		"description"	""
+		"inputs"
+		{
+			"click"		"game_action Touch"
+		}
+	}
+	"preset"
+	{
+		"id"		"0"
+		"name"		"Default"
+		"group_source_bindings"
+		{
+			"0"		"button_diamond"
+			"1"		"dpad"
+			"2"		"joystick"
+			"3"		"right_joystick"
+			"4"		"left_trigger"
+			"5"		"right_trigger"
+			"6"		"left_bumper"
+			"7"		"right_bumper"
+			"8"		"button_menu"
+			"9"		"button_escape"
+			"10"		"button_capture"
+		}
+	}
+}

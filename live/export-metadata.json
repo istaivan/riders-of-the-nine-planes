@@ -1,0 +1,16 @@
+{
+  "name": "Rider Codex",
+  "revisionLabel": "Implement per-mount skill achievements and mastery splash screen",
+  "description": "A mixed-ASCII-art, turn-based raster roguelike with a full RPG feel and a procedurally generated multi-plane overworld. Combat is like a traditional roguelike: you plan and queue movement each turn, then enemies are fought using a rider-focused magic system where your mount’s movement speed/consistency during the turn strengthens casting. You’re most vulnerable when you’re stationary. Powerful spells are shown with ASCII-art raster effects (e.g., explosion-style bursts akin to classic stinking-cloud visuals). The player’s party includes companions, but the mounted cavalier is the primary magic caster; companions largely run on their own and are less effective. The overworld includes trainers and highly valued, expensive mounts pulled from a D&D-like multiverse inspiration (non-infringing, public-domain fantasy framing), making mounts the centerpiece of character power and replayability. Campaigns are procedurally generated so each session’s macro journey is different, while mission variety is mostly “defeat all enemies,” with occasional “reach an objective/escape” for plot beats and a smaller slice of “survive/hold out.”",
+  "mode": "Universal",
+  "exportDate": "2026-08-11T22:32:52.124Z",
+  "rosebudBuiltInSplash": {
+    "present": true,
+    "version": 1
+  },
+  "assetCount": 45,
+  "assetTypes": [
+    "image",
+    "audio"
+  ]
+}

@@ -1,0 +1,40 @@
+# The Aetheric Nodes, stanchion 4 of nine.
+# 7 fragments. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# fragment 1
+DCBA@?>=~|4X2V0TuRs+Op(L&Jk#GhEf|Bz@aw=u;\9Zp6Wm3T1Rh.Oe+L)J
+`&G]#DZ~X|Vz=Sw:Pt7Mq4Jn1l/EiCg*@d'=a$:^8\}5YFoooooooooooooo
+ooooooo\=o+o(o`oV8o$3o"o\Eo`oS@o(oS6o(o`oS?oV8o`o$.oS:o`o$.o
+VDoS6o(o(o_Go$3oS:o\=o`o!/o!o\=onLo$3o$oS:oo
+# fragment 2
+DCBA@?>=~|4X2Vw/S-QrOp(L&Jk#G!Ef|Bc@aw=^t:[q7X5Vl2j0Qg-N+Lb(
+I&G]#DZ~X|VzTxRv9OsMqKoImGk.Dh+AeRoooooooooooooooooooooooooo
+oooooooS:o$oS:o(o`oS:o!o$4o$oV8o`o$.oS:o$4o`oS:o!o\=o`o$.o`o
+V8o\=o!o!oHoIo\<o!o(o?o#onLo$3oo
+# fragment 3
+DCBA@?>=~|4Xy1Uv.R,Pq)MnKl$H"Fg}CdAbx>_u;s9q7Xn4U2Si/g-N+Lb(
+I_%F\"CY}@Vz=Sw:u8NrLp3Im0Fj-h+Ae(>b<`:^Kooooooooooooooooooo
+ooooooo!-oS9o\<o$o$4o`oS:o!o\=o`o!/o\<o*o*o$4o`oS9o"o`oVDoS6
+oS9o\<oS:o$4o`o\=o+o$.o\=o`onLoS?o*o$oo
+# fragment 4
+DCBA@?>=~|4X2Vw/StQr*No'Kl$Hi!Ef|Bc@aw=^t:[8Yo5Vl2S0Qg-Nd*Ka
+'H^$\"Z~AW{UySw:u8NrLpJn1l/Ei,Bf)?c&<`#9]~6Z{3WDoooooooooooo
+oooooooS:o!o\=o`oV8o\=o$.oqMo$(o`oV8oS9o`onLo$3o`oV;o$3oS6oV
+8o#oPo$4o$o%o`o\=o+o(o`oVDoS6oS9o\<oS:o$4o!'oo
+# fragment 5
+DCBA@?>=~|4Xy1Uv.Rs+OpMn&Jk#GhEf|Bz@x>v<]s9q7Xn4U2Si/Pf,M*Ka
+'_%F\"CY}@VzTx;QuOs6q4JnHl/j-CgAe?cPoooooooooooooooooooooooo
+ooooooonLoS@o$.o\=o`onLo$3o`oS9o'o'o(oS6o(o$4o`oS?oV8o`oS6o(
+o!-oS9oS6oPo$3o%o`oS9o"o`o\=o+o(oo
+# fragment 6
+DCBA@?>=~|4X2Vw/St,P*NoLm%Ij"Fg}Cdz@aw=^t:r8Yo5m3T1Rh.Oe+Lb(
+I&G]#[!BX|?z=Sw:PtNrLp3n1GkEi,Bf)d'=a;_9]~6ZGooooooooooooooo
+oooooooV8o&onKo\=o+o`oV8o\=o$.oS:o!-oS@o$oS9o"o`o$.oS:o$4o`o
+qMo2o\<o`onLoS?o*o$o`oS:o!o\=o`o\Eo*o+o$3oo
+# fragment 7
+DCBA@?>=~|4X2V0TAooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooS?o"oEoo

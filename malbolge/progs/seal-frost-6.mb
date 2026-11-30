@@ -1,0 +1,45 @@
+# The Rime Expanse, stanchion 6 of nine.
+# 8 fragments. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# fragment 1
+DCBA@?>=~|4X2VwTu-Q+Op(LmJk#G!Ef|Bcy?`=^t:[8Yo5Vl2Si/Pf,M*Ka
+'_%F#DZ~X|Vz=x;QuOsMq4Jn1Gk.i,Bf@d'b%;_"8\Iooooooooooooooooo
+oooooooS?o'o`oqMo2o\<o`oS@o(o$.oS6o`o$.o`oS@oS9oS6oS:o`oS9o"
+o`o\=o+o(o`oS6o$o,o$3o$(o`oS?o"o`oS?oV8oo
+# fragment 2
+DCBA@?>=~|4X2Vw/StQr*NoLm%Ij"Fg}Cdz@x>v<]s9q7Xn4l2j0Qg-Nd*K(
+I_%F\"CY}@VzTxRv9Os6q4Jn1Gk.Dh+Ae(>bOooooooooooooooooooooooo
+oooooooS:o!o\=o`o$.o`oS@oS9oS6oS:o?o#oS:o!o\=o+o$oS:oVDo`o!-
+o$.oS6oS6o$o(oV8o`oV8oS9o\<oS:o$4oo
+# fragment 3
+DCBA@?>=~|4Xy1Uv.Rs+Op(Lm%IjGh~D|Bz@aw=^;\r8Yo5m3k1Rh.Oe+Lb(
+I_%F#DZ~AW{Uy<Rv9Os6q4Jn1Gk.i,Bf)?c&<`#^!7[|4XEooooooooooooo
+ooooooo$.o!-oS6oS9oV8oV8o`o\=o+o$oV8o`o$3onKo2oHoS:oV8o$3o$(
+o`onLoS@o$o!-oS@o`oS?oV8o`onLoS@oqMo`onLo$3oo
+# fragment 4
+DCBA@?>=~|4X2Vw/StQr*No'Kl$Hi!Ef|Bz@x>_u;s9Zp6n4U2Si/Pf,d*Ka
+'H^$\"Z~A|?Uy<Rv9Os6Lp3ImGkEi,Bf@d'=a;_Loooooooooooooooooooo
+ooooooo\<o#o$3o`o'5o\Eo$.oVDoV8oAo#oS6o$o$4o$o`o\=oS9o1o$.oS
+6oPoNo`o'5o\Eo$.oVDoV8oAo#oS6o$o$4o$oo
+# fragment 5
+DCBA@?>=~|4Xy1Uv.Rs+OpMn&Jk#Gh~De{Ab?`v<]s9q7o5Vl2Si/P-Nd*b(
+`&G$E[!Y}@VzTx;Qu8Nr5p3Im0Fj-Cg*e(>b%;_"8\Iooooooooooooooooo
+ooooooo$.onLo$.oqMo`o'5oS6oS9o_Go`o_Go\<o#o&o!-o!'o`o\=o+o(o
+`oS6o$o$4o$oS6oV8o`onLoS@oS9o`o$4oS?o$4oo
+# fragment 6
+DCBA@?>=~|4X2V0TuRs+O)M'K%Ij"F~D|Bcy?`=^t:[q7o5V3Tj0h.f,M*Ka
+'_%]#DZ~A|?UySw:Pt7r5Ko2Hl/Ei,BfSooooooooooooooooooooooooooo
+ooooooo\=o+o(o`oS9o#o!o#oV8o&o"o$3o`o$.oS6o(o`o\=o+o(o`oS9o"
+o(oV8o`oqMo2o\<o`oS@o$.o_>o$3oo
+# fragment 7
+DCBA@?>=~|4X2V0Tu-QrOp(L&J$Hi!E}Cdz@aw=^;\r8p6Wm3Tj0h.O,Mc)a
+'_%F#DZ~AW{>Tx;Qu8Nr_ooooooooooooooooooooooooooooooooooooooo
+ooooooo!/o!o$oS:o`oV;oHoHoV8o&oS:oVDo`oV8o&oS:o!-o#o`o\=o+o(
+o`o'5oS?oS6oV8o\=oo
+# fragment 8
+DCBA@?>=~|4Xy1Uv.Rs+Op(Lm%I#Gh~D|Bz@-ooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooV8o\=o$.oS:o!-oS@o$oS9o"o?oo

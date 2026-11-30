@@ -1,0 +1,106 @@
+"In Game Actions"
+{
+	"actions"
+	{
+		"MenuControls"
+		{
+			"title"					"#Set_Menu"
+			"StickPadGyro"
+			{
+				"Move" { "title" "#Action_Move" "input_mode" "joystick_move" }
+				"Verb" { "title" "#Action_Verb" "input_mode" "joystick_move" }
+			}
+			"Button"
+			{
+				"Confirm"	{ "title" "#Action_Confirm" }
+				"Back"		{ "title" "#Action_Back" }
+				"Wait"		{ "title" "#Action_Wait" }
+				"Look"		{ "title" "#Action_Look" }
+				"Prev"		{ "title" "#Action_Prev" }
+				"Next"		{ "title" "#Action_Next" }
+				"Pickup"	{ "title" "#Action_Pickup" }
+				"Loose"		{ "title" "#Action_Loose" }
+				"Help"		{ "title" "#Action_Help" }
+				"Pause"		{ "title" "#Action_Pause" }
+				"Kit"		{ "title" "#Action_Kit" }
+				"Honour"	{ "title" "#Action_Honour" }
+				"Up"		{ "title" "#Action_Up" }
+				"Down"		{ "title" "#Action_Down" }
+				"Left"		{ "title" "#Action_Left" }
+				"Right"		{ "title" "#Action_Right" }
+				"Touch"		{ "title" "#Action_Touch" }
+				"Map"		{ "title" "#Action_Map" }
+			}
+		}
+		"GameControls"
+		{
+			"title"					"#Set_Game"
+			"StickPadGyro"
+			{
+				"Move" { "title" "#Action_Move" "input_mode" "joystick_move" }
+				"Verb" { "title" "#Action_Verb" "input_mode" "joystick_move" }
+			}
+			"Button"
+			{
+				"Confirm"	{ "title" "#Action_Confirm" }
+				"Back"		{ "title" "#Action_Back" }
+				"Wait"		{ "title" "#Action_Wait" }
+				"Look"		{ "title" "#Action_Look" }
+				"Prev"		{ "title" "#Action_Prev" }
+				"Next"		{ "title" "#Action_Next" }
+				"Pickup"	{ "title" "#Action_Pickup" }
+				"Loose"		{ "title" "#Action_Loose" }
+				"Help"		{ "title" "#Action_Help" }
+				"Pause"		{ "title" "#Action_Pause" }
+				"Kit"		{ "title" "#Action_Kit" }
+				"Honour"	{ "title" "#Action_Honour" }
+				"Up"		{ "title" "#Action_Up" }
+				"Down"		{ "title" "#Action_Down" }
+				"Left"		{ "title" "#Action_Left" }
+				"Right"		{ "title" "#Action_Right" }
+				"Touch"		{ "title" "#Action_Touch" }
+				"Map"		{ "title" "#Action_Map" }
+			}
+		}
+	}
+	"action_layers"
+	{
+	}
+	"localization"
+	{
+		"english"
+		{
+			"Set_Menu"			"Menus"
+			"Set_Game"			"Ride"
+			"Action_Move"		"Ride"
+			"Action_Verb"		"Choose a verb"
+			"Action_Confirm"	"Confirm / use the verb"
+			"Action_Back"		"Back / pause"
+			"Action_Wait"		"Wait / files / keep"
+			"Action_Look"		"Look"
+			"Action_Prev"		"Previous verb page"
+			"Action_Next"		"Next verb page"
+			"Action_Pickup"		"Pick up"
+			"Action_Loose"		"Loose a shot"
+			"Action_Help"		"Command plates"
+			"Action_Pause"		"Pause"
+			"Action_Kit"		"Kit"
+			"Action_Honour"		"Honour"
+			"Action_Up"			"Up"
+			"Action_Down"		"Down"
+			"Action_Left"		"Left"
+			"Action_Right"		"Right"
+			"Action_Touch"		"Look around"
+			"Action_Map"		"Atlas"
+		}
+	}
+	"configurations"
+	{
+		"controller_xboxone"		{ "0" { "path" "gamepad.vdf" } }
+		"controller_xbox360"		{ "0" { "path" "gamepad.vdf" } }
+		"controller_ps4"			{ "0" { "path" "gamepad.vdf" } }
+		"controller_ps5"			{ "0" { "path" "gamepad.vdf" } }
+		"controller_steamdeck"		{ "0" { "path" "gamepad.vdf" } }
+		"controller_generic"		{ "0" { "path" "gamepad.vdf" } }
+	}
+}

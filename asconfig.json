@@ -1,0 +1,7 @@
+{
+  "entries": ["./assembly/index.ts"],
+  "targets": {
+    "debug": { "outFile": "build/as_module.wasm", "sourceMap": true, "debug": true },
+    "release": { "outFile": "build/as_module.wasm", "optimizeLevel": 3, "shrinkLevel": 2 }
+  }
+}

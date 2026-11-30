@@ -1,0 +1,24 @@
+{
+  "event": "marcher",
+  "archetype": "flourish",
+  "blurb": "arpeggiated quote \u2014 reward / mount",
+  "source_track": "bgm14.mp3",
+  "quoted_at": 77.4,
+  "quoted_notes": [
+    "F3",
+    "G3",
+    "D3",
+    "A3"
+  ],
+  "quoted_hz": [
+    172.3,
+    193.8,
+    150.7,
+    215.3
+  ],
+  "salience": 0.625,
+  "seconds": 1.0,
+  "seed": 9,
+  "derived": true,
+  "excerpt": false
+}

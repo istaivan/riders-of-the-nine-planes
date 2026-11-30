@@ -1,0 +1,45 @@
+# The Sunless Caverns, stanchion 3 of nine.
+# 8 fragments. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# fragment 1
+DCBA@?>=~|4Xy1Uv.Rs+Op(LmJk#Gh~DeBcy?`=^t:[q7Xn4U2Si/g-Nd*b(
+I&G]#DZ~AW{>y<RvPt7Mq4o2Hl/EiCg*@d'b%;_"8\6Z{3Wx0TAooooooooo
+oooooooV8oS9o\<oS:o$4o`oS?oV8o`o$.o`o_Go$.oV;o`oS@o(oS6o(o`o
+$.oS:o$4o`oqMo2o\<o`o_Go\<o#o\=o`o\Eo$3o"oS6oS:oo
+# fragment 2
+DCBA@?>=~|4Xy1UvSt,P*No'K%IjGh~D|Bz@x>_u;\r8p6n4l2Si/P-Nd*b(
+`&G$E[!BX|?UySw:u8Nr5KoImGk.i,BfSooooooooooooooooooooooooooo
+ooooooo\=oS9o`oS6o(o$.o"o`oS?o"oEo#oV8o\=o!o$o+o$3o`o\=o+o(o
+`onLo$.o\Eo$o`onLoS?o"o+o`o$.oo
+# fragment 3
+DCBA@?>=~|4Xy1Uv.R,PqNo'Kl$HiFg}Cdz@aw=^t:r8Y6Wm3k1Rh.Oe+Lb(
+`&G]#[!Y}W{>Tx;v9Os6LpJn1Gk.i,Bf)?c&<`#9]~6Z{3WDoooooooooooo
+oooooooV8oS@oS9o(o`o$.o\=o`o$3o_>o$3oS6o2o`oVAo#oS:o!-o\=o*o
+S9o"o?o#o$.o`o\EoS9o"oVDo`o$.oS:oV8onLo$3oS6oo
+# fragment 4
+DCBA@?>=~|4Xy1U/St,Pq)MnKl$H"Fg}Cdz@a>_u;\r8Yo5Vl2Si/Pf,M*Ka
+'H^$\"CY}W{>Tx;v9Os6q4Jn1Gk.Dh+Ae?c&a$:^8\6ZGooooooooooooooo
+ooooooo_Go$3o"oS:oV8o`oS9o#o$3oS:o`oVDoS6oS9o\<oS:o$4o`o$.oS
+@o(o$.o"o$(o`o$.o`oV8oS@oS9oS6o"o`oS9o"o(oo
+# fragment 5
+DCBA@?>=~|4Xy1U/St,Pq)MnKl$HiFg}Cdz@aw=^t:[q7o5Vl2j0Q.Oe+Lb(
+I_%F#DZ~X|?z=Sw:Pt7Mq4Jn1Gk.Dh+f)?c&<`#^!7[|4X2VCooooooooooo
+ooooooo_Go$3o"oS:oV8o`o$.o`o!-oS@o$.o_Go!/o!oS6oDo`o$.oS:o$4
+o`oS:o!o`o$.oS:oV8onLo$3oS6o`o$.o\=o`o$.o\Eo$oo
+# fragment 6
+DCBA@?>=~|4Xy1U/St,Pq)MnKl$Hi!Ef|Bcy?`v<t:r8Yo5Vl2S0Qg-Nd*K(
+I_%F\"CY}@Vz=Sw:Pt7Mq4Jn1l/EiCg*@d'=a$:^8\}5YFoooooooooooooo
+ooooooo_Go$3o"oS:oV8o`oV8oS9o_Go$3o\=o+o$oS:oVDo`oS?oV8o`oV8
+o\=o$.oS:o$4oS?oS:oVDo`o!/o!o\=onLo$3o$oS:oo
+# fragment 7
+DCBA@?>=~|4X2Vw/StQr*No'Kl$HiFg}C{Ay?`=^t:[q7Xn4U2Si/Pf,Mc)a
+'H%F\"CY}@Vz=x;Qu8Nr5p3ImGk.Dh+Ae(>b<`#9]~6Z{3WDoooooooooooo
+oooooooqMo2o\<o`o$.oS:o$4o`o\=o+o(o`o'5o$.oS6o`onLo$.o\Eo$o`
+o$.oS:o$4o`oS?oV8o`o$.o$oV8oS9oS6oOoS?oS:oVDoo
+# fragment 8
+DCBA@?>=~|4X2V0TAooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooS?o"oEoo

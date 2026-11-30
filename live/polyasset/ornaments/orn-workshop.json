@@ -1,0 +1,24 @@
+{
+  "event": "pulse",
+  "archetype": "pulse",
+  "blurb": "tight rhythmic quote \u2014 graze / hit",
+  "source_track": "bgm03.mp3",
+  "quoted_at": 22.71,
+  "quoted_notes": [
+    "A#2",
+    "C#2",
+    "F#2",
+    "C4"
+  ],
+  "quoted_hz": [
+    117.2,
+    70.3,
+    93.8,
+    257.8
+  ],
+  "salience": 0.852,
+  "seconds": 0.34,
+  "seed": 874,
+  "derived": true,
+  "excerpt": false
+}

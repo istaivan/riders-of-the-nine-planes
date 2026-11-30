@@ -1,0 +1,624 @@
+module Testimony
+
+// =============================================================================
+// TESTIMONY — who saw what, and whether the Register believes them.
+//
+// WHY THIS IS IN GRAIN (the technique citation — see POLYGLOT ROADMAP §--brag)
+// =============================================================================
+// v2.17, the fourth and last of the Grain graft. `code.gr` judges a deed,
+// `lists.gr` resolves a pass, `reckoning.gr` folds a career. All three assume
+// the FACTS are known. This module is about the case where they are not.
+//
+// A claim in this game is only ever as good as who saw it. The covetous table
+// (v2.10) already turns on being SEEN — `SeenBy(n)`, `Recorded` — and the
+// Chancery's ledger records promises made in front of witnesses. But nothing
+// yet asks the obvious next question: **witnesses disagree, so which account
+// does the Register enter?**
+//
+// That is a problem about reconciling STRUCTURED, PARTIAL, CONFLICTING data,
+// which is the shape functional languages are built to handle:
+//
+//   `adt`       — an account is one of several kinds, and a partial account
+//                 carries only the part it has. There is no "unknown" sentinel
+//                 to forget to check, because absence is a case.
+//   `option`    — a fact that may not be in evidence says so IN ITS TYPE.
+//                 `Option<Number>` cannot be silently read as zero.
+//   `result`    — reconciliation can FAIL, and the failure carries which
+//                 accounts conflicted rather than a bare false.
+//   `folds`     — the Register's finding is a fold over the accounts, so it
+//                 cannot drift from the accounts it was derived from.
+//   `closures`  — a witness's reliability is a function; a bench weighs
+//                 witnesses by composing those functions rather than by
+//                 branching on a `kind` field.
+//   `matching`  — reconciliation is a match over PAIRS of accounts, which is
+//                 exactly the shape of "these two disagree".
+// =============================================================================
+
+from "list" include List
+from "option" include Option
+from "result" include Result
+from "number" include Number
+
+/// Integer division. See the note in `code.gr`: Grain's `/` is exact rational
+/// and non-integer results are heap-boxed, so they cross the ABI as pointers
+/// and decode to garbage. Never `/` on a value that leaves the module.
+provide let idiv = (a: Number, b: Number) => {
+  if (b == 0) 0 else Number.trunc(a / b)
+}
+
+// -----------------------------------------------------------------------------
+// 0. WHO IS SPEAKING
+//
+// TECHNIQUE: adt. A witness's standing before the Register depends on what kind
+// of witness they are, and the kinds carry different things: a clerk carries
+// the seat they serve, a retainer carries the house they are bound to, a
+// stranger carries nothing at all because there is nothing to carry.
+// -----------------------------------------------------------------------------
+
+provide enum Witness {
+  Clerk(Number),        // sworn to the Register, at a seat
+  Retainer(Number),     // bound to a house — interested, and known to be
+  Companion,            // your own party: loyal, and discounted for it
+  Stranger,
+  TheAccused,           // you. Heard, but weighed accordingly
+  NoOne,                // the deed was unwitnessed; this is a real case
+}
+
+provide let witnessOf = (kind: Number, arg: Number) => {
+  match (kind) {
+    0 => Clerk(arg),
+    1 => Retainer(arg),
+    2 => Companion,
+    3 => Stranger,
+    4 => TheAccused,
+    _ => NoOne,
+  }
+}
+
+provide let witnessIndex = (w: Witness) => {
+  match (w) {
+    Clerk(_) => 0,
+    Retainer(_) => 1,
+    Companion => 2,
+    Stranger => 3,
+    TheAccused => 4,
+    NoOne => 5,
+  }
+}
+
+/// How much the Register weights this witness, before anything they say.
+///
+/// A clerk outweighs everyone because the clerk's whole function is to be
+/// believed; the accused is weighed lowest not because they lie but because
+/// nobody can tell whether they are lying, which is a different problem.
+provide let credibility = (w: Witness) => {
+  match (w) {
+    Clerk(_) => 10,
+    Retainer(_) => 5,
+    Companion => 3,
+    Stranger => 6,
+    TheAccused => 2,
+    NoOne => 0,
+  }
+}
+
+/// Is this witness interested in the outcome? An interested witness is not
+/// disbelieved — they are DISCOUNTED, which is a different and fairer thing.
+provide let isInterested = (w: Witness) => {
+  match (w) {
+    Retainer(_) => true,
+    Companion => true,
+    TheAccused => true,
+    _ => false,
+  }
+}
+
+/// Which house this witness serves, if any. TECHNIQUE: option — the answer is
+/// genuinely absent for a stranger, and the type says so.
+provide let servesHouse = (w: Witness) => {
+  match (w) {
+    Retainer(h) => Some(h),
+    Clerk(_) => None,
+    _ => None,
+  }
+}
+
+/// Two witnesses bound to the SAME house are not two witnesses. This is the
+/// oldest rule in evidence and the game should have it.
+provide let sameInterest = (a: Witness, b: Witness) => {
+  match ((servesHouse(a), servesHouse(b))) {
+    (Some(x), Some(y)) => x == y,
+    _ => false,
+  }
+}
+
+// -----------------------------------------------------------------------------
+// 1. WHAT THEY SAY
+//
+// TECHNIQUE: adt + option. An account may be partial. A witness who saw the
+// blow but not who struck it has genuinely useful testimony, and a record that
+// forces them to name somebody produces a lie.
+// -----------------------------------------------------------------------------
+
+provide record Account {
+  witness: Witness,
+  sawActor: Option<Number>,     // who did it, if they could tell
+  sawAct: Option<Number>,       // what was done, if they could tell
+  atTurn: Option<Number>,       // when, if they can say
+  certain: Bool,
+}
+
+provide let accountOf = (
+  wKind: Number,
+  wArg: Number,
+  actor: Number,          // -1 for "could not say"
+  act: Number,            // -1 for "could not say"
+  turn: Number,           // -1 for "could not say"
+  certain: Number,
+) => {
+  {
+    witness: witnessOf(wKind, wArg),
+    sawActor: if (actor < 0) None else Some(actor),
+    sawAct: if (act < 0) None else Some(act),
+    atTurn: if (turn < 0) None else Some(turn),
+    certain: certain == 1,
+  }
+}
+
+/// How much of the story does this account actually cover?
+provide let completeness = (a: Account) => {
+  let c1 = match (a.sawActor) { Some(_) => 1, None => 0 }
+  let c2 = match (a.sawAct) { Some(_) => 1, None => 0 }
+  let c3 = match (a.atTurn) { Some(_) => 1, None => 0 }
+  c1 + c2 + c3
+}
+
+/// The weight this account carries: credibility, scaled by how much of it the
+/// witness could actually see, and discounted if they hedge.
+provide let accountWeight = (a: Account) => {
+  let base = credibility(a.witness) * completeness(a)
+  let hedged = if (a.certain) base else idiv(base * 2, 3)
+  if (isInterested(a.witness)) idiv(hedged * 2, 3) else hedged
+}
+
+/// An account that says nothing at all. Worth exactly nothing, and the type
+/// makes that unmistakable rather than leaving a zero to be interpreted.
+provide let isEmpty = (a: Account) => completeness(a) == 0
+
+// -----------------------------------------------------------------------------
+// 2. WHERE ACCOUNTS DISAGREE
+//
+// TECHNIQUE: matching over PAIRS of Options. This is the section that justifies
+// the language choice: "these two accounts conflict" is a statement about the
+// shapes of two partial values, and there are exactly four cases per field.
+//
+// Two accounts that BOTH saw the actor and named different people conflict.
+// Two where one saw nothing do NOT conflict — silence is not contradiction,
+// and a system that treats it as such will convict on absence.
+// -----------------------------------------------------------------------------
+
+provide enum Conflict {
+  Agree,
+  Silent,           // at least one had nothing to say on this point
+  Contradict,
+}
+
+provide let compareField = (x: Option<Number>, y: Option<Number>) => {
+  match ((x, y)) {
+    (Some(a), Some(b)) => if (a == b) Agree else Contradict,
+    (None, None) => Silent,
+    (Some(_), None) => Silent,
+    (None, Some(_)) => Silent,
+  }
+}
+
+provide let conflictIndex = (c: Conflict) => {
+  match (c) {
+    Agree => 0,
+    Silent => 1,
+    Contradict => 2,
+  }
+}
+
+/// Do these two accounts contradict each other on any point?
+provide let contradicts = (a: Account, b: Account) => {
+  let f1 = compareField(a.sawActor, b.sawActor)
+  let f2 = compareField(a.sawAct, b.sawAct)
+  let f3 = compareField(a.atTurn, b.atTurn)
+  let isC = (c: Conflict) => match (c) { Contradict => true, _ => false }
+  isC(f1) || isC(f2) || isC(f3)
+}
+
+/// Do they positively corroborate — agreeing on at least one substantive point?
+/// Two silences are not corroboration, which is the trap this avoids.
+provide let corroborates = (a: Account, b: Account) => {
+  let f1 = compareField(a.sawActor, b.sawActor)
+  let f2 = compareField(a.sawAct, b.sawAct)
+  let f3 = compareField(a.atTurn, b.atTurn)
+  let isA = (c: Conflict) => match (c) { Agree => true, _ => false }
+  (isA(f1) || isA(f2) || isA(f3)) && !contradicts(a, b)
+}
+
+/// Corroboration from a witness of the SAME interest is worth much less. Two
+/// retainers of one house agreeing is one account, not two.
+provide let corroborationWeight = (a: Account, b: Account) => {
+  if (!corroborates(a, b)) 0
+  else if (sameInterest(a.witness, b.witness)) 2
+  else 6
+}
+
+// -----------------------------------------------------------------------------
+// 3. THE RECORD
+// -----------------------------------------------------------------------------
+
+provide record Record {
+  accounts: List<Account>,
+}
+
+provide let newRecord = () => { accounts: [] }
+
+provide let depose = (r: Record, a: Account) => {
+  { accounts: [a, ...r.accounts] }
+}
+
+provide let accountCount = (r: Record) => List.length(r.accounts)
+
+provide let totalWeight = (r: Record) => {
+  List.reduce((acc, a) => acc + accountWeight(a), 0, r.accounts)
+}
+
+/// Every pair, checked. A fold over the list, inside a fold over the list —
+/// which for a handful of witnesses is exactly the right amount of cleverness.
+provide let contradictionCount = (r: Record) => {
+  let rec pairs = (rest, n) => {
+    match (rest) {
+      [] => n,
+      [a, ...tail] => {
+        let against = List.length(List.filter(b => contradicts(a, b), tail))
+        pairs(tail, n + against)
+      },
+    }
+  }
+  pairs(r.accounts, 0)
+}
+
+provide let corroborationCount = (r: Record) => {
+  let rec pairs = (rest, n) => {
+    match (rest) {
+      [] => n,
+      [a, ...tail] => {
+        let with_ = List.reduce((acc, b) => acc + corroborationWeight(a, b), 0, tail)
+        pairs(tail, n + with_)
+      },
+    }
+  }
+  pairs(r.accounts, 0)
+}
+
+/// Was there a clerk present? The single most consequential fact about any
+/// deed in this game, because a clerk means the Register knows.
+provide let hasClerk = (r: Record) => {
+  List.length(List.filter(a => match (a.witness) {
+    Clerk(_) => true,
+    _ => false,
+  }, r.accounts)) > 0
+}
+
+/// The number of DISINTERESTED accounts. What a careful bench actually counts.
+provide let disinterestedCount = (r: Record) => {
+  List.length(List.filter(a => !isInterested(a.witness) && !isEmpty(a), r.accounts))
+}
+
+// -----------------------------------------------------------------------------
+// 4. THE FINDING
+//
+// TECHNIQUE: result. The Register can decline to enter a finding at all, and
+// the reason is data. A caller cannot read the finding without confronting the
+// possibility that there is not one — which is the whole argument for Result
+// over a sentinel.
+// -----------------------------------------------------------------------------
+
+provide enum NotFound {
+  NoAccounts,
+  AllSilent,              // people spoke, nobody said anything
+  Irreconcilable(Number), // how many contradictions
+  OnlyTheAccused,         // the only account is the interested party's own
+}
+
+provide record Finding {
+  actor: Number,
+  act: Number,
+  weight: Number,
+  corroborated: Number,
+  entered: Bool,          // true when a clerk was present: it is in the Register
+}
+
+/// The most-supported value for a field, by summed account weight.
+/// TECHNIQUE: folds — the winner is derived, never accumulated.
+provide let strongestActor = (r: Record) => {
+  let named = List.filter(a => match (a.sawActor) { Some(_) => true, None => false }, r.accounts)
+  match (named) {
+    [] => None,
+    _ => {
+      let best = List.reduce(
+        (acc, a) => {
+          let who = match (a.sawActor) { Some(x) => x, None => 0 }
+          let w = List.reduce(
+            (sum, b) => {
+              let bw = match (b.sawActor) { Some(y) => if (y == who) accountWeight(b) else 0, None => 0 }
+              sum + bw
+            },
+            0,
+            named,
+          )
+          let (bw, bwho) = acc
+          if (w > bw) (w, who) else acc
+        },
+        (0, 0),
+        named,
+      )
+      let (w, who) = best
+      if (w > 0) Some((who, w)) else None
+    },
+  }
+}
+
+provide let strongestAct = (r: Record) => {
+  let named = List.filter(a => match (a.sawAct) { Some(_) => true, None => false }, r.accounts)
+  match (named) {
+    [] => None,
+    _ => {
+      let best = List.reduce(
+        (acc, a) => {
+          let what = match (a.sawAct) { Some(x) => x, None => 0 }
+          let w = List.reduce(
+            (sum, b) => {
+              let bw = match (b.sawAct) { Some(y) => if (y == what) accountWeight(b) else 0, None => 0 }
+              sum + bw
+            },
+            0,
+            named,
+          )
+          let (bw, bwhat) = acc
+          if (w > bw) (w, what) else acc
+        },
+        (0, 0),
+        named,
+      )
+      let (w, what) = best
+      if (w > 0) Some((what, w)) else None
+    },
+  }
+}
+
+/// Enter a finding, or say why not.
+provide let find = (r: Record, tolerance: Number) => {
+  if (accountCount(r) == 0) Err(NoAccounts)
+  else if (totalWeight(r) == 0) Err(AllSilent)
+  else if (contradictionCount(r) > tolerance) Err(Irreconcilable(contradictionCount(r)))
+  else if (disinterestedCount(r) == 0 && accountCount(r) == 1) Err(OnlyTheAccused)
+  else {
+    match ((strongestActor(r), strongestAct(r))) {
+      (Some((who, w1)), Some((what, w2))) => Ok({
+        actor: who,
+        act: what,
+        weight: w1 + w2,
+        corroborated: corroborationCount(r),
+        entered: hasClerk(r),
+      }),
+      _ => Err(AllSilent),
+    }
+  }
+}
+
+provide let findingCode = (res: Result<Finding, NotFound>) => {
+  match (res) {
+    Ok(_) => -1,
+    Err(NoAccounts) => 0,
+    Err(AllSilent) => 1,
+    Err(Irreconcilable(_)) => 2,
+    Err(OnlyTheAccused) => 3,
+  }
+}
+
+provide let findingActor = (res: Result<Finding, NotFound>) => {
+  match (res) { Ok(f) => f.actor, Err(_) => -1 }
+}
+
+provide let findingAct = (res: Result<Finding, NotFound>) => {
+  match (res) { Ok(f) => f.act, Err(_) => -1 }
+}
+
+provide let findingWeight = (res: Result<Finding, NotFound>) => {
+  match (res) { Ok(f) => f.weight, Err(_) => 0 }
+}
+
+provide let findingEntered = (res: Result<Finding, NotFound>) => {
+  match (res) { Ok(f) => if (f.entered) 1 else 0, Err(_) => 0 }
+}
+
+// -----------------------------------------------------------------------------
+// 5. THE ABI
+//
+// A record is built from a flat encoding: six numbers per account.
+// -----------------------------------------------------------------------------
+
+provide let recordFromFlat = (flat: List<Number>) => {
+  let rec go = (rest, acc) => {
+    match (rest) {
+      [wK, wA, actor, act, turn, cert, ...tail] =>
+        go(tail, depose(acc, accountOf(wK, wA, actor, act, turn, cert))),
+      _ => acc,
+    }
+  }
+  go(flat, newRecord())
+}
+
+/// A worked example: a clerk who saw everything, a retainer who saw the act but
+/// not the actor, and a companion who is certain of a different actor.
+provide let sampleRecord = () => {
+  recordFromFlat([
+    0, 1, 7, 3, 12, 1,      // clerk of seat 1: actor 7, act 3, turn 12, certain
+    1, 2, -1, 3, 12, 1,     // retainer of house 2: saw the act only
+    2, 0, 9, 3, -1, 0,      // companion: says actor 9, hedging
+  ])
+}
+
+provide let abiSampleAccounts = () => accountCount(sampleRecord())
+provide let abiSampleWeight = () => totalWeight(sampleRecord())
+provide let abiSampleContradictions = () => contradictionCount(sampleRecord())
+provide let abiSampleCorroboration = () => corroborationCount(sampleRecord())
+provide let abiSampleDisinterested = () => disinterestedCount(sampleRecord())
+provide let abiSampleHasClerk = () => if (hasClerk(sampleRecord())) 1 else 0
+
+provide let abiFindCode = (tolerance: Number) => findingCode(find(sampleRecord(), tolerance))
+provide let abiFindActor = (tolerance: Number) => findingActor(find(sampleRecord(), tolerance))
+provide let abiFindAct = (tolerance: Number) => findingAct(find(sampleRecord(), tolerance))
+provide let abiFindWeight = (tolerance: Number) => findingWeight(find(sampleRecord(), tolerance))
+provide let abiFindEntered = (tolerance: Number) => findingEntered(find(sampleRecord(), tolerance))
+
+provide let abiCredibility = (kind: Number, arg: Number) => credibility(witnessOf(kind, arg))
+
+provide let abiAccountWeight = (
+  wKind: Number, wArg: Number, actor: Number, act: Number, turn: Number, cert: Number,
+) => accountWeight(accountOf(wKind, wArg, actor, act, turn, cert))
+
+provide let abiCompareField = (x: Number, y: Number) => {
+  let ox = if (x < 0) None else Some(x)
+  let oy = if (y < 0) None else Some(y)
+  conflictIndex(compareField(ox, oy))
+}
+
+provide let abiEmptyFind = (tolerance: Number) => findingCode(find(newRecord(), tolerance))
+
+// -----------------------------------------------------------------------------
+// 6. SELF-CHECKS
+// -----------------------------------------------------------------------------
+
+/// Silence must never be contradiction. A system that convicts on absence is
+/// the specific failure this whole module exists to avoid.
+provide let checkSilenceIsNotContradiction = () => {
+  let a = accountOf(0, 1, 7, 3, 12, 1)
+  let b = accountOf(3, 0, -1, -1, -1, 1)
+  if (!contradicts(a, b)) 1 else 0
+}
+
+/// But two witnesses naming different actors MUST contradict.
+provide let checkDisagreementIsContradiction = () => {
+  let a = accountOf(0, 1, 7, 3, 12, 1)
+  let b = accountOf(3, 0, 9, 3, 12, 1)
+  if (contradicts(a, b)) 1 else 0
+}
+
+/// Two silences must not corroborate each other.
+provide let checkTwoSilencesDoNotCorroborate = () => {
+  let a = accountOf(3, 0, -1, -1, -1, 1)
+  let b = accountOf(3, 0, -1, -1, -1, 1)
+  if (!corroborates(a, b)) 1 else 0
+}
+
+/// A clerk must outweigh the accused.
+provide let checkClerkOutweighsAccused = () => {
+  if (credibility(Clerk(1)) > credibility(TheAccused)) 1 else 0
+}
+
+/// An interested witness must be DISCOUNTED, not disbelieved: still positive,
+/// but less than the same account from a stranger.
+provide let checkInterestDiscounts = () => {
+  let interested = accountOf(2, 0, 7, 3, 12, 1)
+  let neutral = accountOf(3, 0, 7, 3, 12, 1)
+  let wi = accountWeight(interested)
+  let wn = accountWeight(neutral)
+  if (wi > 0 && wi < wn) 1 else 0
+}
+
+/// Hedging must reduce weight but not to nothing.
+provide let checkHedgingDiscounts = () => {
+  let certain = accountOf(3, 0, 7, 3, 12, 1)
+  let hedged = accountOf(3, 0, 7, 3, 12, 0)
+  let wh = accountWeight(hedged)
+  if (wh > 0 && wh < accountWeight(certain)) 1 else 0
+}
+
+/// An empty account must weigh exactly nothing.
+provide let checkEmptyWeighsNothing = () => {
+  let e = accountOf(3, 0, -1, -1, -1, 1)
+  if (accountWeight(e) == 0 && isEmpty(e)) 1 else 0
+}
+
+/// Two retainers of the same house corroborating must count for less than two
+/// unconnected witnesses doing the same.
+provide let checkSameInterestCountsLess = () => {
+  let a = accountOf(1, 2, 7, 3, 12, 1)
+  let b = accountOf(1, 2, 7, 3, 12, 1)
+  let c = accountOf(3, 0, 7, 3, 12, 1)
+  if (corroborationWeight(a, b) < corroborationWeight(a, c)) 1 else 0
+}
+
+/// An empty record must REFUSE to yield a finding.
+provide let checkEmptyRefuses = () => {
+  if (findingCode(find(newRecord(), 0)) == 0) 1 else 0
+}
+
+/// A record of nothing but silence must refuse too, and for a DIFFERENT reason.
+provide let checkAllSilentRefuses = () => {
+  let r = depose(depose(newRecord(), accountOf(3, 0, -1, -1, -1, 1)),
+                 accountOf(3, 0, -1, -1, -1, 1))
+  if (findingCode(find(r, 0)) == 1) 1 else 0
+}
+
+/// With zero tolerance the sample record must be irreconcilable, because the
+/// companion names a different actor than the clerk.
+provide let checkIrreconcilableAtZero = () => {
+  if (findingCode(find(sampleRecord(), 0)) == 2) 1 else 0
+}
+
+/// With tolerance, it must resolve — and it must resolve in favour of the
+/// CLERK's account, because weight is what decides, not order.
+provide let checkClerkPrevails = () => {
+  let res = find(sampleRecord(), 3)
+  if (findingCode(res) == -1 && findingActor(res) == 7) 1 else 0
+}
+
+/// A finding with a clerk present must be marked as entered in the Register.
+provide let checkEnteredWhenClerkPresent = () => {
+  if (findingEntered(find(sampleRecord(), 3)) == 1) 1 else 0
+}
+
+/// Deposing must not mutate the record deposed from.
+provide let checkImmutable = () => {
+  let a = newRecord()
+  let b = depose(a, accountOf(0, 1, 7, 3, 12, 1))
+  let c = depose(b, accountOf(3, 0, 7, 3, 12, 1))
+  if (accountCount(a) == 0 && accountCount(b) == 1 && accountCount(c) == 2) 1 else 0
+}
+
+/// Every witness kind must round-trip.
+provide let checkRoundTrip = () => {
+  let ok = List.reduce(
+    (acc, n) => acc && witnessIndex(witnessOf(n, 1)) == n,
+    true,
+    [0, 1, 2, 3, 4, 5],
+  )
+  if (ok) 1 else 0
+}
+
+provide let checkAll = () => {
+  checkSilenceIsNotContradiction() +
+    checkDisagreementIsContradiction() +
+    checkTwoSilencesDoNotCorroborate() +
+    checkClerkOutweighsAccused() +
+    checkInterestDiscounts() +
+    checkHedgingDiscounts() +
+    checkEmptyWeighsNothing() +
+    checkSameInterestCountsLess() +
+    checkEmptyRefuses() +
+    checkAllSilentRefuses() +
+    checkIrreconcilableAtZero() +
+    checkClerkPrevails() +
+    checkEnteredWhenClerkPresent() +
+    checkImmutable() +
+    checkRoundTrip()
+}
+
+provide let checkCount = () => 15

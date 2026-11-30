@@ -1,0 +1,24 @@
+{
+  "event": "parcel-promise",
+  "archetype": "flourish",
+  "blurb": "arpeggiated quote \u2014 reward / mount",
+  "source_track": "bgm05.mp3",
+  "quoted_at": 6.19,
+  "quoted_notes": [
+    "G4",
+    "A4",
+    "F#4",
+    "G#4"
+  ],
+  "quoted_hz": [
+    387.6,
+    430.7,
+    366.1,
+    409.1
+  ],
+  "salience": 1.0,
+  "seconds": 1.0,
+  "seed": 7,
+  "derived": true,
+  "excerpt": false
+}

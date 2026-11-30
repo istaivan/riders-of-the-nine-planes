@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "pax": "bundle.pax",
+  "members": [
+    {
+      "name": "card-plain.doi",
+      "arc": "house/card-plain.doi",
+      "bytes": 1331
+    },
+    {
+      "name": "card-seal.doi",
+      "arc": "house/card-seal.doi",
+      "bytes": 8127
+    },
+    {
+      "name": "card-title.dxf",
+      "arc": "house/card-title.dxf",
+      "bytes": 1789
+    },
+    {
+      "name": "crawl-field.doi",
+      "arc": "house/crawl-field.doi",
+      "bytes": 18096
+    },
+    {
+      "name": "crawl-rule.plt",
+      "arc": "house/crawl-rule.plt",
+      "bytes": 4386
+    },
+    {
+      "name": "crawl-strip.tld",
+      "arc": "house/crawl-strip.tld",
+      "bytes": 1552
+    },
+    {
+      "name": "crawl-vanish.dxf",
+      "arc": "house/crawl-vanish.dxf",
+      "bytes": 681
+    },
+    {
+      "name": "crawl-vellum.qoi",
+      "arc": "house/crawl-vellum.qoi",
+      "bytes": 54273
+    },
+    {
+      "name": "still-crowd.tld",
+      "arc": "house/still-crowd.tld",
+      "bytes": 66064
+    },
+    {
+      "name": "still-filing.pcx",
+      "arc": "house/still-filing.pcx",
+      "bytes": 4412
+    },
+    {
+      "name": "still-fire.doi",
+      "arc": "house/still-fire.doi",
+      "bytes": 44003
+    },
+    {
+      "name": "still-firstpress.mac",
+      "arc": "house/still-firstpress.mac",
+      "bytes": 2192
+    },
+    {
+      "name": "still-gate.doi",
+      "arc": "house/still-gate.doi",
+      "bytes": 16213
+    },
+    {
+      "name": "still-holdings.qoi",
+      "arc": "house/still-holdings.qoi",
+      "bytes": 1110
+    },
+    {
+      "name": "still-oath.doi",
+      "arc": "house/still-oath.doi",
+      "bytes": 30874
+    },
+    {
+      "name": "still-winter.scr",
+      "arc": "house/still-winter.scr",
+      "bytes": 6912
+    }
+  ]
+}

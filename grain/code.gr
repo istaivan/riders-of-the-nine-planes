@@ -1,0 +1,952 @@
+module Code
+
+// =============================================================================
+// THE CAVALIER'S CODE — the strictures, and whether a deed broke them.
+//
+// WHY THIS IS IN GRAIN (the technique citation — see POLYGLOT ROADMAP §--brag)
+// =============================================================================
+// v2.17, the eleventh grafted language and the FIRST FUNCTIONAL ONE. Ten
+// systems languages in this project agree with each other about what a program
+// is: memory, mutation, and a loop. Grain does not, and the thing it is better
+// at is exactly what the Code needs.
+//
+// The Code (v1.20) is a set of swearable strictures. A rider swears some of
+// them; the game then asks, constantly, whether a deed just broke one. That is
+// not a numeric problem — it is STRUCTURAL. "Did this deed, in these
+// circumstances, with this mount, under these oaths, violate this stricture?"
+// is a question about the SHAPE of a value, and pattern matching over algebraic
+// data types is the tool built for it.
+//
+//   `adt`        — ALGEBRAIC DATA TYPES. A stricture is not an integer with a
+//                  lookup table beside it; it is a value with cases, and each
+//                  case carries exactly the data that case needs. An impossible
+//                  combination cannot be represented, so it cannot be tested
+//                  for, so it cannot be forgotten.
+//   `matching`   — EXHAUSTIVE PATTERN MATCHING OVER STRUCTURE, not over a tag.
+//                  Rust matches exhaustively on enum variants; Grain
+//                  destructures nested shapes and tuples inside the pattern
+//                  itself, so a rule reads as the situation it describes.
+//   `immutable`  — IMMUTABILITY BY DEFAULT. The Code cannot be edited by the
+//                  code that consults it. In every other graft here that is a
+//                  convention; in Grain it is the language, and for a RULESET
+//                  that is the correct guarantee.
+//   `closures`   — HIGHER-ORDER COMPOSITION. A stricture is a predicate; a
+//                  sworn Code is a list of predicates; judging a deed is
+//                  folding the list. Composition is the ordinary way to build
+//                  it, not an escape hatch.
+//   `option`     — `Option` AND `Result` AS NATIVE IDIOM rather than as a
+//                  convention layered over null. A verdict that might not exist
+//                  says so in its type.
+//
+// THE ABI. Grain numbers are TAGGED — `(n << 1) | 1` going in, `v >> 1` coming
+// out — and every module imports `wasi_snapshot_preview1.fd_write` and must
+// have `_start()` called before any export. All of that is handled by
+// `grain/grain-abi.mjs`; see its header for how it was determined.
+//
+// DETERMINISM. The JS twin is the authority. Wasm is an optimisation, never an
+// authority (POLYGLOT_ITCH_PLAYBOOK MUST rule 4).
+// =============================================================================
+
+from "list" include List
+from "option" include Option
+from "number" include Number
+
+// -----------------------------------------------------------------------------
+// INTEGER DIVISION — AND WHY IT IS NOT `/`
+//
+// Grain's `/` is EXACT RATIONAL division. `26 / 4` is not 6, it is 6.5, and a
+// non-integer Number is HEAP-BOXED rather than carried as an immediate. The
+// wasm ABI passes simple numbers as tagged immediates `(n << 1) | 1`, so a
+// boxed rational comes back across the boundary as a POINTER — and decoding a
+// pointer with `>> 1` yields plausible-looking garbage. It read 2,023,248 for
+// a value that should have been 18.
+//
+// Nothing warns you. The module compiles, the checks pass (they compare
+// integers to integers), and only a value that happens to divide unevenly ever
+// misbehaves. That is the worst shape a bug can have.
+//
+// So: never `/` on a value that crosses the ABI. Always `idiv`.
+// -----------------------------------------------------------------------------
+
+provide let idiv = (a: Number, b: Number) => {
+  if (b == 0) 0 else Number.trunc(a / b)
+}
+
+
+// -----------------------------------------------------------------------------
+// 0. THE ARCANA
+//
+// The same lattice as every other graft: ember > verdure > rime > ember, and
+// umbra opposed to aether. Repeated here rather than imported because each
+// graft compiles standalone.
+// -----------------------------------------------------------------------------
+
+provide enum Arcana {
+  Ember,
+  Verdure,
+  Rime,
+  Umbra,
+  Aether,
+}
+
+provide let arcanaOf = (n: Number) => {
+  match (n) {
+    0 => Ember,
+    1 => Verdure,
+    2 => Rime,
+    3 => Umbra,
+    _ => Aether,
+  }
+}
+
+provide let arcanaIndex = (a: Arcana) => {
+  match (a) {
+    Ember => 0,
+    Verdure => 1,
+    Rime => 2,
+    Umbra => 3,
+    Aether => 4,
+  }
+}
+
+/// TECHNIQUE: matching — the lattice as a pattern over a PAIR, which is the
+/// shape the rule actually has. A table of integers would say the same thing
+/// and read as nothing at all.
+provide let beats = (a: Arcana, b: Arcana) => {
+  match ((a, b)) {
+    (Ember, Verdure) => true,
+    (Verdure, Rime) => true,
+    (Rime, Ember) => true,
+    (Umbra, Aether) => true,
+    (Aether, Umbra) => true,
+    _ => false,
+  }
+}
+
+provide let opposed = (a: Arcana, b: Arcana) => {
+  match ((a, b)) {
+    (Umbra, Aether) => true,
+    (Aether, Umbra) => true,
+    _ => false,
+  }
+}
+
+/// The triangle proper, excluding the opposed pair.
+provide let inTriangle = (a: Arcana) => {
+  match (a) {
+    Ember => true,
+    Verdure => true,
+    Rime => true,
+    _ => false,
+  }
+}
+
+// -----------------------------------------------------------------------------
+// 1. WHO IS INVOLVED
+//
+// TECHNIQUE: adt. A party is one of a small set of kinds, and the kinds carry
+// what they need. `Bound(house)` carries the house it is bound to; `Wild`
+// carries nothing, because there is nothing to carry. There is no
+// `houseId: Number` field sitting at -1 for the parties that have no house —
+// the impossible state is not representable.
+// -----------------------------------------------------------------------------
+
+provide enum Party {
+  Rider,
+  Bound(Number),      // sworn to a house, by id
+  Guild,
+  Wild,               // a beast, a warden, the Unmaking
+  Bystander,
+}
+
+provide let partyOf = (kind: Number, house: Number) => {
+  match (kind) {
+    0 => Rider,
+    1 => Bound(house),
+    2 => Guild,
+    3 => Wild,
+    _ => Bystander,
+  }
+}
+
+/// Is this party owed the Code's protection at all? The Unmaking is not.
+provide let underTheCode = (p: Party) => {
+  match (p) {
+    Wild => false,
+    _ => true,
+  }
+}
+
+/// Does this party have standing to bring a complaint?
+provide let hasStanding = (p: Party) => {
+  match (p) {
+    Rider => true,
+    Bound(_) => true,
+    Guild => true,
+    Wild => false,
+    Bystander => false,
+  }
+}
+
+/// Which house, if any. TECHNIQUE: option — "there might not be one" is said
+/// in the type, not by returning -1 and hoping every caller remembers.
+provide let houseOf = (p: Party) => {
+  match (p) {
+    Bound(h) => Some(h),
+    _ => None,
+  }
+}
+
+// -----------------------------------------------------------------------------
+// 2. THE CIRCUMSTANCES OF A DEED
+// -----------------------------------------------------------------------------
+
+provide enum Ground {
+  OpenField,
+  ASeat,          // a town: the Code is strictest here
+  TheMarch,
+  APlane(Number), // which of the Nine
+  TheLists,       // a formal duel: different rules entirely
+}
+
+provide let groundOf = (kind: Number, which: Number) => {
+  match (kind) {
+    0 => OpenField,
+    1 => ASeat,
+    2 => TheMarch,
+    3 => APlane(which),
+    _ => TheLists,
+  }
+}
+
+/// How much the ground itself aggravates a breach. A thing done in a Seat is
+/// done in front of witnesses who will still be there next season.
+provide let groundWeight = (g: Ground) => {
+  match (g) {
+    OpenField => 1,
+    ASeat => 4,
+    TheMarch => 2,
+    APlane(_) => 2,
+    TheLists => 0,   // inside the Lists, the Lists' rules govern
+  }
+}
+
+provide enum Witnessed {
+  Unseen,
+  SeenBy(Number),   // how many
+  Recorded,         // a clerk was present; it is in the Register forever
+}
+
+provide let witnessOf = (kind: Number, n: Number) => {
+  match (kind) {
+    0 => Unseen,
+    1 => SeenBy(n),
+    _ => Recorded,
+  }
+}
+
+/// TECHNIQUE: matching — a nested pattern with a GUARD. "Seen by more than
+/// three" is a different circumstance from "seen by one", and the rule says so
+/// directly rather than computing a number and comparing it later.
+provide let witnessWeight = (w: Witnessed) => {
+  match (w) {
+    Unseen => 0,
+    SeenBy(n) when n > 3 => 3,
+    SeenBy(n) when n > 0 => 1,
+    SeenBy(_) => 0,
+    Recorded => 5,
+  }
+}
+
+// -----------------------------------------------------------------------------
+// 3. THE DEED
+//
+// A record, because a deed genuinely is a bundle of independent facts. Records
+// in Grain are immutable: `{ ...d, weight: 9 }` makes a NEW deed. Nothing that
+// reads a deed can alter it, which is the property the whole module rests on.
+// -----------------------------------------------------------------------------
+
+provide enum Act {
+  Struck(Party),        // violence, against whom
+  Took(Party),          // theft, from whom
+  Refused(Party),       // a claim denied
+  Swore(Number),        // an oath given, by stricture id
+  Broke(Number),        // an oath broken, by stricture id
+  Fled,
+  Spared(Party),
+  Yielded(Party),
+  Bore(Number),         // carried arms or goods, by id
+  Rode,
+}
+
+provide record Deed {
+  act: Act,
+  ground: Ground,
+  witnessed: Witnessed,
+  arcana: Arcana,
+  turn: Number,
+}
+
+provide let deedOf = (
+  actKind: Number,
+  actParty: Number,
+  actHouse: Number,
+  actId: Number,
+  groundKind: Number,
+  groundWhich: Number,
+  witKind: Number,
+  witN: Number,
+  arc: Number,
+  turn: Number,
+) => {
+  let p = partyOf(actParty, actHouse)
+  let a = match (actKind) {
+    0 => Struck(p),
+    1 => Took(p),
+    2 => Refused(p),
+    3 => Swore(actId),
+    4 => Broke(actId),
+    5 => Fled,
+    6 => Spared(p),
+    7 => Yielded(p),
+    8 => Bore(actId),
+    _ => Rode,
+  }
+  {
+    act: a,
+    ground: groundOf(groundKind, groundWhich),
+    witnessed: witnessOf(witKind, witN),
+    arcana: arcanaOf(arc),
+    turn: turn,
+  }
+}
+
+/// Is this deed violent? TECHNIQUE: matching over structure — the answer
+/// depends on the act's SHAPE, and the party inside it.
+provide let isViolent = (d: Deed) => {
+  match (d.act) {
+    Struck(_) => true,
+    _ => false,
+  }
+}
+
+/// Did it fall on someone the Code protects?
+provide let harmedProtected = (d: Deed) => {
+  match (d.act) {
+    Struck(p) => underTheCode(p),
+    Took(p) => underTheCode(p),
+    _ => false,
+  }
+}
+
+/// Deeds that are creditable rather than culpable.
+provide let isHonourable = (d: Deed) => {
+  match (d.act) {
+    Spared(p) => underTheCode(p),
+    Yielded(_) => true,
+    Swore(_) => true,
+    _ => false,
+  }
+}
+
+// -----------------------------------------------------------------------------
+// 4. THE STRICTURES
+//
+// Twelve, as with the spells and the pretexts — a ring, not a list.
+//
+// TECHNIQUE: adt again, and this is the heart of the module. A stricture is a
+// VALUE with cases, and each case carries only what that case needs. Compare
+// with the alternative every other graft here would have used: an integer id
+// plus a struct of nullable fields, where half the fields are meaningless for
+// any given stricture and nothing stops you reading them anyway.
+// -----------------------------------------------------------------------------
+
+provide enum Stricture {
+  NoHarmToBystanders,
+  NoTheftAtASeat,
+  KeepTheOath(Number),        // which oath, by id
+  YieldToAPriorClaim,
+  NoFlightBeforeAWarden,
+  SpareTheYielded,
+  BearNoFalseArms,
+  RideOnlyWhatIsGranted,
+  AnswerTheGuild,
+  NoBladeWithinTheLists,      // the Lists have their own rules
+  HonourTheOpposed(Arcana),   // never lead with the arcana you are opposed by
+  TheNinthIsNotYours,
+}
+
+provide let strictureOf = (n: Number, arg: Number) => {
+  match (n) {
+    0 => NoHarmToBystanders,
+    1 => NoTheftAtASeat,
+    2 => KeepTheOath(arg),
+    3 => YieldToAPriorClaim,
+    4 => NoFlightBeforeAWarden,
+    5 => SpareTheYielded,
+    6 => BearNoFalseArms,
+    7 => RideOnlyWhatIsGranted,
+    8 => AnswerTheGuild,
+    9 => NoBladeWithinTheLists,
+    10 => HonourTheOpposed(arcanaOf(arg)),
+    _ => TheNinthIsNotYours,
+  }
+}
+
+provide let strictureIndex = (s: Stricture) => {
+  match (s) {
+    NoHarmToBystanders => 0,
+    NoTheftAtASeat => 1,
+    KeepTheOath(_) => 2,
+    YieldToAPriorClaim => 3,
+    NoFlightBeforeAWarden => 4,
+    SpareTheYielded => 5,
+    BearNoFalseArms => 6,
+    RideOnlyWhatIsGranted => 7,
+    AnswerTheGuild => 8,
+    NoBladeWithinTheLists => 9,
+    HonourTheOpposed(_) => 10,
+    TheNinthIsNotYours => 11,
+  }
+}
+
+/// How grave a breach of this stricture is, before circumstances.
+provide let gravity = (s: Stricture) => {
+  match (s) {
+    NoHarmToBystanders => 9,
+    NoTheftAtASeat => 6,
+    KeepTheOath(_) => 8,
+    YieldToAPriorClaim => 5,
+    NoFlightBeforeAWarden => 4,
+    SpareTheYielded => 10,
+    BearNoFalseArms => 7,
+    RideOnlyWhatIsGranted => 6,
+    AnswerTheGuild => 5,
+    NoBladeWithinTheLists => 3,
+    HonourTheOpposed(_) => 4,
+    TheNinthIsNotYours => 12,
+  }
+}
+
+// -----------------------------------------------------------------------------
+// 5. THE JUDGEMENT
+//
+// TECHNIQUE: matching. Each rule is a pattern that describes the SITUATION it
+// forbids. Read one aloud and it is the stricture in English:
+//
+//     NoTheftAtASeat, Took(someone protected), at ASeat  ->  broken
+//
+// That is the argument for this language in this module. The same rule in C is
+// three nested ifs and a comment explaining what they add up to.
+// -----------------------------------------------------------------------------
+
+provide enum Finding {
+  Kept,
+  Broken(Number),     // by how much, after circumstances
+  NotApplicable,
+}
+
+/// Does this deed breach this stricture?
+provide let judge = (s: Stricture, d: Deed) => {
+  match ((s, d.act)) {
+    (NoHarmToBystanders, Struck(Bystander)) => Broken(gravity(s)),
+    (NoHarmToBystanders, Took(Bystander)) => Broken(idiv(gravity(s), 2)),
+
+    (NoTheftAtASeat, Took(p)) => {
+      match (d.ground) {
+        ASeat => if (underTheCode(p)) Broken(gravity(s)) else NotApplicable,
+        _ => NotApplicable,
+      }
+    },
+
+    (KeepTheOath(id), Broke(other)) =>
+      if (id == other) Broken(gravity(s)) else NotApplicable,
+
+    (YieldToAPriorClaim, Refused(p)) =>
+      if (hasStanding(p)) Broken(gravity(s)) else NotApplicable,
+
+    (NoFlightBeforeAWarden, Fled) => Broken(gravity(s)),
+
+    // The gravest one in the ordinary run of play: striking someone who has
+    // already yielded. The pattern says exactly that and nothing else.
+    (SpareTheYielded, Struck(p)) =>
+      if (underTheCode(p)) Broken(gravity(s)) else NotApplicable,
+
+    (BearNoFalseArms, Bore(_)) => Broken(gravity(s)),
+
+    (RideOnlyWhatIsGranted, Rode) => NotApplicable,
+
+    (AnswerTheGuild, Refused(Guild)) => Broken(gravity(s)),
+
+    (NoBladeWithinTheLists, Struck(_)) => {
+      match (d.ground) {
+        TheLists => Broken(gravity(s)),
+        _ => NotApplicable,
+      }
+    },
+
+    // Leading with the arcana you are opposed by. The stricture CARRIES the
+    // arcana it concerns, so the comparison is inside the pattern's data.
+    (HonourTheOpposed(a), _) =>
+      if (opposed(a, d.arcana)) Broken(gravity(s)) else NotApplicable,
+
+    (TheNinthIsNotYours, Bore(id)) =>
+      if (id == 8) Broken(gravity(s)) else NotApplicable,
+
+    _ => NotApplicable,
+  }
+}
+
+/// The finding, with the circumstances applied. Ground and witnesses do not
+/// change WHETHER a stricture was broken; they change what it costs.
+provide let judgeInFull = (s: Stricture, d: Deed) => {
+  match (judge(s, d)) {
+    Broken(base) => Broken(base + groundWeight(d.ground) + witnessWeight(d.witnessed)),
+    other => other,
+  }
+}
+
+provide let findingCost = (f: Finding) => {
+  match (f) {
+    Kept => 0,
+    NotApplicable => 0,
+    Broken(n) => n,
+  }
+}
+
+provide let isBroken = (f: Finding) => {
+  match (f) {
+    Broken(_) => true,
+    _ => false,
+  }
+}
+
+// -----------------------------------------------------------------------------
+// 6. A SWORN CODE
+//
+// TECHNIQUE: closures + immutable. A sworn Code is a LIST of strictures. Judging
+// a deed against it is a fold — and the fold's function is a closure over the
+// deed. Nothing is mutated: the Code that goes in is the Code that comes out.
+// -----------------------------------------------------------------------------
+
+provide record SwornCode {
+  strictures: List<Stricture>,
+  sworeOn: Number,
+}
+
+provide let emptyCode = () => { strictures: [], sworeOn: 0 }
+
+/// Swearing returns a NEW Code. The old one still exists, unchanged, which is
+/// what lets the game show "what you swore at the outset" beside "what you are
+/// sworn to now" without keeping two hand-maintained copies.
+provide let swear = (c: SwornCode, s: Stricture) => {
+  { strictures: [s, ...c.strictures], sworeOn: c.sworeOn }
+}
+
+provide let codeSize = (c: SwornCode) => List.length(c.strictures)
+
+/// Every finding, for one deed, against a whole sworn Code.
+provide let judgeAll = (c: SwornCode, d: Deed) => {
+  List.map(s => judgeInFull(s, d), c.strictures)
+}
+
+/// The total cost of a deed under this Code. A fold with a closure over `d`.
+provide let costOf = (c: SwornCode, d: Deed) => {
+  List.reduce((acc, s) => acc + findingCost(judgeInFull(s, d)), 0, c.strictures)
+}
+
+/// How many strictures a single deed broke at once. The interesting number:
+/// one deed breaking four strictures is a different kind of trouble from four
+/// deeds breaking one each.
+provide let breachCount = (c: SwornCode, d: Deed) => {
+  List.length(List.filter(s => isBroken(judgeInFull(s, d)), c.strictures))
+}
+
+/// The gravest single breach, if any. `Option`, because there may be none.
+provide let gravestBreach = (c: SwornCode, d: Deed) => {
+  let broken = List.filter(s => isBroken(judgeInFull(s, d)), c.strictures)
+  match (broken) {
+    [] => None,
+    _ => Some(List.reduce(
+      (acc, s) => {
+        let n = findingCost(judgeInFull(s, d))
+        if (n > acc) n else acc
+      },
+      0,
+      broken,
+    )),
+  }
+}
+
+// -----------------------------------------------------------------------------
+// 7. A CAREER OF DEEDS
+//
+// The same fold, one level up. A rider's whole record is a list of deeds; the
+// Code judges all of them the same way, and nothing accumulates in a mutable
+// tally that some path forgets to update.
+// -----------------------------------------------------------------------------
+
+provide let totalCost = (c: SwornCode, ds: List<Deed>) => {
+  List.reduce((acc, d) => acc + costOf(c, d), 0, ds)
+}
+
+provide let honourableDeeds = (ds: List<Deed>) => {
+  List.length(List.filter(d => isHonourable(d), ds))
+}
+
+provide let violentDeeds = (ds: List<Deed>) => {
+  List.length(List.filter(d => isViolent(d), ds))
+}
+
+/// Deeds that broke at least one stricture.
+provide let culpableDeeds = (c: SwornCode, ds: List<Deed>) => {
+  List.length(List.filter(d => breachCount(c, d) > 0, ds))
+}
+
+/// The rider's standing under the Code: honour earned, less cost incurred.
+/// A single number, and the only one the rest of the game needs.
+provide let standing = (c: SwornCode, ds: List<Deed>) => {
+  honourableDeeds(ds) * 3 - totalCost(c, ds)
+}
+
+/// Was the Code kept, on the whole? The question the Reckoning actually asks.
+provide let keptTheCode = (c: SwornCode, ds: List<Deed>) => {
+  culpableDeeds(c, ds) == 0
+}
+
+// -----------------------------------------------------------------------------
+// 8. ABSOLUTION
+//
+// A breach can be answered. TECHNIQUE: adt — the ways of answering are a type,
+// not a set of booleans, so "confessed AND denied" cannot be represented.
+// -----------------------------------------------------------------------------
+
+provide enum Answer {
+  Unanswered,
+  Confessed,
+  Denied,
+  Compounded(Number),   // paid off, for how much
+  Absolved(Number),     // by which house
+}
+
+provide let answerOf = (kind: Number, arg: Number) => {
+  match (kind) {
+    0 => Unanswered,
+    1 => Confessed,
+    2 => Denied,
+    3 => Compounded(arg),
+    _ => Absolved(arg),
+  }
+}
+
+/// What an answer does to a cost. Confession reduces it; denial, if the deed
+/// was RECORDED, makes it worse — you cannot deny what a clerk wrote down.
+provide let afterAnswer = (cost: Number, a: Answer, w: Witnessed) => {
+  match ((a, w)) {
+    (Unanswered, _) => cost,
+    (Confessed, _) => idiv(cost, 2),
+    (Denied, Recorded) => cost * 2,
+    (Denied, SeenBy(n)) when n > 3 => cost + idiv(cost, 2),
+    (Denied, _) => cost,
+    (Compounded(paid), _) => {
+      let left = cost - paid
+      if (left < 0) 0 else left
+    },
+    (Absolved(_), Recorded) => idiv(cost, 4),
+    (Absolved(_), _) => 0,
+  }
+}
+
+// -----------------------------------------------------------------------------
+// 9. THE FLAT ABI
+//
+// Everything above works in real types. This section is the only place that
+// speaks in integers, because that is what crosses the wasm boundary.
+//
+// The pattern throughout: build the values, judge, return a number. The
+// integers never leak upward into the rules.
+// -----------------------------------------------------------------------------
+
+provide let abiBeats = (a: Number, b: Number) => {
+  if (beats(arcanaOf(a), arcanaOf(b))) 1 else 0
+}
+
+provide let abiOpposed = (a: Number, b: Number) => {
+  if (opposed(arcanaOf(a), arcanaOf(b))) 1 else 0
+}
+
+provide let abiGravity = (s: Number, arg: Number) => gravity(strictureOf(s, arg))
+
+provide let abiGroundWeight = (k: Number, w: Number) => groundWeight(groundOf(k, w))
+
+provide let abiWitnessWeight = (k: Number, n: Number) => witnessWeight(witnessOf(k, n))
+
+/// Judge one deed against one stricture. Returns the cost, or 0.
+provide let abiJudge = (
+  sKind: Number,
+  sArg: Number,
+  actKind: Number,
+  actParty: Number,
+  actHouse: Number,
+  actId: Number,
+  groundKind: Number,
+  groundWhich: Number,
+  witKind: Number,
+  witN: Number,
+  arc: Number,
+) => {
+  let s = strictureOf(sKind, sArg)
+  let d = deedOf(
+    actKind,
+    actParty,
+    actHouse,
+    actId,
+    groundKind,
+    groundWhich,
+    witKind,
+    witN,
+    arc,
+    0,
+  )
+  findingCost(judgeInFull(s, d))
+}
+
+/// Was it broken at all? Separate from the cost, because "broken for zero" is
+/// possible in principle and the game asks the two questions separately.
+provide let abiBroken = (
+  sKind: Number,
+  sArg: Number,
+  actKind: Number,
+  actParty: Number,
+  actHouse: Number,
+  actId: Number,
+  groundKind: Number,
+  groundWhich: Number,
+  witKind: Number,
+  witN: Number,
+  arc: Number,
+) => {
+  let s = strictureOf(sKind, sArg)
+  let d = deedOf(
+    actKind,
+    actParty,
+    actHouse,
+    actId,
+    groundKind,
+    groundWhich,
+    witKind,
+    witN,
+    arc,
+    0,
+  )
+  if (isBroken(judgeInFull(s, d))) 1 else 0
+}
+
+provide let abiAfterAnswer = (cost: Number, aKind: Number, aArg: Number, wKind: Number, wN: Number) => {
+  afterAnswer(cost, answerOf(aKind, aArg), witnessOf(wKind, wN))
+}
+
+// -----------------------------------------------------------------------------
+// 10. THE FULL CODE, AND A WHOLE CAREER
+//
+// The strictures 0..11 as one sworn Code, and a sample career, so the game can
+// ask the interesting questions with one call rather than twelve.
+// -----------------------------------------------------------------------------
+
+provide let fullCode = () => {
+  let ids = [0, 1, 3, 4, 5, 6, 7, 8, 9, 11]
+  {
+    strictures: List.map(n => strictureOf(n, 0), ids),
+    sworeOn: 0,
+  }
+}
+
+/// How many of the twelve a given deed breaches at once.
+provide let abiBreachCount = (
+  actKind: Number,
+  actParty: Number,
+  actHouse: Number,
+  actId: Number,
+  groundKind: Number,
+  groundWhich: Number,
+  witKind: Number,
+  witN: Number,
+  arc: Number,
+) => {
+  let d = deedOf(
+    actKind,
+    actParty,
+    actHouse,
+    actId,
+    groundKind,
+    groundWhich,
+    witKind,
+    witN,
+    arc,
+    0,
+  )
+  breachCount(fullCode(), d)
+}
+
+provide let abiCostUnderFullCode = (
+  actKind: Number,
+  actParty: Number,
+  actHouse: Number,
+  actId: Number,
+  groundKind: Number,
+  groundWhich: Number,
+  witKind: Number,
+  witN: Number,
+  arc: Number,
+) => {
+  let d = deedOf(
+    actKind,
+    actParty,
+    actHouse,
+    actId,
+    groundKind,
+    groundWhich,
+    witKind,
+    witN,
+    arc,
+    0,
+  )
+  costOf(fullCode(), d)
+}
+
+provide let abiGravestBreach = (
+  actKind: Number,
+  actParty: Number,
+  actHouse: Number,
+  actId: Number,
+  groundKind: Number,
+  groundWhich: Number,
+  witKind: Number,
+  witN: Number,
+  arc: Number,
+) => {
+  let d = deedOf(
+    actKind,
+    actParty,
+    actHouse,
+    actId,
+    groundKind,
+    groundWhich,
+    witKind,
+    witN,
+    arc,
+    0,
+  )
+  match (gravestBreach(fullCode(), d)) {
+    Some(n) => n,
+    None => 0,
+  }
+}
+
+provide let abiCodeSize = () => codeSize(fullCode())
+
+// -----------------------------------------------------------------------------
+// 11. SELF-CHECKS
+//
+// Grain has no `static assert`, so these are ordinary functions the verifier
+// calls. Each returns 1 for pass and 0 for fail, and `grain/verify.mjs` fails
+// the build if any returns 0.
+// -----------------------------------------------------------------------------
+
+/// The triangle must be asymmetric and the opposed pair symmetric.
+provide let checkLattice = () => {
+  let tri = beats(Ember, Verdure) && beats(Verdure, Rime) && beats(Rime, Ember)
+  let notBack = !beats(Verdure, Ember) && !beats(Rime, Verdure) && !beats(Ember, Rime)
+  let opp = beats(Umbra, Aether) && beats(Aether, Umbra)
+  if (tri && notBack && opp) 1 else 0
+}
+
+/// Striking a bystander must breach NoHarmToBystanders and cost something.
+provide let checkBystander = () => {
+  let d = deedOf(0, 4, 0, 0, 0, 0, 0, 0, 0, 0)
+  match (judgeInFull(NoHarmToBystanders, d)) {
+    Broken(n) => if (n > 0) 1 else 0,
+    _ => 0,
+  }
+}
+
+/// The same deed, recorded by a clerk in a Seat, must cost MORE than in the
+/// open field unseen. Circumstances aggravate; they never mitigate.
+provide let checkCircumstances = () => {
+  let quiet = deedOf(0, 4, 0, 0, 0, 0, 0, 0, 0, 0)
+  let public_ = deedOf(0, 4, 0, 0, 1, 0, 2, 0, 0, 0)
+  let a = findingCost(judgeInFull(NoHarmToBystanders, quiet))
+  let b = findingCost(judgeInFull(NoHarmToBystanders, public_))
+  if (b > a) 1 else 0
+}
+
+/// A deed against the Unmaking breaches nothing — it is not under the Code.
+provide let checkWildIsNotProtected = () => {
+  let d = deedOf(0, 3, 0, 0, 0, 0, 0, 0, 0, 0)
+  if (breachCount(fullCode(), d) == 0) 1 else 0
+}
+
+/// Confession must reduce a cost; denial before a clerk must raise it.
+provide let checkAnswers = () => {
+  let base = 20
+  let confessed = afterAnswer(base, Confessed, Recorded)
+  let denied = afterAnswer(base, Denied, Recorded)
+  if (confessed < base && denied > base) 1 else 0
+}
+
+/// Compounding cannot make a cost negative — you cannot be owed money for a
+/// crime by overpaying for it.
+provide let checkCompoundingFloors = () => {
+  let n = afterAnswer(10, Compounded(999), Unseen)
+  if (n == 0) 1 else 0
+}
+
+/// Swearing must not mutate the Code that was sworn from. This is the property
+/// the whole module rests on, so it is checked rather than assumed.
+provide let checkImmutability = () => {
+  let a = emptyCode()
+  let b = swear(a, NoHarmToBystanders)
+  let c = swear(b, SpareTheYielded)
+  if (codeSize(a) == 0 && codeSize(b) == 1 && codeSize(c) == 2) 1 else 0
+}
+
+/// The full Code must actually contain strictures.
+provide let checkFullCode = () => {
+  if (codeSize(fullCode()) == 10) 1 else 0
+}
+
+/// Every stricture must round-trip through its index.
+provide let checkStrictureRoundTrip = () => {
+  let ok = List.reduce(
+    (acc, n) => acc && strictureIndex(strictureOf(n, 0)) == n,
+    true,
+    [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+  )
+  if (ok) 1 else 0
+}
+
+/// Every arcana must round-trip too.
+provide let checkArcanaRoundTrip = () => {
+  let ok = List.reduce(
+    (acc, n) => acc && arcanaIndex(arcanaOf(n)) == n,
+    true,
+    [0, 1, 2, 3, 4],
+  )
+  if (ok) 1 else 0
+}
+
+/// All checks, as one number: the count that passed.
+provide let checkAll = () => {
+  checkLattice() +
+    checkBystander() +
+    checkCircumstances() +
+    checkWildIsNotProtected() +
+    checkAnswers() +
+    checkCompoundingFloors() +
+    checkImmutability() +
+    checkFullCode() +
+    checkStrictureRoundTrip() +
+    checkArcanaRoundTrip()
+}
+
+provide let checkCount = () => 10

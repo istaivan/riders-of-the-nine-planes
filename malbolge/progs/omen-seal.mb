@@ -1,0 +1,36 @@
+# The augurs book: the seal seal, three grades.
+# 6 programs. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# grade clear, fragment 1
+DCBA@?>=~|4Xy1U/S-Q+O)Mn&%Ij"FgD|Bz@awv<]s9Zp6W4l2Si/Pf,M*b(
+`&^$\"CY}@Vz=SwQuOs6qKo2HlFj-Cg*e(>=a$:^!7[Hoooooooooooooooo
+ooooooo\=oZFo+oXo=o@oQ6PoQ9o`o>o+oQ6PoTDo]>o`oGolLo]>o`o8o.o
+.oXoQColKoZ<o"o1o`o6oQ6o#olLo`oQ6PoQ7oTDoo
+# grade clear, fragment 2
+DCBA@?>=~|4X2Vw/St,PqN(Lm%IjG!Ef|Bcyx>_u;\r8Yo5V3Tj0Qg-e+L)J
+`_%]#[!Y}W{>TxRv9OsMq4Jn1Gk.Dh+AeRoooooooooooooooooooooooooo
+oooooooQ9o%olLo]>o`oGolLo`o<olLoQ6PoQ7oTDo!'o`oqMoQ6o0o`oQ6P
+oJo+oXo+olHo/oQ@o'olLoQ@oTDo!'oo
+# grade clouded, fragment 1
+DCBA@?>=~|4Xy1U/S-Q+O)Mn&%Ij"FgD|Bz@awv<]s9Zp6W4l2Si/P-Ndc)J
+`&G]#D!Y}W{UySw:u8Nr5KoIm0FjDhBf)?c&<`Mooooooooooooooooooooo
+ooooooo\=oZFo+oXo=o@oQ6PoQ9o`o>o+oQ6PoTDo]>o`oGolLo`oQ6PoQ7o
+TDo`o<oHo<o3o`oQ7oQ6o1oZFo$o"oTAo!'oo
+# grade clouded, fragment 2
+DCBA@?>=~|4Xy1U/St,P*No'Kl$Hi!Ef|Bc@aw=^t:r8Yo5Vl2S0Qg-Nd*b(
+I&G]#DZ~X|?z=Sw:Pt7MqKo2Hl/Ei,Bf)?cPoooooooooooooooooooooooo
+ooooooo$3olHo/oQ@o'olLoQ@oTDo$(o`olLoZFo+oQ7o$(o`oQColKo"o`o
+Q7oQ6o1o`olIoQ@oQ9o'oQ6oT;oQ@o!'oo
+# grade dark, fragment 1
+DCBA@?>=~|4Xy1U/S-Q+O)Mn&%Ij"FgDe{Abx>_u;s9Zp6W4Uk1Rh.f,d*Ka
+'H^$\"CY}@{>TSw:uOs6LpJn1Gk.Dh+Ae(c&<`#9]~6Z{3Wx0TAooooooooo
+ooooooo\=oZFo+oXo=o@oQ6PoQ9o`oQColKoZ<o"o]>o`olLoZFo+oXoT8oQ
+6o#olLo`oQ6Po`o<oQ@o'oQ6oQ7oTDo`olLoZEoT;oQ@o!'oo
+# grade dark, fragment 2
+DCBA@?>=~|4Xy1U/St,P*No'KlIj"F~D|Bz@x>v<]sr8p6W4Uk1Rh.Oe+c)a
+'H^$E[!Y}@VzTxRv9Os6qKo2HlFj-Cg*@d'=<`#9]~6ZGooooooooooooooo
+oooooooS:oQ6o(oQ6o)ooJo`oZFo+o!o+oXo%oQ6PoHo`oQ@ooMoQ@o!oRo]
+>oQ@o%oQ7oXo$olLo`oBoQ6oXolLoZFoQ6PolLo!'oo

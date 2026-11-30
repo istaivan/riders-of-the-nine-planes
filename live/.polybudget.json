@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "cap_files": 1000,
+  "cap_bytes": 524288000,
+  "tools": {
+    "polyitch": { "files": 67, "bytes": 11500000, "note": "13 languages + glue grafted into live/polyitch (v6.40 rebuild)" },
+    "atelier-vault": { "files": 2510, "bytes": 17405700, "note": "assets/gen.pax: 2510 generated sprites/tiles -> 1 file, pixel-identical (v6.40 tenth-fold)" },
+    "sprite-ledger": { "files": 330, "bytes": 0, "note": "live/polyasset/gen bank: small-palette families packed into sprites.sld + atlas.png" }
+  }
+}

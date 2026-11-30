@@ -1,0 +1,48 @@
+# The augurs book: the bureau seal, three grades.
+# 9 programs. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# grade clear, fragment 1
+DCBA@?>=~|4Xy1U/S-Qr*No'Kl$H"F~DeBz@aw=u;\r8Y6n4Uk1R/g-Nd*Ka
+'H^$\"C~X|VzTxRvPt7Mq4JnHl/EiVoooooooooooooooooooooooooooooo
+ooooooo\=oZFo+oXoQColKoZ<o"o1o`o6oQ6o#olLo`oGo]>o`o<olLoZEoQ
+9o!o`oGo"oXo!o!oTDoQ@o!o$(oo
+# grade clear, fragment 2
+DCBA@?>=~|4Xy1Uv.-Qr*No'Kl$Hi!EfCdzy?`v<]s9Z7o5Vl2j0h.f,Mc)a
+'H^$\"Z~AW{Uy<Rv9Os6q4Jn1GkEiCg*@d'=a$:^8\}54Xy1UBoooooooooo
+ooooooo]>olLoQ6PoT;oT8oQ@oTDo`oQ6PoQ7oTDo`oDoQ6o0o.o1oQ@o!o]
+>o&o,oQ7o%oTDo!'o`o\=oZFo+oXo!/olKoZ<o+oQ6PolKoo
+# grade clear, fragment 3
+DCBA@?>=~|4Xy1Uv.R,PqNo'Kl$H"Fg}Cdz@aw=^t:[q7o5Vl2j0h.Oe+voo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+ooooooolIoZEoQ9o!o`oQ@olHo/oQ@oTDoZEolLoQ@oXooJo/o0o!'oo
+# grade clouded, fragment 1
+DCBA@?>=~|4Xy1Uv.Rs+Op(L&Jk#Gh~DeBcy?`v<t:r8Yon4Uk1Rh.Oe+Lb(
+`&^$\"CY}W{>Tx;vPt7Mq4o2HlFj-Cg*@d>bOooooooooooooooooooooooo
+oooooooV;oQ@oQ7oTDoZEo"oTAo!'o`o\=oZFo+oXoQ6PolKoTAolKoZ<oRo
+*o*oQ9o%o]>o`oGolLo`olKo.oTDoQ@o!oo
+# grade clouded, fragment 2
+DCBA@?>=~|4Xy1Uv.Rs+Op(L&Jk#Gh~DeBcy?`v<t:[q7Xn4l2j0h.f,Mc)J
+`&^$\"CY}@Vz=SwQu8NMq4Jn1lFj-Cg*e(>=a$:^Kooooooooooooooooooo
+oooooooT8oQ@oQ7oTDoZEo"oTAo$(o`olIoZFo$oQBoZFoRo$o"oXolLoZFo
++oXo!/olKoZ<o+oQ6PolKo`oGo]>o`oQ6PoQ7oo
+# grade clouded, fragment 3
+DCBA@?>=~|4Xy1Uv.Rs+O)M'K%I#G!Ef|Bcy?`=u;s9q7Xn4!ooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooQ6oT;oQ@oQ7oXo!o$oXo$olLo]>o`o8o.o.o!'oo
+# grade dark, fragment 1
+DCBA@?>=~|4Xy1U/S-Q+Op(L&Jk#GhEf|Bcyx>v<]:[q7o5m3Tj0h.f,Mc)J
+`&G]#DZ~AW{Uy<RvPt7Mq4o2Hl/EiCgAe(>=a$:^!7[|4Xy1UBoooooooooo
+ooooooo\=oZFo+oXo*oQ6o!oT;o`oZFoQ6PoHo`oQCo%o%oQ7oXo4oZEolLo
+ZFoTDoZ<oJolIo.o!'o`o\=oZFo+oXoQ6PolKoTAolKoZ<oo
+# grade dark, fragment 2
+DCBA@?>=~|4X2V0T.RsPq)Mn&J$H"F~D|Bz@aw=^;\rq7X5m3Tj0h.Oe+L)a
+'H^$\"Z~AW{>Tx;QPt7Mq4Jn1l/EDh+Ae(>b%`:^!7[Hoooooooooooooooo
+ooooooo]>oHo<o3o`olLoZFo+o!o+oXo$o]>o`oQ6Po`oAoQ6o!oT;o`oAoQ
+6o!oRolLoZFoQ6PolLo$(o`oQ6PoQ7oTDo`oGolLoo
+# grade dark, fragment 3
+DCBA@?>=~|4Xy10T.RsPq)M'K%Ij"F~D|Bcy?`v<]s9Zp6Wm3k1Rh.f,Mc)t
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooZFoQ6PoHo`oQCo%o%oQ7oXo4oZEolLoZFoTDoZ<oJolIo.o!'oo

@@ -1,0 +1,40 @@
+# The Rime Expanse, stanchion 2 of nine.
+# 7 fragments. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# fragment 1
+DCBA@?>=~|4X2V0TuRs+Op(Lm%Ij"FgDe{Abx>_<]s9q7Xn4U2Si/g-e+L)J
+`&^$E[!BX|?Uy<RvPtNr5KoImGk.i,Bf)?c&<`#9]Joooooooooooooooooo
+ooooooo\=o+o(o`o!-oS9o\Eo$4o`oS?oV8o`oS:o!o\=o`o\=o+o(o`o$4o
+"oS:oVDo$3oS6o?o#o\=o+o(o`o!-oS9o\Eo$4oo
+# fragment 2
+DCBA@?>=~|4Xy1UvSt,P*N(LmJk#Gh~D|Bcy?w=u;\r8p6W4Uk1Rh.O,Mc)J
+`&^$E[!BX|?z=Sw:PtNr5Ko2HlFj-Cg*e(>b%;_"8\}5YFoooooooooooooo
+oooooooS?oV8o`o\=o+o(o`oV8o$3o"o\EoEo#oS?o"o`oS?oV8o`o$4oS9o
+$oS:oVDo`o$3onKo8o!-o\=o$oqMo`onLoS@o$.o\=oo
+# fragment 3
+DCBA@?>=~|4Xy1UvSt,Pq)Mn&Jk#G!EfCdz@x>_<]s9Zp6W4Uk1Rh.O,Mc)J
+`&G]#D!BX|Vz=x;Qu8NrLpJn1l/Ei,Bf)d'=a;_"]~6Z{3WDoooooooooooo
+ooooooonLo$3o`o$.oV8o\Fo$3o%o`oS?o"o`o\=oS9o`o$4oS9o`o$.oS:o
+$4o`oS?o"o`onLoS?o*o$o`o$4oS9o`oS?o"o`o\=oS9oo
+# fragment 4
+DCBA@?>=~|4X2Vw/StQr*No'K%IjGh~D|Bc@aw=u;\r8Y6Wm3Tj0Qg-e+L)J
+`&G]#DZ~X|?Uy<RvPt7r5Ko2HlFjDh+Ae(>b%;_Loooooooooooooooooooo
+oooooooqMo2o\<o`o\=oS9o!o`oS?o'o`oqMo2o\<o`oV8o\=oS9o#o`o_Go
+S9o_>o,oS:oVDoBo`onLoS?o"o+oS9o\<o\=oo
+# fragment 5
+DCBA@?>=~|4Xy1Uv.R,Pq)M'KlIj"Fg}Cdz@a>_u;\r8p6n4Uk1Rh.Oe+L)J
+`&G]#DZ~X|?Uy<RvPt7MqKoImGk.Dh+Ae?c&<`#^!7[5Y3WDoooooooooooo
+ooooooo_Go$.o\Eo*o!-o#o`o$.oS:o$4o`onLoS?o"o+oS9o\<o\=o`o$3o
+nKo!-o#oV;o\=o*oS9o"o?o#o\Fo$3o$oV;o`o\=o+o(oo
+# fragment 6
+DCBA@?>=~|4X2Vw/S-Qr*NoLm%I#G!EfCdz@x>_u;s9Z7Xn4Uk1R/Pf,d*b(
+I&G]#DZ~AW{>Tx;Qu8s6LpJn1l/EiCgAe(c&<`#9]7[Hoooooooooooooooo
+oooooooV;oHo!-o#o!'o`o\=o+o(o`oV;oHo!-o#o`oS?oV8o`o\=o+o(o`o
+nLoS@oS9o\Eo$3o`oS9o'o`o\=o+o(o`o$.oS6o"oo
+# fragment 7
+DCBA@?>=~|4X2VwTu-Q+O)Mn&JkHi!Ef|Bcy?`v<t:r8%ooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooS9o"o`o\=o+o$oV8o`oV;o\Eo$.oS:o(o?oo

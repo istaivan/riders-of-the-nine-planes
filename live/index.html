@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, interactive-widget=resizes-visual" />
+    <title>Riders of the Nine Planes</title>
+    <meta name="description" content="A mixed-ASCII roguelike of momentum-magic: build speed on an exotic mount, then spend it all in one charge. Nine planes, twenty-four mounts, one Seal." />
+    <meta name="theme-color" content="#07070c" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Nine Planes" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob:; worker-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+    <!--
+      SELF-CONTAINED BUILD. V1251_OFFLINE_LOCKDOWN V1202_CACHE Zero CDN imports, zero
+      remote fonts, zero external services: rot.js, three.js, all Wasm modules, the
+      local offline Python runtime, and every asset ship locally and run 100% offline. All paths are
+      relative, lowercase and forward-slashed — itch.io serves from Linux and
+      its lookups are case-sensitive.
+    -->
+    <!-- Inline favicon: the rider's glyph on the void. No extra request. -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2307070c'/%3E%3Ctext x='32' y='47' font-size='46' font-family='monospace' fill='%23e8c268' text-anchor='middle'%3E%CF%98%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./game-defaults.css" />
+    <script src="./game-defaults.js" defer></script>
+    <script type="importmap">
+      {
+        "imports": {
+          "rot-js": "./vendor/rot.js",
+          "three": "./vendor/three.js",
+          "./src/game.js": "./src/game.js?v=12.51",
+          "./src/panes.js": "./src/panes.js?v=12.51",
+          "./src/screens.js": "./src/screens.js?v=12.51",
+          "./src/battlefield.js": "./src/battlefield.js?v=12.51",
+          "./src/interregnum.js": "./src/interregnum.js?v=12.51",
+          "./src/journey.js": "./src/journey.js?v=12.51",
+          "./src/housebook.js": "./src/housebook.js?v=12.51",
+          "./src/houseplate.js": "./src/houseplate.js?v=12.51",
+          "./src/boardplate.js": "./src/boardplate.js?v=12.51",
+          "./src/successionplate.js": "./src/successionplate.js?v=12.51",
+          "./src/polyglot.js": "./src/polyglot.js?v=12.51",
+          "./src/linecount.js": "./src/linecount.js?v=12.51",
+          "./src/townwalls.js": "./src/townwalls.js?v=12.51",
+          "./src/motive.js": "./src/motive.js?v=12.51",
+          "./src/parley.js": "./src/parley.js?v=12.51",
+          "./src/steamach.js": "./src/steamach.js?v=12.51",
+          "./src/peerage.js": "./src/peerage.js?v=12.51",
+          "./src/column.js": "./src/column.js?v=12.51",
+          "./src/battleground.js": "./src/battleground.js?v=12.51",
+          "./src/holding.js": "./src/holding.js?v=12.51",
+          "./src/exchequer.js": "./src/exchequer.js?v=12.51",
+          "./src/fortcraft.js": "./src/fortcraft.js?v=12.51",
+          "./src/siege.js": "./src/siege.js?v=12.51",
+          "./src/regard.js": "./src/regard.js?v=12.51",
+          "./src/agents.js": "./src/agents.js?v=12.51",
+          "./src/storesplate.js": "./src/storesplate.js?v=12.51",
+          "./src/mounttraits.js": "./src/mounttraits.js?v=12.51",
+          "./src/skyfight.js": "./src/skyfight.js?v=12.51",
+          "./src/skyanim.js": "./src/skyanim.js?v=12.51",
+          "./src/wingrig.js": "./src/wingrig.js?v=12.51",
+          "./src/truebodies.js": "./src/truebodies.js?v=12.51",
+          "./polyasset/forms/bodykit.js": "./polyasset/forms/bodykit.js?v=12.51",
+          "./src/skyterror.js": "./src/skyterror.js?v=12.51",
+          "./src/tailspikes.js": "./src/tailspikes.js?v=12.51",
+          "./src/tailstrike.js": "./src/tailstrike.js?v=12.51",
+          "./src/pursuit.js": "./src/pursuit.js?v=12.51",
+          "./src/chasm.js": "./src/chasm.js?v=12.51",
+          "./src/onecount.js": "./src/onecount.js?v=12.51",
+          "./src/beastforms.js": "./src/beastforms.js?v=12.51",
+          "./src/skyruns.js": "./src/skyruns.js?v=12.51",
+         "./src/battleopt.js": "./src/battleopt.js?v=12.51",
+          "./src/dragons.js": "./src/dragons.js?v=12.51",
+          "./src/levypeople.js": "./src/levypeople.js?v=12.51",
+          "./src/vectorfont.js": "./src/vectorfont.js?v=12.51",
+          "./src/unithover.js": "./src/unithover.js?v=12.51",
+          "./src/blinkfx.js": "./src/blinkfx.js?v=12.51",
+          "./src/skywords.js": "./src/skywords.js?v=12.51",
+          "./src/mountramp.js": "./src/mountramp.js?v=12.51",
+          "./src/contours.js": "./src/contours.js?v=12.51",
+          "./src/wardenposts.js": "./src/wardenposts.js?v=12.51",
+          "./src/renown.js": "./src/renown.js?v=12.51",
+          "./src/cognomen.js": "./src/cognomen.js?v=12.51",
+          "./src/fieldreinforce.js": "./src/fieldreinforce.js?v=12.51",
+          "./src/mountyank.js": "./src/mountyank.js?v=12.51",
+          "./src/planesiege.js": "./src/planesiege.js?v=12.51",
+          "./src/castertactics.js": "./src/castertactics.js?v=12.51",
+          "./src/wolfplate.js": "./src/wolfplate.js?v=12.51",
+          "./src/town.js": "./src/town.js?v=12.51"
+        }
+      }
+    </script>
+    <!-- V1203_PANE_KEYS V1181_FARTHER V1180_BAR_ACTS: Bump every ?v= with VERSION on each ship.
+         V1179_CACHE_BUST: a stale cached module blacked the title on itch. -->
+    <style>
+      :root {
+        --safe-top: env(safe-area-inset-top, 0px);
+        --safe-right: env(safe-area-inset-right, 0px);
+        --safe-bottom: env(safe-area-inset-bottom, 0px);
+        --safe-left: env(safe-area-inset-left, 0px);
+      }
+      html, body, #game-container { width: 100%; height: 100%; margin: 0; padding: 0; background: #050505; overflow: hidden; }
+      html { height: 100%; height: 100dvh; }
+      body {
+        touch-action: none;
+        font-family: ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, monospace;
+        overscroll-behavior: none;
+        -webkit-text-size-adjust: 100%;
+        text-size-adjust: 100%;
+        -webkit-touch-callout: none;
+      }
+      canvas { display: block; touch-action: none; }
+
+      /* ── three.js plane-depth layer, behind the ASCII grid ─────────────── */
+      #depth-layer {
+        position: fixed; inset: 0; z-index: 0; pointer-events: none;
+        opacity: 0.9;
+      }
+      #game-container { position: relative; z-index: 1; }
+
+      /* ── MUSIC HUD ─────────────────────────────────────────────────────── */
+      #music-hud {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+        display: flex; align-items: center; gap: 10px;
+        padding: 5px 12px;
+        padding-bottom: max(5px, env(safe-area-inset-bottom, 0px));
+        padding-left: max(12px, env(safe-area-inset-left, 0px));
+        padding-right: max(12px, env(safe-area-inset-right, 0px));
+        font: 11px/1.35 ui-monospace, "DejaVu Sans Mono", Consolas, monospace;
+        color: #d9c9a3;
+        background: linear-gradient(to top, rgba(7,7,12,0.86), rgba(7,7,12,0.34));
+        border-top: 1px solid rgba(232, 194, 104, 0.28);
+        backdrop-filter: blur(3px);
+        user-select: none;
+      }
+      #music-hud .mh-note, #music-hud .eighth-note {
+        color: #e8c268; opacity: 0.95; font-size: 14px;
+        display: inline-block;
+        animation: bobNote 0.8s ease-in-out infinite alternate;
+      }
+      #music-hud .eighth-note.right { animation-delay: 0.4s; }
+      @keyframes bobNote {
+        from { transform: translateY(0); }
+        to { transform: translateY(-6px); }
+      }
+      #music-hud #track-title {
+        color: #bfe9ff; white-space: nowrap; overflow: hidden;
+        text-overflow: ellipsis; max-width: 34vw;
+        display: inline-block; vertical-align: middle;
+      }
+      /* V1185_MARQUEE / V1194 — the album had no width of its own: a long one pushed the buttons. */
+      #music-hud #music-album {
+        color: #e8c268; opacity: 0.75; white-space: nowrap; overflow: hidden;
+        text-overflow: ellipsis; max-width: 26vw;
+        display: inline-block; vertical-align: middle;
+      }
+      #music-hud .mh-spacer { flex: 1 1 auto; }
+      #music-hud button {
+        background: rgba(20,18,28,0.8); color: #d9c9a3;
+        border: 1px solid rgba(232,194,104,0.35); border-radius: 3px;
+        padding: 2px 7px; font: inherit; cursor: pointer;
+        transition: background 120ms, border-color 120ms;
+      }
+      #music-hud button:hover { background: rgba(52,40,20,0.95); border-color: #e8c268; color: #fff; }
+      #music-hud label { display: inline-flex; align-items: center; gap: 4px; opacity: 0.9; }
+      #music-hud input[type=range] {
+        width: 72px; accent-color: #e8c268; height: 14px; cursor: pointer;
+      }
+      /* v10.90 — the AUTO control: the volume sliders' shape, a little quieter */
+      #music-hud #auto-fire { accent-color: #e8c268; width: 11px; height: 11px; margin: 0; cursor: pointer; }
+      #music-hud label.mh-auto { opacity: 0.75; }
+      #music-hud label.mh-auto.on { opacity: 0.95; color: #8fd6c8; }
+      #music-hud #auto-eager { width: 56px; }
+      @media (max-width: 760px) {
+        #music-hud { font-size: 10px; gap: 6px; padding: 4px 7px; flex-wrap: wrap; }
+        #music-hud #track-title { max-width: 52vw; }
+        #music-hud .mh-services button { padding: 2px 5px; }
+      }
+      @media (pointer: coarse) {
+        #music-hud button { min-height: 36px; min-width: 44px; padding: 6px 10px; }
+        #music-hud input[type=range] { height: 22px; width: 96px; }
+      }
+
+      /* First paint on the Windows wrap: never a black window. */
+      #boot-overlay {
+        position: fixed; inset: 0; z-index: 80;
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        background: #07070c; color: #e8c268;
+        font: 14px/1.4 ui-monospace, "DejaVu Sans Mono", Consolas, monospace;
+        letter-spacing: 0.08em;
+      }
+      #boot-overlay .boot-title { font-size: 18px; margin-bottom: 18px; }
+      #boot-bar {
+        width: min(420px, 70vw); height: 8px;
+        background: rgba(232,194,104,0.15);
+        border: 1px solid rgba(232,194,104,0.45);
+      }
+      #boot-bar > span {
+        display: block; height: 100%; width: 8%;
+        background: #e8c268; transition: width 160ms linear;
+      }
+      #boot-msg { margin-top: 10px; color: #9fb0c0; font-size: 12px; }
+      #boot-overlay.done { display: none; }
+    </style>
+  </head>
+  <body>
+    <div id="boot-overlay" aria-label="Loading">
+      <div class="boot-title">RIDERS OF THE NINE PLANES</div>
+      <div id="boot-bar"><span id="boot-fill"></span></div>
+      <div id="boot-msg">Saddling…</div>
+    </div>
+    <script>
+      window.rnpBoot = {
+        set(pct, msg) {
+          const f = document.getElementById('boot-fill');
+          const m = document.getElementById('boot-msg');
+          if (f) f.style.width = Math.max(4, Math.min(100, Number(pct) || 0)) + '%';
+          if (m && msg) m.textContent = msg;
+        },
+        done() {
+          const el = document.getElementById('boot-overlay');
+          if (el) el.classList.add('done');
+        }
+      };
+      setTimeout(function () {
+        const el = document.getElementById('boot-overlay');
+        if (el && !el.classList.contains('done')) el.classList.add('done');
+      }, 12000);
+    </script>
+    <!-- WebGL depth layer (three.js). Fails soft: if WebGL is unavailable the
+         canvas simply stays empty and the 2D backdrop carries the scene. -->
+    <canvas id="depth-layer"></canvas>
+
+    <div id="game-container"></div>
+
+    <!-- ── NOW PLAYING ──────────────────────────────────────────────────── -->
+    <div id="music-hud" aria-label="Music player">
+      <span class="eighth-note">♪</span>
+      <span id="track-title">—</span>
+      <span class="eighth-note right">♪</span>
+      <span id="music-album"></span>
+      <span class="mh-spacer"></span>
+      <span class="mh-services">
+        <button id="music-spotify"    type="button" tabindex="-1" title="Spotify">Spotify</button>
+        <button id="music-soundcloud" type="button" tabindex="-1" title="SoundCloud">SoundCloud</button>
+        <button id="music-tidal"      type="button" tabindex="-1" title="Tidal">Tidal</button>
+        <button id="music-amazon"     type="button" tabindex="-1" title="Amazon">Amazon</button>
+        <button id="music-apple"      type="button" tabindex="-1" title="Apple Music">Apple</button>
+      </span>
+      <button id="music-shuffle" type="button" tabindex="-1" title="Shuffle the gameplay bed (Shift+M)">⇄</button>
+      <button id="music-mute"    type="button" tabindex="-1" title="Mute music">🔊</button>
+      <label class="mh-auto" id="auto-label" title="Autofire: at the end of your turn, fire a ready offence wand, rod or staff at a sensible target. The slider is how eagerly: low keeps charges back and fires every few turns; high fires every turn and spends the last charge. (v10.90 — the AUTO control)">AUTO <input id="auto-fire" type="checkbox" tabindex="-1" /> <input id="auto-eager" type="range" min="0" max="100" value="50" tabindex="-1" /></label>
+      <label title="Music volume">MUS <input id="music-vol" type="range" min="0" max="100" value="42" /></label>
+      <label title="Sound-effect volume">SFX <input id="sfx-vol" type="range" min="0" max="100" value="70" /></label>
+    </div>
+    <script>/* V1185_MARQUEE — a cut track or album title rolls under the pointer and comes back. */
+      (function () {
+        function arm(id) {
+          var el = document.getElementById(id); if (!el || !el.animate) return; var anim = null;
+          el.addEventListener("mouseenter", function () {
+            var d = el.scrollWidth - el.clientWidth; if (d <= 2) return;
+            el.style.textOverflow = "clip";
+            var out = d / 45 * 1000, back = d / 110 * 1000, total = 700 + out + 900 + back;
+            anim = el.animate([
+              { textIndent: "0px", offset: 0 }, { textIndent: "0px", offset: 700 / total },
+              { textIndent: -d + "px", offset: (700 + out) / total }, { textIndent: -d + "px", offset: (700 + out + 900) / total },
+              { textIndent: "0px", offset: 1 }], { duration: total, iterations: Infinity });
+          });
+          el.addEventListener("mouseleave", function () { if (anim) { anim.cancel(); anim = null; } el.style.textOverflow = ""; });
+        }
+        arm("track-title"); arm("music-album");
+      })();
+    </script>
+
+    <script type="module" src="main.js?v=12.51"></script><!-- V1192_MADE_AN_EXAMPLE --><!-- V1191_THE_REST_KEPT --><!-- V1190_IN_PLAY --><!-- V1189_DOORWAYS --><!-- V1188_CONSUMMATE --><!-- V1187_KEPT --><!-- V1186_UNPROMISED --><!-- V1185_MARQUEE --><!-- V1184_READ_NEVER_WRITTEN --><!-- V1183_LEAVE_WINDOW -->
+    <!-- Native C99 rules kernel. Rebinds RIDER_KERNEL.* to the wasm exports if
+         they load and probe-match the JS twin; otherwise the twin keeps running. -->
+    <script defer src="rider-wasm.js"></script>
+    <script defer src="MusicManager.js"></script>
+    <!-- polyitch: extra-language Wasm modules. The JS client stays the game. -->
+  <script type="module" src="./polyitch/polyitch_glue.js"></script>
+  <!-- polyasset: extra file-format decoders. The PNG/WAV twin stays the fallback. -->
+  <script src="./polyasset/polyasset_glue.js"></script>
+  <!-- polyasset ornaments: pivotal events also sound a phrase quoted from the
+       canon score. Additive and fail-soft — the 48-event bank is unchanged. -->
+  <script src="./polyasset/rider_ornaments.js"></script>
+  <!-- polyasset sound test: the coin-op ROM-test idiom (1943 / Gun.Smoke,
+       MAME F3). Hex-indexed ornaments + the 48-event bank + the catalogue. -->
+  <!-- polyasset: Deluxe Paint IFF ILBM, with CRNG COLOUR CYCLING - the one
+       capability that died with DPaint and nothing since replaced. An
+       indexed palette rotating on a clock is free animation for an engine
+       shaped like this one. -->
+  <script src="./polyasset/ilbm.js"></script>
+  <script src="./polyasset/soundtest.js"></script>
+</body>
+</html>

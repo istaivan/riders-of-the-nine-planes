@@ -1,0 +1,24 @@
+{
+  "event": "stanchiar",
+  "archetype": "swell",
+  "blurb": "crescendo quote \u2014 portal / arrival",
+  "source_track": "bgm07.mp3",
+  "quoted_at": 94.17,
+  "quoted_notes": [
+    "E3",
+    "F#3",
+    "F4",
+    "C6"
+  ],
+  "quoted_hz": [
+    164.1,
+    187.5,
+    351.6,
+    1054.7
+  ],
+  "salience": 0.954,
+  "seconds": 1.3,
+  "seed": 9,
+  "derived": true,
+  "excerpt": false
+}

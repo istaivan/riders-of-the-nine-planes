@@ -1,0 +1,41 @@
+# The Rime Expanse, stanchion 3 of nine.
+# 7 fragments. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# fragment 1
+DCBA@?>=~|4XyVw/St,Pq)Mn&Jk#GhEf|Bc@aw=^t:r8Yo5Vl2j0Q.Oe+Lb(
+I_%]#[!B}@VzTx;Qu8s6LpJnHlYooooooooooooooooooooooooooooooooo
+ooooooo$.o`oS@oS9oS6oV8o$3ouoV8o`o!/oS6o(o$.o\=o+o`o\=o$3o\E
+o$o#o`oqMo2o\<o`o\=o+o(oo
+# fragment 2
+DCBA@?>=~|4Xy1Uv.Rs+Op(Lm%I#Gh~De{Ay?w=^;\r8p6Wm3Tj0Qg-Nd*K(
+I_%]#DZ~AW{>y<RvPt7MqKo2m0FjDhBfSooooooooooooooooooooooooooo
+ooooooo\=o$3o_GoV;o$3oS6oJo\=o\<o!o(o`o!/o!o\=o\=o$3oS6o`o\=
+o+o$.oS:o`oqMo2o\<o!o`oS9o1o1oo
+# fragment 3
+DCBA@?>=~|4Xy1Uv.Rs+Op(L&J$Hi!Ef|Bz@x>_<]s9q7Xn4U2Si/Pf,d*Ka
+'H^$\"C~AW{>Tx;QuOs6Lp3n1Gk.Dh+Ae?c&<`#9]~6Z4XEooooooooooooo
+oooooooS@o$.oS:o$4oV8oAo#onLoS@o(o"o`oS@o(oS6o`o!/oS6o(o$.o\
+=o+o`oV8o\=oS9o#oV8o`oV8oS@oS9o1oS?oS:oVDoBoo
+# fragment 4
+DCBA@?>=~|4X2VwTu-Qr*NoLm%Ij"Fg}Cdz@a>_u;\r8p6Wm3Tj0Qg-N+Lb(
+I_%F#DZ~X|VzTx;v9Os6Lp3Im0k.DhBf)?c&a$:^!7[|4Xy1UBoooooooooo
+oooooooS?o"o`oS?oV8o`o!-oS9o\Eo$4o`o$3oS:o!o\<oVDoS@o`o\=oS9
+o`o\Fo*o*o$o`o$.oS:o$4o`oqMo2o\<o`oS@o$.o_>o$3oo
+# fragment 5
+DCBA@?>=~|4Xy1Uv.R,Pq)Mn&Jk#GhEf|Bcy?`=^t:[q7Xn4l2j0h.Oe+Lb(
+`&^$E"CY}W{>Tx;v9Os6LpJn1Gk.DhBf)d'=a$:^!7[5Yz2VCooooooooooo
+oooooooV;o$3oS6o%o$.oV;oV8o`o$.oS:o`oS@oS9o\<o!o?o#onLoS@o(o
+"o`oS@o(oS6o`o!/oS6o(o$.o\=o+o`oV8oS@oS9o1oV8oo
+# fragment 6
+DCBA@?>=~|4Xy1Uv.RsPq)M'Kl$H"Fg}CdAbx>_u;s9Zp6W4Uk1i/Pf,Mc)J
+'H^$\"CY}@{>Tx;QuOs6q4Jn1GkEiCg*@d>b%;_Loooooooooooooooooooo
+ooooooo$.oS:o$4o`oqMo2o\<o!oV8o`o$4oS9o(oV8o`oS:o!o\=o$(o`oq
+Mo2o\<o`o$.oS6o(o`o$.o\Eo!o(o$.o"oqMoo
+# fragment 7
+DCBA@?>=~|4Xy1Uv.Rs+Op(LmJk#Gh~De{Ab?`v<]s9q7X5Vl2Si/P-Nd*b(
+I_%]#noooooooooooooooooooooooooooooooooooooooooooooooooooooo
+ooooooo$4oqMoS?oS:oVDo`o$.oS:o$4o`oV8oS@o(o`oS?oV8o`oS:o!o\=
+oEoo

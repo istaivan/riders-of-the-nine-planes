@@ -1,0 +1,41 @@
+# The Ember Wastes, stanchion 6 of nine.
+# 7 fragments. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# fragment 1
+DCBA@?>=~|4X2Vw/S-QrOp(Lm%Ij"Fg}C{Ay?`v<]s9Z7Xn4Uk1Rh.Oe+L)J
+`&G]#D!BX|?Uy<Rv9t7MqKoIm0Fj-CgToooooooooooooooooooooooooooo
+oooooooS:o$oS:o(o`o'5o$.oS6oS6o$o(oS6oV8o`o!-o$.o_Go$3o`o\=o
+S9o`oV8o$3o\=o`o\=o+o(oV8o$3oo
+# fragment 2
+DCBA@?>=~|4Xy1Uv.Rs+Op(Lm%I#Gh~D|Bcy?`=^t:[q7Xn4U2Si/g-Nd*b(
+`&G$E[!BX|?Uy<Rv9t7Mq4Jn1Gk.Dh+Ae(c&<`:^!7[|4XEooooooooooooo
+oooooooV8o\=o$.oS:o!-oS@o$oS9o"oV8o`o$.oS:o$4o`o\=o+oS6o(o(o
+`onLo$3oS:o\=o`oS@oS9o_Go$3o!'o`o\=o+o$.o\=oo
+# fragment 3
+DCBA@?>=~|4Xy1UvSt,PqNo'K%Ij"Fg}Cdz@aw=^;\r8p6Wm3k1Rh.O,Mc)a
+'H^$E[!B}@VzTxRv9t7Mq4JnHl/Ei,g*@d>b<`#9]~6Z4XEooooooooooooo
+oooooooS?oV8o`o$.o`o!/o!o\=o\=o$3oS6o`oS6oJo\=o*oS9o`o\=o+o$
+.oS:o`o\=o+o(o`oV8o$3o"o\Eo`o!/o!o&oS9oS6o(oo
+# fragment 4
+DCBA@?>=~|4X2V0Tu-QrOp(L&J$HiFg}Cdz@aw=^;\r8Y6Wm3k1Rh.Oe+Lb(
+I&G]#[!BX|Vz=Sw:u8NrLp3Im0Fj-h+Ae?c=aNoooooooooooooooooooooo
+ooooooo\=o+o$oV8o`oS9o"o(o`o$.oS:o$4o`o$.o`onLo0oS6oV8o$3o`o
+S6oJo\=o*oS9o`o\=o+o$.oS:o`o\=o+o(oo
+# fragment 5
+DCBA@?>=~|4Xy1U/St,PqNo'Kl$Hi!Ef|Bcy?w=u;\r8Yo5V3Tj0Qg-Nd*K(
+I_%]#[!B}@Vz=SwQu8NrLp3Im0k.DhBf)?c=a$_"8\}5YFoooooooooooooo
+oooooooV8o$3o"o\Eo`o$.o'5o\=o$3oS6o?o#onLo$3o`oV;o\<o\=o`o\=
+o+o(o`oS:o\<o&o!/o!oS6o`oS@o(oS6o(o`oV8oS9oo
+# fragment 6
+DCBA@?>=~|4X2Vw/St,Pq)Mn&JkHi!Ef|Bcy?`=^t:[q7X5Vl2Si/Pf,Mc)J
+`&^$E"CY}@Vz=Sw:u8Nr5Ko2m0FjDhBf)d'=a$:^8\6Z{3WDoooooooooooo
+oooooooS:o!o!/oS9o$4oqMo`oS@o$.oV8o`o\=oS9o`oVDo\<o$3oV8oV8o
+Bo`o$.oS:o$4o`oV8oS9o`o\=o+o(o`oVDo\<o*o*o$4oo
+# fragment 7
+DCBA@?>=~|4Xy1Uv.R,P*No'KlIj"Fg}Cdz@aw=^t:[8Yo5m3k1R/Pf,d*K(
+I_%F\"CY}@{>TxRv9OsMq4Jn[ooooooooooooooooooooooooooooooooooo
+ooooooo!-o$.oS:o"o!o\=o`o\Eo$.o\=o$3oS6o`oV8oHo9o`oS?o"o`onL
+o$.oV8o`oV8oHo'5o&o!'oo

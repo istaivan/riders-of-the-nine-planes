@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "pax": "bundle.pax",
+  "members": [
+    {
+      "name": "orn-achievement.doa",
+      "arc": "house/orn-achievement.doa",
+      "ext": ".doa",
+      "bytes": 9395
+    },
+    {
+      "name": "orn-burst.doa",
+      "arc": "house/orn-burst.doa",
+      "ext": ".doa",
+      "bytes": 9395
+    },
+    {
+      "name": "orn-descend.doa",
+      "arc": "house/orn-descend.doa",
+      "ext": ".doa",
+      "bytes": 17664
+    },
+    {
+      "name": "orn-graze.doa",
+      "arc": "house/orn-graze.doa",
+      "ext": ".doa",
+      "bytes": 3773
+    },
+    {
+      "name": "orn-mastery.doa",
+      "arc": "house/orn-mastery.doa",
+      "ext": ".doa",
+      "bytes": 11049
+    },
+    {
+      "name": "orn-portal.doa",
+      "arc": "house/orn-portal.doa",
+      "ext": ".doa",
+      "bytes": 14357
+    },
+    {
+      "name": "orn-coronation.doa",
+      "arc": "house/orn-coronation.doa",
+      "ext": ".doa",
+      "bytes": 14357
+    },
+    {
+      "name": "orn-factor-sale.doa",
+      "arc": "house/orn-factor-sale.doa",
+      "ext": ".doa",
+      "bytes": 9395
+    },
+    {
+      "name": "orn-governor-established.doa",
+      "arc": "house/orn-governor-established.doa",
+      "ext": ".doa",
+      "bytes": 14357
+    },
+    {
+      "name": "orn-governor-posted.doa",
+      "arc": "house/orn-governor-posted.doa",
+      "ext": ".doa",
+      "bytes": 17664
+    },
+    {
+      "name": "orn-great-person.doa",
+      "arc": "house/orn-great-person.doa",
+      "ext": ".doa",
+      "bytes": 11049
+    },
+    {
+      "name": "orn-marcher.doa",
+      "arc": "house/orn-marcher.doa",
+      "ext": ".doa",
+      "bytes": 11049
+    },
+    {
+      "name": "orn-parcel-conquest.doa",
+      "arc": "house/orn-parcel-conquest.doa",
+      "ext": ".doa",
+      "bytes": 3773
+    },
+    {
+      "name": "orn-parcel-folded.doa",
+      "arc": "house/orn-parcel-folded.doa",
+      "ext": ".doa",
+      "bytes": 3773
+    },
+    {
+      "name": "orn-parcel-promise.doa",
+      "arc": "house/orn-parcel-promise.doa",
+      "ext": ".doa",
+      "bytes": 11049
+    },
+    {
+      "name": "orn-parcel-threat.doa",
+      "arc": "house/orn-parcel-threat.doa",
+      "ext": ".doa",
+      "bytes": 17664
+    },
+    {
+      "name": "orn-rung-ascent.doa",
+      "arc": "house/orn-rung-ascent.doa",
+      "ext": ".doa",
+      "bytes": 14357
+    },
+    {
+      "name": "orn-seizure.doa",
+      "arc": "house/orn-seizure.doa",
+      "ext": ".doa",
+      "bytes": 17664
+    },
+    {
+      "name": "orn-sitting.doa",
+      "arc": "house/orn-sitting.doa",
+      "ext": ".doa",
+      "bytes": 11049
+    },
+    {
+      "name": "orn-stanchiar.doa",
+      "arc": "house/orn-stanchiar.doa",
+      "ext": ".doa",
+      "bytes": 14357
+    },
+    {
+      "name": "orn-workshop.doa",
+      "arc": "house/orn-workshop.doa",
+      "ext": ".doa",
+      "bytes": 3773
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# The Ember Wastes, stanchion 5 of nine.
+# 7 fragments. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# fragment 1
+DCBA@?>=~|4X2V0TuRs+Op(Lm%I#GhEf|Bz@aw=u;\9Zp6Wm3T1Rh.Oe+Lb(
+`&G]#D!BX|Vz=Sw:Pt7r5Ko2HlFj-CgAe(>b%;_9]Joooooooooooooooooo
+ooooooo\=o+o(o`o'5oS?oS6o(o`oS@o(oS6o(o`oS?oV8o`oS9o\Eo$4o$o
+S6o`o\=o+o$.oS:o`o!/o\<o!oS:o$oS:oVDoAoo
+# fragment 2
+DCBA@?>=~|4X2VwTu-Qr*N(Lm%IjGh~D|Bcy?`=^t:[q7o5Vl2j0h.Oe+L)J
+`&G]#DZ~A|?UySw:u8Nr5KoIm0Fj-h+Ae?c&<`#^!7[5YFoooooooooooooo
+oooooooS?o"o`o$4oS9o(oV8o`oS:o!o\=o`o!-oS9o"oV8o#o&o$3o`o$.o
+S:o$4o`oS?o"o`o$4oS9o(oV8o`oS:o!o\=o`oVDo#oo
+# fragment 3
+DCBA@?>=~|4Xy1Uv.Rs+OpMn&Jk#Gh~DeBcy?`v<]:[q7Xn4Uk1Rh.O,Mc)a
+'H%F\"Z~AW{UySw:Pt7Mq4Jn1l/EiCg*@d'=a$_"8\}5YFoooooooooooooo
+oooooooS9o\<o\=o$(o`o$.oS:o$4o`onLo$3o`oS@o$.o_>o$3o`oS:o!o`
+onLo0oS6oPo-o'5oS9oS6o`o\=o+o$.o\=o`oV8oS9oo
+# fragment 4
+DCBA@?>=~|4Xy1UvSt,Pq)Mn&J$HiFg}C{Ab?`v<]s9Zp6n4U2Si/Pf,Mc)J
+'H^$E[!Y}@Vz=x;QuOsMq4o2HlFj-Cg*@dQooooooooooooooooooooooooo
+ooooooonLo$3o`o!-o$.o\Eo$o`oS?o"o`o'5oS?oS6o(o`o$.oS:o$4o`oS
+@oS9o#o$3o`o\=o+o(o`oS:o(onKo\=oo
+# fragment 5
+DCBA@?>=~|4Xy1Uv.R,Pq)Mn&JkHi!Ef|Bcy?`v<]:[q7X5Vl2j0Qg-Nd*Ka
+'H^$E"CY}W{UySwQu8NrLp3n1GkEi,Bf@d'b%;_"8\}5Y3WDoooooooooooo
+oooooooV;o$3oS9o#o\Eo$3o`o'5oS?oS:o$4o`o$.o`o!/o!o\=o\=o$3oS
+6o`oS9o"o(o?o#oS?o'o`oqMo2o\<o!o`o_Go$.oS6o(oo
+# fragment 6
+DCBA@?>=~|4Xy1U/S-QrOp(L&Jk#GhEf|Bcy?`v<]s9Zp6W4Uk1R/Pf,Mc)J
+`&^$E[!BX|?Uy<w:Pt7MqKo2Hl/Ei,g*@d'=a;_"]~6Z{3WDoooooooooooo
+ooooooonLoS?o*o$o`oS:o!o\=o`o!-oS6oS9oV8oV8o`o$.o`oVDo\EoS9o
+1oS?oS:oVDo`oV8o$3o"o_Go$(o`oV8oS@o(o`oS?oV8oo
+# fragment 7
+DCBA@?>=~|4X2V0Tu-Q+OpMn&Jk#Gh~DeBcy?w=^t:r8Y6Wm3Tj0Qg-Nd*K(
+I_%F\"Z~A|?UySw:PtNr5KoImZoooooooooooooooooooooooooooooooooo
+oooooooS6o$o)oS@o"o`o$.oS:o$4o`oqMo2o\<o!o`o$3oqMo$3oV8o`o$.
+oS6o(o`onLo-oS9o"oVDoAoo

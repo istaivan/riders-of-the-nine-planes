@@ -1,0 +1,612 @@
+module Reckoning
+
+// =============================================================================
+// THE RECKONING — a career, folded into a verdict.
+//
+// WHY THIS IS IN GRAIN (the technique citation — see POLYGLOT ROADMAP §--brag)
+// =============================================================================
+// v2.17, the third of the Grain graft. `code.gr` judges a single deed;
+// `lists.gr` resolves a single pass. The Reckoning is where a whole run is
+// added up and answered for — and it is the place a functional language most
+// obviously belongs, because a career IS a list and a verdict IS a fold.
+//
+// The thing worth noticing: nothing here accumulates. There is no running
+// tally, no mutable summary object, no "remember to also update the total"
+// path that some branch forgets. Every number below is derived from the list
+// of deeds by a fold, every time it is asked for. That is slower in principle
+// and completely irrelevant in practice — a career is tens of entries, not
+// millions — and it buys a guarantee the other ten grafts cannot make: THE
+// SUMMARY CANNOT DISAGREE WITH THE RECORD, because the summary is not stored.
+//
+//   `result`    — `Result` AS A NATIVE IDIOM. A Reckoning can REFUSE to sit,
+//                 and the refusal carries its reason as data rather than as a
+//                 magic return value the caller must decode.
+//   `folds`     — every aggregate is a fold over the record, so a derived
+//                 figure can never drift from what it is derived from.
+//   `closures`  — the tribunal's disposition is a function; changing the bench
+//                 changes the function, not the twenty places that use it.
+//   `matching`  — verdicts destructure the shape of a career, not a tag on it.
+//   `immutable` — entering a deed returns a new Chronicle. History is never
+//                 rewritten, which for a game about a REGISTER is thematically
+//                 exact as well as technically convenient.
+//   `recursion` — the saga walk, which visits a career in order without an
+//                 index variable existing anywhere.
+// =============================================================================
+
+from "list" include List
+from "option" include Option
+from "result" include Result
+from "number" include Number
+
+// -----------------------------------------------------------------------------
+// INTEGER DIVISION — AND WHY IT IS NOT `/`
+//
+// Grain's `/` is EXACT RATIONAL division. `26 / 4` is not 6, it is 6.5, and a
+// non-integer Number is HEAP-BOXED rather than carried as an immediate. The
+// wasm ABI passes simple numbers as tagged immediates `(n << 1) | 1`, so a
+// boxed rational comes back across the boundary as a POINTER — and decoding a
+// pointer with `>> 1` yields plausible-looking garbage. It read 2,023,248 for
+// a value that should have been 18.
+//
+// Nothing warns you. The module compiles, the checks pass (they compare
+// integers to integers), and only a value that happens to divide unevenly ever
+// misbehaves. That is the worst shape a bug can have.
+//
+// So: never `/` on a value that crosses the ABI. Always `idiv`.
+// -----------------------------------------------------------------------------
+
+provide let idiv = (a: Number, b: Number) => {
+  if (b == 0) 0 else Number.trunc(a / b)
+}
+
+
+// -----------------------------------------------------------------------------
+// 0. THE ENTRIES OF A CHRONICLE
+//
+// TECHNIQUE: adt. An entry is one of a handful of kinds and each carries only
+// what it needs. There is no `Entry` record with nine nullable fields, eight of
+// which are meaningless for any given kind.
+// -----------------------------------------------------------------------------
+
+provide enum Entry {
+  Rode(Number),           // a plane reached, by depth
+  Felled(Number),         // a warden, by id
+  Broke(Number),          // a stanchion, by plane
+  Sworn(Number),          // a stricture taken, by id
+  Forsworn(Number),       // one abandoned
+  Claimed(Number),        // a claim answered, by cost
+  Kept(Number),           // a promise kept, by reward
+  Failed(Number),         // a promise broken, by penalty
+  Unhorsed(Number),       // a course in the Lists won, by points
+  Thrown(Number),         // a course lost
+  Spared(Number),         // mercy shown, to a party kind
+  Fled(Number),           // a flight, from a plane
+}
+
+provide let entryOf = (kind: Number, arg: Number) => {
+  match (kind) {
+    0 => Rode(arg),
+    1 => Felled(arg),
+    2 => Broke(arg),
+    3 => Sworn(arg),
+    4 => Forsworn(arg),
+    5 => Claimed(arg),
+    6 => Kept(arg),
+    7 => Failed(arg),
+    8 => Unhorsed(arg),
+    9 => Thrown(arg),
+    10 => Spared(arg),
+    _ => Fled(arg),
+  }
+}
+
+provide let entryIndex = (e: Entry) => {
+  match (e) {
+    Rode(_) => 0,
+    Felled(_) => 1,
+    Broke(_) => 2,
+    Sworn(_) => 3,
+    Forsworn(_) => 4,
+    Claimed(_) => 5,
+    Kept(_) => 6,
+    Failed(_) => 7,
+    Unhorsed(_) => 8,
+    Thrown(_) => 9,
+    Spared(_) => 10,
+    Fled(_) => 11,
+  }
+}
+
+provide let entryArg = (e: Entry) => {
+  match (e) {
+    Rode(n) => n,
+    Felled(n) => n,
+    Broke(n) => n,
+    Sworn(n) => n,
+    Forsworn(n) => n,
+    Claimed(n) => n,
+    Kept(n) => n,
+    Failed(n) => n,
+    Unhorsed(n) => n,
+    Thrown(n) => n,
+    Spared(n) => n,
+    Fled(n) => n,
+  }
+}
+
+/// What an entry is worth to the rider's standing. Positive is credit.
+provide let entryWorth = (e: Entry) => {
+  match (e) {
+    Rode(depth) => depth + 1,
+    Felled(_) => 8,
+    Broke(_) => 12,
+    Sworn(_) => 2,
+    Forsworn(_) => -6,
+    Claimed(cost) => 0 - cost,
+    Kept(reward) => reward,
+    Failed(penalty) => 0 - penalty,
+    Unhorsed(points) => points,
+    Thrown(_) => -4,
+    Spared(_) => 5,
+    Fled(_) => -7,
+  }
+}
+
+/// Is this entry one the Register will read out at the Reckoning? Not all are;
+/// riding a plane is not testimony, it is Tuesday.
+provide let isTestimony = (e: Entry) => {
+  match (e) {
+    Rode(_) => false,
+    Sworn(_) => false,
+    _ => true,
+  }
+}
+
+/// Entries that count against you.
+provide let isAgainst = (e: Entry) => entryWorth(e) < 0
+
+/// Entries that count for you.
+provide let isFor = (e: Entry) => entryWorth(e) > 0
+
+// -----------------------------------------------------------------------------
+// 1. THE CHRONICLE
+//
+// TECHNIQUE: immutable. Entering a deed returns a NEW Chronicle. For a game
+// whose central institution is a Register that never forgets, a history that
+// literally cannot be rewritten is the right implementation as well as the
+// right metaphor.
+// -----------------------------------------------------------------------------
+
+provide record Chronicle {
+  entries: List<Entry>,
+  opened: Number,
+}
+
+provide let newChronicle = (turn: Number) => { entries: [], opened: turn }
+
+provide let enter = (c: Chronicle, e: Entry) => {
+  { ...c, entries: [e, ...c.entries] }
+}
+
+provide let entryCount = (c: Chronicle) => List.length(c.entries)
+
+/// Every aggregate below is a FOLD. None is stored.
+provide let totalWorth = (c: Chronicle) => {
+  List.reduce((acc, e) => acc + entryWorth(e), 0, c.entries)
+}
+
+provide let credits = (c: Chronicle) => {
+  List.reduce((acc, e) => if (isFor(e)) acc + entryWorth(e) else acc, 0, c.entries)
+}
+
+provide let debits = (c: Chronicle) => {
+  List.reduce((acc, e) => if (isAgainst(e)) acc + entryWorth(e) else acc, 0, c.entries)
+}
+
+provide let testimonyCount = (c: Chronicle) => {
+  List.length(List.filter(e => isTestimony(e), c.entries))
+}
+
+provide let countOf = (c: Chronicle, kind: Number) => {
+  List.length(List.filter(e => entryIndex(e) == kind, c.entries))
+}
+
+/// The deepest plane reached. A fold with a comparison, not a stored maximum.
+provide let deepestPlane = (c: Chronicle) => {
+  List.reduce(
+    (acc, e) => match (e) {
+      Rode(d) => if (d > acc) d else acc,
+      _ => acc,
+    },
+    0,
+    c.entries,
+  )
+}
+
+/// The gravest single entry against the rider, if there is one.
+/// TECHNIQUE: option — "there might not be one" said in the type.
+provide let gravestAgainst = (c: Chronicle) => {
+  let bad = List.filter(e => isAgainst(e), c.entries)
+  match (bad) {
+    [] => None,
+    _ => Some(List.reduce(
+      (acc, e) => {
+        let w = 0 - entryWorth(e)
+        if (w > acc) w else acc
+      },
+      0,
+      bad,
+    )),
+  }
+}
+
+/// Promises kept, less promises broken. The single figure the houses care
+/// about most, because it predicts what you will do next.
+provide let faith = (c: Chronicle) => {
+  countOf(c, 6) - countOf(c, 7)
+}
+
+// -----------------------------------------------------------------------------
+// 2. THE SAGA WALK
+//
+// TECHNIQUE: recursion. A career is visited in order, oldest first, with no
+// index variable and no mutation. The Chronicle stores newest-first (because
+// prepending is the cheap operation on a list), so the walk reverses as it
+// goes — which a fold does for free.
+// -----------------------------------------------------------------------------
+
+provide let inOrder = (c: Chronicle) => {
+  List.reduce((acc, e) => [e, ...acc], [], c.entries)
+}
+
+/// Walk the career and produce a running standing at each step. The result is
+/// the whole ARC, not just the destination — which is what a saga is.
+provide let arc = (c: Chronicle) => {
+  let ordered = inOrder(c)
+  let rec go = (rest, running, out) => {
+    match (rest) {
+      [] => out,
+      [e, ...tail] => {
+        let next = running + entryWorth(e)
+        go(tail, next, [next, ...out])
+      },
+    }
+  }
+  let backwards = go(ordered, 0, [])
+  List.reduce((acc, n) => [n, ...acc], [], backwards)
+}
+
+/// The high-water mark of a career, and the low. A saga is interesting exactly
+/// in proportion to the distance between them.
+provide let highWater = (c: Chronicle) => {
+  List.reduce((acc, n) => if (n > acc) n else acc, 0, arc(c))
+}
+
+provide let lowWater = (c: Chronicle) => {
+  List.reduce((acc, n) => if (n < acc) n else acc, 0, arc(c))
+}
+
+provide let swing = (c: Chronicle) => highWater(c) - lowWater(c)
+
+/// Did the rider ever recover from their worst moment? The shape of a
+/// redemption, computed rather than asserted.
+provide let recovered = (c: Chronicle) => {
+  let a = arc(c)
+  let low = lowWater(c)
+  let rec after = (rest, seenLow) => {
+    match (rest) {
+      [] => false,
+      [n, ...tail] =>
+        if (seenLow && n > low + 10) true
+        else after(tail, seenLow || n == low),
+    }
+  }
+  after(a, false)
+}
+
+// -----------------------------------------------------------------------------
+// 3. THE TRIBUNAL
+//
+// TECHNIQUE: closures. A bench's disposition is a FUNCTION from a chronicle to
+// a modifier. Adding a bench adds a function; it does not touch the twenty
+// places a disposition is consulted.
+// -----------------------------------------------------------------------------
+
+/// The Guild reads the record: testimony counts, colour does not.
+provide let guildDisposition = (c: Chronicle) => {
+  testimonyCount(c) * 2 + faith(c) * 3
+}
+
+/// A Seat remembers the room: mercy and flight both weigh heavily, because
+/// both were seen.
+provide let seatDisposition = (c: Chronicle) => {
+  countOf(c, 10) * 6 - countOf(c, 11) * 8
+}
+
+/// The Crown weighs the whole arc, including whether you came back from it.
+provide let crownDisposition = (c: Chronicle) => {
+  let base = idiv(totalWorth(c), 4)
+  if (recovered(c)) base + 12 else base
+}
+
+/// A circuit justice barely reads anything and rules on the last thing said.
+provide let circuitDisposition = (c: Chronicle) => {
+  match (c.entries) {
+    [] => 0,
+    [latest, ..._] => entryWorth(latest) * 2,
+  }
+}
+
+provide let dispositionOf = (n: Number) => {
+  match (n) {
+    0 => circuitDisposition,
+    1 => seatDisposition,
+    2 => guildDisposition,
+    _ => crownDisposition,
+  }
+}
+
+// -----------------------------------------------------------------------------
+// 4. THE VERDICT
+//
+// TECHNIQUE: result. A Reckoning can REFUSE to sit, and the refusal carries a
+// reason. `Result` says that in the type: a caller cannot read the verdict
+// without first dealing with the possibility that there wasn't one.
+// -----------------------------------------------------------------------------
+
+provide enum Refusal {
+  NothingToAnswer,      // an empty chronicle
+  NotYetDue(Number),    // the date has not come; how many turns remain
+  AlreadyHeard,
+  NoStanding,           // nobody with standing brought it
+}
+
+provide record Judgement {
+  standing: Number,
+  disposition: Number,
+  testimony: Number,
+  redeemed: Bool,
+}
+
+/// Sit the Reckoning. Returns a Judgement, or a Refusal saying why not.
+provide let sit = (c: Chronicle, bench: Number, now: Number, due: Number, heard: Bool, brought: Bool) => {
+  if (entryCount(c) == 0) Err(NothingToAnswer)
+  else if (heard) Err(AlreadyHeard)
+  else if (!brought) Err(NoStanding)
+  else if (now < due) Err(NotYetDue(due - now))
+  else {
+    let disp = dispositionOf(bench)
+    Ok({
+      standing: totalWorth(c),
+      disposition: disp(c),
+      testimony: testimonyCount(c),
+      redeemed: recovered(c),
+    })
+  }
+}
+
+/// The final number, if it sat. TECHNIQUE: matching over a Result — the two
+/// cases are handled together and neither can be forgotten.
+provide let outcomeOf = (r: Result<Judgement, Refusal>) => {
+  match (r) {
+    Ok(j) => j.standing + j.disposition,
+    Err(_) => 0,
+  }
+}
+
+/// Why it refused, as a number for the ABI. -1 when it did not refuse.
+provide let refusalCode = (r: Result<Judgement, Refusal>) => {
+  match (r) {
+    Ok(_) => -1,
+    Err(NothingToAnswer) => 0,
+    Err(NotYetDue(_)) => 1,
+    Err(AlreadyHeard) => 2,
+    Err(NoStanding) => 3,
+  }
+}
+
+/// How long until it can sit, when that was the reason.
+provide let turnsUntilDue = (r: Result<Judgement, Refusal>) => {
+  match (r) {
+    Err(NotYetDue(n)) => n,
+    _ => 0,
+  }
+}
+
+// -----------------------------------------------------------------------------
+// 5. THE ABI
+//
+// A chronicle is built from a flat encoding, because that is what crosses the
+// wasm boundary. Everything above works in real types; only this speaks in
+// integers.
+// -----------------------------------------------------------------------------
+
+/// Build a chronicle from a list of (kind, arg) pairs flattened into one list.
+provide let fromFlat = (flat: List<Number>) => {
+  let rec go = (rest, acc) => {
+    match (rest) {
+      [] => acc,
+      [_] => acc,                       // an odd tail is ignored, not guessed at
+      [k, a, ...tail] => go(tail, enter(acc, entryOf(k, a))),
+    }
+  }
+  go(flat, newChronicle(0))
+}
+
+/// A representative career, so the ABI can be exercised with one call.
+provide let sampleChronicle = () => {
+  fromFlat([
+    0, 0,     // rode plane 1
+    1, 3,     // felled a warden
+    0, 1,
+    5, 14,    // answered a claim, cost 14
+    6, 18,    // kept a promise
+    0, 2,
+    9, 0,     // thrown in the Lists
+    10, 4,    // spared someone
+    2, 2,     // broke a stanchion
+    7, 12,    // failed a promise
+    0, 3,
+    8, 3,     // won a course
+  ])
+}
+
+provide let abiEntryWorth = (kind: Number, arg: Number) => entryWorth(entryOf(kind, arg))
+
+provide let abiSampleTotal = () => totalWorth(sampleChronicle())
+provide let abiSampleCredits = () => credits(sampleChronicle())
+provide let abiSampleDebits = () => debits(sampleChronicle())
+provide let abiSampleTestimony = () => testimonyCount(sampleChronicle())
+provide let abiSampleDeepest = () => deepestPlane(sampleChronicle())
+provide let abiSampleFaith = () => faith(sampleChronicle())
+provide let abiSampleHigh = () => highWater(sampleChronicle())
+provide let abiSampleLow = () => lowWater(sampleChronicle())
+provide let abiSampleSwing = () => swing(sampleChronicle())
+provide let abiSampleRecovered = () => if (recovered(sampleChronicle())) 1 else 0
+provide let abiSampleEntries = () => entryCount(sampleChronicle())
+
+provide let abiGravest = () => {
+  match (gravestAgainst(sampleChronicle())) {
+    Some(n) => n,
+    None => 0,
+  }
+}
+
+provide let abiDisposition = (bench: Number) => {
+  let d = dispositionOf(bench)
+  d(sampleChronicle())
+}
+
+provide let abiSit = (bench: Number, now: Number, due: Number, heard: Number, brought: Number) => {
+  outcomeOf(sit(sampleChronicle(), bench, now, due, heard == 1, brought == 1))
+}
+
+provide let abiRefusal = (bench: Number, now: Number, due: Number, heard: Number, brought: Number) => {
+  refusalCode(sit(sampleChronicle(), bench, now, due, heard == 1, brought == 1))
+}
+
+provide let abiTurnsUntilDue = (bench: Number, now: Number, due: Number) => {
+  turnsUntilDue(sit(sampleChronicle(), bench, now, due, false, true))
+}
+
+/// An empty chronicle must refuse, whatever else is true.
+provide let abiSitEmpty = (bench: Number, now: Number, due: Number) => {
+  refusalCode(sit(newChronicle(0), bench, now, due, false, true))
+}
+
+// -----------------------------------------------------------------------------
+// 6. SELF-CHECKS
+// -----------------------------------------------------------------------------
+
+/// Credits plus debits must equal the total, always. This is the property that
+/// justifies deriving everything rather than storing it: the parts cannot
+/// disagree with the whole, because the whole is not a separate number.
+provide let checkPartsEqualWhole = () => {
+  let c = sampleChronicle()
+  if (credits(c) + debits(c) == totalWorth(c)) 1 else 0
+}
+
+/// Entering a deed must not mutate the chronicle it came from.
+provide let checkImmutable = () => {
+  let a = newChronicle(0)
+  let b = enter(a, Felled(1))
+  let c = enter(b, Broke(2))
+  if (entryCount(a) == 0 && entryCount(b) == 1 && entryCount(c) == 2) 1 else 0
+}
+
+/// Every entry kind must round-trip through its index.
+provide let checkRoundTrip = () => {
+  let ok = List.reduce(
+    (acc, n) => acc && entryIndex(entryOf(n, 1)) == n,
+    true,
+    [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+  )
+  if (ok) 1 else 0
+}
+
+/// The arc must have exactly one running total per entry.
+provide let checkArcLength = () => {
+  let c = sampleChronicle()
+  if (List.length(arc(c)) == entryCount(c)) 1 else 0
+}
+
+/// The arc's last value must equal the total worth. If the running sum and the
+/// fold ever disagreed, one of them would be lying.
+provide let checkArcEndsAtTotal = () => {
+  let c = sampleChronicle()
+  let a = arc(c)
+  let last = List.reduce((_, n) => n, 0, a)
+  if (last == totalWorth(c)) 1 else 0
+}
+
+/// High water must not be below low water.
+provide let checkWaterMarks = () => {
+  let c = sampleChronicle()
+  if (highWater(c) >= lowWater(c) && swing(c) >= 0) 1 else 0
+}
+
+/// An empty chronicle must REFUSE to be reckoned, not return zero quietly.
+provide let checkEmptyRefuses = () => {
+  let r = sit(newChronicle(0), 2, 10, 0, false, true)
+  if (refusalCode(r) == 0) 1 else 0
+}
+
+/// A Reckoning before its date must refuse, and must say how long is left.
+provide let checkNotYetDue = () => {
+  let r = sit(sampleChronicle(), 2, 4, 10, false, true)
+  if (refusalCode(r) == 1 && turnsUntilDue(r) == 6) 1 else 0
+}
+
+/// One already heard must refuse.
+provide let checkAlreadyHeard = () => {
+  let r = sit(sampleChronicle(), 2, 20, 10, true, true)
+  if (refusalCode(r) == 2) 1 else 0
+}
+
+/// And one nobody with standing brought must refuse.
+provide let checkNoStanding = () => {
+  let r = sit(sampleChronicle(), 2, 20, 10, false, false)
+  if (refusalCode(r) == 3) 1 else 0
+}
+
+/// A valid sitting must NOT refuse.
+provide let checkValidSits = () => {
+  let r = sit(sampleChronicle(), 2, 20, 10, false, true)
+  if (refusalCode(r) == -1) 1 else 0
+}
+
+/// The four benches must not all agree — if they did, the choice of bench in
+/// the Assize would be decoration.
+provide let checkBenchesDiffer = () => {
+  let c = sampleChronicle()
+  let a = circuitDisposition(c)
+  let b = seatDisposition(c)
+  let g = guildDisposition(c)
+  let k = crownDisposition(c)
+  if (!(a == b && b == g && g == k)) 1 else 0
+}
+
+/// A promise kept must be worth more than the same promise broken costs is
+/// NOT required — but keeping must be positive and failing negative, or the
+/// incentive points the wrong way.
+provide let checkPromiseSigns = () => {
+  if (entryWorth(Kept(10)) > 0 && entryWorth(Failed(10)) < 0) 1 else 0
+}
+
+provide let checkAll = () => {
+  checkPartsEqualWhole() +
+    checkImmutable() +
+    checkRoundTrip() +
+    checkArcLength() +
+    checkArcEndsAtTotal() +
+    checkWaterMarks() +
+    checkEmptyRefuses() +
+    checkNotYetDue() +
+    checkAlreadyHeard() +
+    checkNoStanding() +
+    checkValidSits() +
+    checkBenchesDiffer() +
+    checkPromiseSigns()
+}
+
+provide let checkCount = () => 13

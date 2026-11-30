@@ -1,0 +1,24 @@
+{
+  "event": "parcel-conquest",
+  "archetype": "pulse",
+  "blurb": "tight rhythmic quote \u2014 graze / hit",
+  "source_track": "bgm11.mp3",
+  "quoted_at": 53.45,
+  "quoted_notes": [
+    "D4",
+    "C#4",
+    "G3",
+    "F3"
+  ],
+  "quoted_hz": [
+    301.5,
+    279.9,
+    193.8,
+    172.3
+  ],
+  "salience": 0.829,
+  "seconds": 0.34,
+  "seed": 7,
+  "derived": true,
+  "excerpt": false
+}

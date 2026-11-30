@@ -1,0 +1,62 @@
+{
+  "schema": "dps-playthrough-history/v1",
+  "game": "Riders of the Nine Planes",
+  "takes": [
+    {
+      "recordedAt": "2026-11-22T10:19:22-08:00",
+      "version": "12.50",
+      "takeN": 1,
+      "takeSeed": "#CE4E949E",
+      "runSeed": "#5079ED2F",
+      "tracks": [
+        "bgm14",
+        "bgm32",
+        "bgm03",
+        "bgm07",
+        "bgm19",
+        "bgm12",
+        "bgm20",
+        "bgm04"
+      ],
+      "mounts": [
+        "griffon",
+        "djinn",
+        "dread"
+      ],
+      "branches": [
+        "frost"
+      ],
+      "mp4_16x9": "RidersOfTheNinePlanes_Gameplay v12.50 - Y8 Itch GameJolt 1280 x 720.mp4",
+      "mp4_4x3": "RidersOfTheNinePlanes_Gameplay v12.50 - Y8 960 x 720.mp4",
+      "contactSheet": "D:\\Dps phaser projects\\Rider Of The Nine Planes\\_out\\storeart-v12_50-1795371561178\\contact_sheet.jpg"
+    },
+    {
+      "recordedAt": "2026-11-28T09:45:50.398Z",
+      "version": "12.51",
+      "takeN": 1,
+      "takeSeed": "#5454FFE4",
+      "runSeed": "#CA638655",
+      "tracks": [
+        "bgm11",
+        "bgm30",
+        "bgm37",
+        "bgm15",
+        "bgm35",
+        "bgm18",
+        "bgm33",
+        "bgm22"
+      ],
+      "mounts": [
+        "wardrake",
+        "elk",
+        "roc"
+      ],
+      "branches": [
+        "void_hush"
+      ],
+      "mp4_16x9": "RidersOfTheNinePlanes_Gameplay v12.51 - Y8 Itch GameJolt 1280 x 720.mp4",
+      "mp4_4x3": "RidersOfTheNinePlanes_Gameplay v12.51 - Y8 960 x 720.mp4",
+      "contactSheet": "D:\\Dps phaser projects\\Rider of the nine planes\\_out\\storeart-v12_51-1795859136989\\contact_sheet.jpg"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "cnCiC38i6VA=",
+  "success": true,
+  "projectFilePath": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\csharp\\RiderCatalog.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\exede\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.30\\microsoft.net.illink.tasks.8.0.30.nupkg.sha512",
+    "C:\\Users\\exede\\.nuget\\packages\\microsoft.net.sdk.webassembly.pack\\10.0.11\\microsoft.net.sdk.webassembly.pack.10.0.11.nupkg.sha512",
+    "C:\\Users\\exede\\.nuget\\packages\\microsoft.netcore.app.runtime.mono.browser-wasm\\8.0.30\\microsoft.netcore.app.runtime.mono.browser-wasm.8.0.30.nupkg.sha512"
+  ],
+  "logs": []
+}

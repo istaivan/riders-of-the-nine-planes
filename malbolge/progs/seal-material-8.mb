@@ -1,0 +1,41 @@
+# The Material Steppe, stanchion 8 of nine.
+# 7 fragments. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# fragment 1
+DCBA@?>=~|4Xy1Uv.Rs+OpMn&Jk#GhEf|Bcy?`v<t:[q7X5Vl2j0h.O,Mc)J
+`&G]#DZ~X|?Uy<w:Pt7Mq4o2HlFj-CgToooooooooooooooooooooooooooo
+ooooooonLoS@o$.o\=o`oS?oV8o`o\<oS:o$4o$oS6o`o\=o+o(o`oV8o\=o
+$3oV;o!o$3o`oS?oV8o`oS:o!o\=oo
+# fragment 2
+DCBA@?>=~|4Xy1U/S-Q+Op(Lm%IjGh~De{Ay?w=u;\r8Y6Wm3Tj0h.Oe+Lb(
+I&G]#DZ~AW{>TxRv9Os6Lp3Im0k.Dh+Ae(>b%`#9]7[Hoooooooooooooooo
+ooooooo!/o\<o!o$o(o$4o!'o`o!/o\<o!o$o(o$4o`o_Go$3o"oS:oV8o`o
+V8oS9o_Go$3o!oS9o$4oqMo`oV;o\<o\=o`oS?o"oo
+# fragment 3
+DCBA@?>=~|4X2V0Tu-Q+O)M'Kl$H"FgDe{Abx>_u;\9Zp6n4Uk1i/P-Nd*Ka
+'_%]#D!BX|VzTx;v9Os6LpJnHl/EiVoooooooooooooooooooooooooooooo
+ooooooo\=o+o(oS6o(o?o#oS?o"o`onLo$.oV8o`oS@o(oS6o(o`onLoS@o(
+o"o`o\=o+o(o`oVDoS6oJoHoV8oo
+# fragment 4
+DCBA@?>=~|4Xy1Uv.Rs+Op(LmJk#Gh~De{Ab?`v<t:[8Yo5Vl2j0h.O,Mc)a
+'H%F\"Z~AW{Uy<w:Pt7Mq4Jn1Gk.DhBf@d'=a$:^Kooooooooooooooooooo
+ooooooo$.oS6oS9oV8o$3o`o$.oS:o$4o`oS?o"o`onLoS?o*o$o`o!/o!o`
+oS@o(oS6o(o`o$.o'5o\=o$3oS6o?o#onLo$3oo
+# fragment 5
+DCBA@?>=~|4Xy1Uv.RsPq)M'Kl$HiFg}Cdz@x>_u;\9Zp6n4U2Si/Pf,d*b(
+I_%F\"C~AW{>Tx;QuOs6LpJn1l/Ei,Bf@d'=a;_"]~6Z4XEooooooooooooo
+ooooooo$4oS?o$4o`oS:o!o\=o`oV8o$3o"o\Eo`oS?o"o`oS?oS:o?o#onL
+o$3o`o_Go$.oS6o+o$3o%o`onLoS@o(oS6o(o`oS?o"oo
+# fragment 6
+DCBA@?>=~|4Xy1U/S-Qr*N(Lm%IjGh~De{Abx>_<]s9Zp6W4Uk1i/Pf,Mc)J
+'H^$E[!Y}@{>Tx;QuOsMq4Jn1GkEiCg*e(>b<`#9]7[|4XEooooooooooooo
+ooooooo$.o\Eo!o(o$.o"oqMo`onLo$.oV8o`oV8oS9o`o\=o+o$.o\=o`oS
+9o\<o!o`o!-oS@o$o*o$4oS6o(o"o`onLo0o\<o$o$4oo
+# fragment 7
+DCBA@?>=~|4Xy1U/S-QrOp(Lm%I#Gh~De{Ab?`v<]s9Zp6Wm3Tj0Qg-N+Lb(
+I_%F#DZ~AW{Uy<Rv9Os6Lp]ooooooooooooooooooooooooooooooooooooo
+ooooooo\FoS:o!o1o`onLoS@o$o!-oS@o`oVDoS6oS9o\<oS:o$4o`o\=oS9
+o`oVDoS6oJonIo$3o!'oo

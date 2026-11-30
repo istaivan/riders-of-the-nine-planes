@@ -1,0 +1,2094 @@
+{
+  "version": 1,
+  "image": "atlas.png",
+  "rects": {
+    "banner-capital.png": {
+      "x": 0,
+      "y": 0,
+      "w": 32,
+      "h": 64
+    },
+    "banner-seat.png": {
+      "x": 32,
+      "y": 0,
+      "w": 32,
+      "h": 64
+    },
+    "fate-farce.png": {
+      "x": 64,
+      "y": 0,
+      "w": 48,
+      "h": 48
+    },
+    "fate-ruin.png": {
+      "x": 112,
+      "y": 0,
+      "w": 48,
+      "h": 48
+    },
+    "fate-windfall.png": {
+      "x": 160,
+      "y": 0,
+      "w": 48,
+      "h": 48
+    },
+    "fate-wound.png": {
+      "x": 208,
+      "y": 0,
+      "w": 48,
+      "h": 48
+    },
+    "field-ash.png": {
+      "x": 256,
+      "y": 0,
+      "w": 64,
+      "h": 64
+    },
+    "field-mire.png": {
+      "x": 320,
+      "y": 0,
+      "w": 64,
+      "h": 64
+    },
+    "field-rime.png": {
+      "x": 384,
+      "y": 0,
+      "w": 64,
+      "h": 64
+    },
+    "field-thin.png": {
+      "x": 448,
+      "y": 0,
+      "w": 64,
+      "h": 64
+    },
+    "item-ash-phial.png": {
+      "x": 512,
+      "y": 0,
+      "w": 48,
+      "h": 48
+    },
+    "item-bond-seal.png": {
+      "x": 560,
+      "y": 0,
+      "w": 48,
+      "h": 48
+    },
+    "item-brine-vial.png": {
+      "x": 608,
+      "y": 0,
+      "w": 48,
+      "h": 48
+    },
+    "item-chain-link.png": {
+      "x": 656,
+      "y": 0,
+      "w": 48,
+      "h": 48
+    },
+    "item-chord-fork.png": {
+      "x": 704,
+      "y": 0,
+      "w": 48,
+      "h": 48
+    },
+    "item-code-oath.png": {
+      "x": 752,
+      "y": 0,
+      "w": 48,
+      "h": 48
+    },
+    "item-cog-tooth.png": {
+      "x": 800,
+      "y": 0,
+      "w": 48,
+      "h": 48
+    },
+    "item-divining-rod.png": {
+      "x": 848,
+      "y": 0,
+      "w": 48,
+      "h": 48
+    },
+    "item-empower-relic.png": {
+      "x": 896,
+      "y": 0,
+      "w": 48,
+      "h": 48
+    },
+    "item-essence.png": {
+      "x": 944,
+      "y": 0,
+      "w": 48,
+      "h": 48
+    },
+    "item-frostplate.png": {
+      "x": 0,
+      "y": 64,
+      "w": 48,
+      "h": 48
+    },
+    "item-governor-pin.png": {
+      "x": 48,
+      "y": 64,
+      "w": 48,
+      "h": 48
+    },
+    "item-haste-relic.png": {
+      "x": 96,
+      "y": 64,
+      "w": 48,
+      "h": 48
+    },
+    "item-heal-draught.png": {
+      "x": 144,
+      "y": 64,
+      "w": 48,
+      "h": 48
+    },
+    "item-kiln-shard.png": {
+      "x": 192,
+      "y": 64,
+      "w": 48,
+      "h": 48
+    },
+    "item-momentum-charm.png": {
+      "x": 240,
+      "y": 64,
+      "w": 48,
+      "h": 48
+    },
+    "item-nail-fragment.png": {
+      "x": 288,
+      "y": 64,
+      "w": 48,
+      "h": 48
+    },
+    "item-nightowl.png": {
+      "x": 336,
+      "y": 64,
+      "w": 48,
+      "h": 48
+    },
+    "item-null-token.png": {
+      "x": 384,
+      "y": 64,
+      "w": 48,
+      "h": 48
+    },
+    "item-olive.png": {
+      "x": 432,
+      "y": 64,
+      "w": 48,
+      "h": 48
+    },
+    "item-pyre-relic.png": {
+      "x": 480,
+      "y": 64,
+      "w": 48,
+      "h": 48
+    },
+    "item-register-mark.png": {
+      "x": 528,
+      "y": 64,
+      "w": 48,
+      "h": 48
+    },
+    "item-score-seal.png": {
+      "x": 576,
+      "y": 64,
+      "w": 48,
+      "h": 48
+    },
+    "item-stamp-die.png": {
+      "x": 624,
+      "y": 64,
+      "w": 48,
+      "h": 48
+    },
+    "item-tide-charm.png": {
+      "x": 672,
+      "y": 64,
+      "w": 48,
+      "h": 48
+    },
+    "item-toll-chit.png": {
+      "x": 720,
+      "y": 64,
+      "w": 48,
+      "h": 48
+    },
+    "item-trailblazer.png": {
+      "x": 768,
+      "y": 64,
+      "w": 48,
+      "h": 48
+    },
+    "item-ward-relic.png": {
+      "x": 816,
+      "y": 64,
+      "w": 48,
+      "h": 48
+    },
+    "item-warspur.png": {
+      "x": 864,
+      "y": 64,
+      "w": 48,
+      "h": 48
+    },
+    "item-wingtip.png": {
+      "x": 912,
+      "y": 64,
+      "w": 48,
+      "h": 48
+    },
+    "item-writ.png": {
+      "x": 960,
+      "y": 64,
+      "w": 48,
+      "h": 48
+    },
+    "item-xp-rune.png": {
+      "x": 0,
+      "y": 112,
+      "w": 48,
+      "h": 48
+    },
+    "mount-ashmare.png": {
+      "x": 48,
+      "y": 112,
+      "w": 192,
+      "h": 240
+    },
+    "mount-auditsteed.png": {
+      "x": 240,
+      "y": 112,
+      "w": 192,
+      "h": 240
+    },
+    "mount-aurelsown.png": {
+      "x": 432,
+      "y": 112,
+      "w": 192,
+      "h": 240
+    },
+    "mount-aurochs.png": {
+      "x": 624,
+      "y": 112,
+      "w": 192,
+      "h": 240
+    },
+    "mount-behemoth.png": {
+      "x": 816,
+      "y": 112,
+      "w": 192,
+      "h": 240
+    },
+    "mount-betweenbeast.png": {
+      "x": 0,
+      "y": 352,
+      "w": 192,
+      "h": 240
+    },
+    "mount-bondedroc.png": {
+      "x": 192,
+      "y": 352,
+      "w": 192,
+      "h": 240
+    },
+    "mount-brassdray.png": {
+      "x": 384,
+      "y": 352,
+      "w": 192,
+      "h": 240
+    },
+    "mount-brinenaga.png": {
+      "x": 576,
+      "y": 352,
+      "w": 192,
+      "h": 240
+    },
+    "mount-caravan.png": {
+      "x": 768,
+      "y": 352,
+      "w": 192,
+      "h": 240
+    },
+    "mount-chainhorse.png": {
+      "x": 0,
+      "y": 592,
+      "w": 192,
+      "h": 240
+    },
+    "mount-chordhorse.png": {
+      "x": 192,
+      "y": 592,
+      "w": 192,
+      "h": 240
+    },
+    "mount-chordling_m.png": {
+      "x": 384,
+      "y": 592,
+      "w": 192,
+      "h": 240
+    },
+    "mount-clinkercolt.png": {
+      "x": 576,
+      "y": 592,
+      "w": 192,
+      "h": 240
+    },
+    "mount-clockdrake.png": {
+      "x": 768,
+      "y": 592,
+      "w": 192,
+      "h": 240
+    },
+    "mount-cockatricecob.png": {
+      "x": 0,
+      "y": 832,
+      "w": 192,
+      "h": 240
+    },
+    "mount-colossus.png": {
+      "x": 192,
+      "y": 832,
+      "w": 192,
+      "h": 240
+    },
+    "mount-consignment.png": {
+      "x": 384,
+      "y": 832,
+      "w": 192,
+      "h": 240
+    },
+    "mount-delveshark.png": {
+      "x": 576,
+      "y": 832,
+      "w": 192,
+      "h": 240
+    },
+    "mount-destrier.png": {
+      "x": 768,
+      "y": 832,
+      "w": 192,
+      "h": 240
+    },
+    "mount-djinn.png": {
+      "x": 0,
+      "y": 1072,
+      "w": 192,
+      "h": 240
+    },
+    "mount-drownedgrey.png": {
+      "x": 192,
+      "y": 1072,
+      "w": 192,
+      "h": 240
+    },
+    "mount-emeritus.png": {
+      "x": 384,
+      "y": 1072,
+      "w": 192,
+      "h": 240
+    },
+    "mount-escrowdrake.png": {
+      "x": 576,
+      "y": 1072,
+      "w": 192,
+      "h": 240
+    },
+    "mount-exchangebay.png": {
+      "x": 768,
+      "y": 1072,
+      "w": 192,
+      "h": 240
+    },
+    "mount-firedwyrm.png": {
+      "x": 0,
+      "y": 1312,
+      "w": 192,
+      "h": 240
+    },
+    "mount-firstmare.png": {
+      "x": 192,
+      "y": 1312,
+      "w": 192,
+      "h": 240
+    },
+    "mount-firstridden.png": {
+      "x": 384,
+      "y": 1312,
+      "w": 192,
+      "h": 240
+    },
+    "mount-firstsaddle.png": {
+      "x": 576,
+      "y": 1312,
+      "w": 192,
+      "h": 240
+    },
+    "mount-flywheelmare.png": {
+      "x": 768,
+      "y": 1312,
+      "w": 192,
+      "h": 240
+    },
+    "mount-gallowsgrey.png": {
+      "x": 0,
+      "y": 1552,
+      "w": 192,
+      "h": 240
+    },
+    "mount-gildedgrey.png": {
+      "x": 192,
+      "y": 1552,
+      "w": 192,
+      "h": 240
+    },
+    "mount-governorsteed.png": {
+      "x": 384,
+      "y": 1552,
+      "w": 192,
+      "h": 240
+    },
+    "mount-homeward.png": {
+      "x": 576,
+      "y": 1552,
+      "w": 192,
+      "h": 240
+    },
+    "mount-hushmare.png": {
+      "x": 768,
+      "y": 1552,
+      "w": 192,
+      "h": 240
+    },
+    "mount-kelpie.png": {
+      "x": 0,
+      "y": 1792,
+      "w": 192,
+      "h": 240
+    },
+    "mount-kilnhound.png": {
+      "x": 192,
+      "y": 1792,
+      "w": 192,
+      "h": 240
+    },
+    "mount-lastcavalier.png": {
+      "x": 384,
+      "y": 1792,
+      "w": 192,
+      "h": 240
+    },
+    "mount-lastlink.png": {
+      "x": 576,
+      "y": 1792,
+      "w": 192,
+      "h": 240
+    },
+    "mount-localpride.png": {
+      "x": 768,
+      "y": 1792,
+      "w": 192,
+      "h": 240
+    },
+    "mount-marque.png": {
+      "x": 0,
+      "y": 2032,
+      "w": 192,
+      "h": 240
+    },
+    "mount-mournsteed.png": {
+      "x": 192,
+      "y": 2032,
+      "w": 192,
+      "h": 240
+    },
+    "mount-naga.png": {
+      "x": 384,
+      "y": 2032,
+      "w": 192,
+      "h": 240
+    },
+    "mount-nailmare.png": {
+      "x": 576,
+      "y": 2032,
+      "w": 192,
+      "h": 240
+    },
+    "mount-ninefoldgrey.png": {
+      "x": 768,
+      "y": 2032,
+      "w": 192,
+      "h": 240
+    },
+    "mount-ninthhorse.png": {
+      "x": 0,
+      "y": 2272,
+      "w": 192,
+      "h": 240
+    },
+    "mount-ninthrider.png": {
+      "x": 192,
+      "y": 2272,
+      "w": 192,
+      "h": 240
+    },
+    "mount-ninthstanchion.png": {
+      "x": 384,
+      "y": 2272,
+      "w": 192,
+      "h": 240
+    },
+    "mount-nullroc.png": {
+      "x": 576,
+      "y": 2272,
+      "w": 192,
+      "h": 240
+    },
+    "mount-ostlerspride.png": {
+      "x": 768,
+      "y": 2272,
+      "w": 192,
+      "h": 240
+    },
+    "mount-palfrey.png": {
+      "x": 0,
+      "y": 2512,
+      "w": 192,
+      "h": 240
+    },
+    "mount-pistoncourser.png": {
+      "x": 192,
+      "y": 2512,
+      "w": 192,
+      "h": 240
+    },
+    "mount-quivering.png": {
+      "x": 384,
+      "y": 2512,
+      "w": 192,
+      "h": 240
+    },
+    "mount-regnant.png": {
+      "x": 576,
+      "y": 2512,
+      "w": 192,
+      "h": 240
+    },
+    "mount-restsable.png": {
+      "x": 768,
+      "y": 2512,
+      "w": 192,
+      "h": 240
+    },
+    "mount-roc.png": {
+      "x": 0,
+      "y": 2752,
+      "w": 192,
+      "h": 240
+    },
+    "mount-rustmuzzle.png": {
+      "x": 192,
+      "y": 2752,
+      "w": 192,
+      "h": 240
+    },
+    "mount-sable.png": {
+      "x": 384,
+      "y": 2752,
+      "w": 192,
+      "h": 240
+    },
+    "mount-salamander.png": {
+      "x": 576,
+      "y": 2752,
+      "w": 192,
+      "h": 240
+    },
+    "mount-saltkelpie.png": {
+      "x": 768,
+      "y": 2752,
+      "w": 192,
+      "h": 240
+    },
+    "mount-shallowscob.png": {
+      "x": 0,
+      "y": 2992,
+      "w": 192,
+      "h": 240
+    },
+    "mount-slade.png": {
+      "x": 192,
+      "y": 2992,
+      "w": 192,
+      "h": 240
+    },
+    "mount-slagbeast.png": {
+      "x": 384,
+      "y": 2992,
+      "w": 192,
+      "h": 240
+    },
+    "mount-stagbeetle.png": {
+      "x": 576,
+      "y": 2992,
+      "w": 192,
+      "h": 240
+    },
+    "mount-steppeking.png": {
+      "x": 768,
+      "y": 2992,
+      "w": 192,
+      "h": 240
+    },
+    "mount-tariff.png": {
+      "x": 0,
+      "y": 3232,
+      "w": 192,
+      "h": 240
+    },
+    "mount-thelongway.png": {
+      "x": 192,
+      "y": 3232,
+      "w": 192,
+      "h": 240
+    },
+    "mount-thingbeneath.png": {
+      "x": 384,
+      "y": 3232,
+      "w": 192,
+      "h": 240
+    },
+    "mount-tidebull.png": {
+      "x": 576,
+      "y": 3232,
+      "w": 192,
+      "h": 240
+    },
+    "mount-tourney.png": {
+      "x": 768,
+      "y": 3232,
+      "w": 192,
+      "h": 240
+    },
+    "mount-trenchhorse.png": {
+      "x": 0,
+      "y": 3472,
+      "w": 192,
+      "h": 240
+    },
+    "mount-tuftbeak.png": {
+      "x": 192,
+      "y": 3472,
+      "w": 192,
+      "h": 240
+    },
+    "mount-undermost_m.png": {
+      "x": 384,
+      "y": 3472,
+      "w": 192,
+      "h": 240
+    },
+    "mount-unmaking.png": {
+      "x": 576,
+      "y": 3472,
+      "w": 192,
+      "h": 240
+    },
+    "mount-unridden.png": {
+      "x": 768,
+      "y": 3472,
+      "w": 192,
+      "h": 240
+    },
+    "mount-vaulthorse.png": {
+      "x": 0,
+      "y": 3712,
+      "w": 192,
+      "h": 240
+    },
+    "mount-veshsown.png": {
+      "x": 192,
+      "y": 3712,
+      "w": 192,
+      "h": 240
+    },
+    "mount-writwyrm.png": {
+      "x": 384,
+      "y": 3712,
+      "w": 192,
+      "h": 240
+    },
+    "mount-yardengine.png": {
+      "x": 576,
+      "y": 3712,
+      "w": 192,
+      "h": 240
+    },
+    "mount-yondercat.png": {
+      "x": 768,
+      "y": 3712,
+      "w": 192,
+      "h": 240
+    },
+    "owed-commission.png": {
+      "x": 960,
+      "y": 3712,
+      "w": 36,
+      "h": 36
+    },
+    "owed-dowry.png": {
+      "x": 0,
+      "y": 3952,
+      "w": 36,
+      "h": 36
+    },
+    "owed-mercenary.png": {
+      "x": 36,
+      "y": 3952,
+      "w": 36,
+      "h": 36
+    },
+    "owed-purchase.png": {
+      "x": 72,
+      "y": 3952,
+      "w": 36,
+      "h": 36
+    },
+    "owed-ransom.png": {
+      "x": 108,
+      "y": 3952,
+      "w": 36,
+      "h": 36
+    },
+    "owed-remount.png": {
+      "x": 144,
+      "y": 3952,
+      "w": 36,
+      "h": 36
+    },
+    "owed-sponsorship.png": {
+      "x": 180,
+      "y": 3952,
+      "w": 36,
+      "h": 36
+    },
+    "owed-toll.png": {
+      "x": 216,
+      "y": 3952,
+      "w": 36,
+      "h": 36
+    },
+    "owed-tribute.png": {
+      "x": 252,
+      "y": 3952,
+      "w": 36,
+      "h": 36
+    },
+    "owed-wages.png": {
+      "x": 288,
+      "y": 3952,
+      "w": 36,
+      "h": 36
+    },
+    "pennon-aether.png": {
+      "x": 324,
+      "y": 3952,
+      "w": 28,
+      "h": 16
+    },
+    "pennon-ember.png": {
+      "x": 352,
+      "y": 3952,
+      "w": 28,
+      "h": 16
+    },
+    "pennon-rime.png": {
+      "x": 380,
+      "y": 3952,
+      "w": 28,
+      "h": 16
+    },
+    "pennon-umbra.png": {
+      "x": 408,
+      "y": 3952,
+      "w": 28,
+      "h": 16
+    },
+    "pennon-verdure.png": {
+      "x": 436,
+      "y": 3952,
+      "w": 28,
+      "h": 16
+    },
+    "prop-ash-cairn.png": {
+      "x": 464,
+      "y": 3952,
+      "w": 80,
+      "h": 80
+    },
+    "prop-boiler.png": {
+      "x": 544,
+      "y": 3952,
+      "w": 80,
+      "h": 80
+    },
+    "prop-bone-pile.png": {
+      "x": 624,
+      "y": 3952,
+      "w": 80,
+      "h": 80
+    },
+    "prop-broken-lance.png": {
+      "x": 704,
+      "y": 3952,
+      "w": 80,
+      "h": 80
+    },
+    "prop-cairn.png": {
+      "x": 784,
+      "y": 3952,
+      "w": 80,
+      "h": 80
+    },
+    "prop-chain-anchor.png": {
+      "x": 864,
+      "y": 3952,
+      "w": 80,
+      "h": 80
+    },
+    "prop-chain-anchor2.png": {
+      "x": 944,
+      "y": 3952,
+      "w": 80,
+      "h": 80
+    },
+    "prop-cooling-rack.png": {
+      "x": 0,
+      "y": 4032,
+      "w": 80,
+      "h": 80
+    },
+    "prop-coral-snag.png": {
+      "x": 80,
+      "y": 4032,
+      "w": 80,
+      "h": 80
+    },
+    "prop-counting-desk.png": {
+      "x": 160,
+      "y": 4032,
+      "w": 80,
+      "h": 80
+    },
+    "prop-crawler-nest.png": {
+      "x": 240,
+      "y": 4032,
+      "w": 80,
+      "h": 80
+    },
+    "prop-drowned-mast.png": {
+      "x": 320,
+      "y": 4032,
+      "w": 80,
+      "h": 80
+    },
+    "prop-feed-trough.png": {
+      "x": 400,
+      "y": 4032,
+      "w": 80,
+      "h": 80
+    },
+    "prop-filing-stack.png": {
+      "x": 480,
+      "y": 4032,
+      "w": 80,
+      "h": 80
+    },
+    "prop-flywheel.png": {
+      "x": 560,
+      "y": 4032,
+      "w": 80,
+      "h": 80
+    },
+    "prop-gibbet.png": {
+      "x": 640,
+      "y": 4032,
+      "w": 80,
+      "h": 80
+    },
+    "prop-gilded-arch.png": {
+      "x": 720,
+      "y": 4032,
+      "w": 80,
+      "h": 80
+    },
+    "prop-governor-arm.png": {
+      "x": 800,
+      "y": 4032,
+      "w": 80,
+      "h": 80
+    },
+    "prop-hitching-post.png": {
+      "x": 880,
+      "y": 4032,
+      "w": 80,
+      "h": 80
+    },
+    "prop-ice-spire.png": {
+      "x": 0,
+      "y": 4112,
+      "w": 80,
+      "h": 80
+    },
+    "prop-kiln-mouth.png": {
+      "x": 80,
+      "y": 4112,
+      "w": 80,
+      "h": 80
+    },
+    "prop-lava-vent.png": {
+      "x": 160,
+      "y": 4112,
+      "w": 80,
+      "h": 80
+    },
+    "prop-ledger-stack.png": {
+      "x": 240,
+      "y": 4112,
+      "w": 80,
+      "h": 80
+    },
+    "prop-mushroom-ring.png": {
+      "x": 320,
+      "y": 4112,
+      "w": 80,
+      "h": 80
+    },
+    "prop-node-obelisk.png": {
+      "x": 400,
+      "y": 4112,
+      "w": 80,
+      "h": 80
+    },
+    "prop-null-stone.png": {
+      "x": 480,
+      "y": 4112,
+      "w": 80,
+      "h": 80
+    },
+    "prop-pipe-stack.png": {
+      "x": 560,
+      "y": 4112,
+      "w": 80,
+      "h": 80
+    },
+    "prop-salt-pillar.png": {
+      "x": 640,
+      "y": 4112,
+      "w": 80,
+      "h": 80
+    },
+    "prop-seal-stanchion.png": {
+      "x": 720,
+      "y": 4112,
+      "w": 80,
+      "h": 80
+    },
+    "prop-slag-heap.png": {
+      "x": 800,
+      "y": 4112,
+      "w": 80,
+      "h": 80
+    },
+    "prop-spore-bloom.png": {
+      "x": 880,
+      "y": 4112,
+      "w": 80,
+      "h": 80
+    },
+    "prop-standing-stone.png": {
+      "x": 0,
+      "y": 4192,
+      "w": 80,
+      "h": 80
+    },
+    "prop-tide-marker.png": {
+      "x": 80,
+      "y": 4192,
+      "w": 80,
+      "h": 80
+    },
+    "prop-toll-gate.png": {
+      "x": 160,
+      "y": 4192,
+      "w": 80,
+      "h": 80
+    },
+    "prop-watchfire.png": {
+      "x": 240,
+      "y": 4192,
+      "w": 80,
+      "h": 80
+    },
+    "prop-waystone.png": {
+      "x": 320,
+      "y": 4192,
+      "w": 80,
+      "h": 80
+    },
+    "roof-forge.png": {
+      "x": 400,
+      "y": 4192,
+      "w": 64,
+      "h": 64
+    },
+    "roof-hall.png": {
+      "x": 464,
+      "y": 4192,
+      "w": 64,
+      "h": 64
+    },
+    "roof-herald.png": {
+      "x": 528,
+      "y": 4192,
+      "w": 64,
+      "h": 64
+    },
+    "roof-inn.png": {
+      "x": 592,
+      "y": 4192,
+      "w": 64,
+      "h": 64
+    },
+    "roof-market.png": {
+      "x": 656,
+      "y": 4192,
+      "w": 64,
+      "h": 64
+    },
+    "roof-provender.png": {
+      "x": 720,
+      "y": 4192,
+      "w": 64,
+      "h": 64
+    },
+    "roof-tavern.png": {
+      "x": 784,
+      "y": 4192,
+      "w": 64,
+      "h": 64
+    },
+    "sign-forge.png": {
+      "x": 848,
+      "y": 4192,
+      "w": 64,
+      "h": 32
+    },
+    "sign-hall.png": {
+      "x": 912,
+      "y": 4192,
+      "w": 64,
+      "h": 32
+    },
+    "sign-herald.png": {
+      "x": 0,
+      "y": 4272,
+      "w": 64,
+      "h": 32
+    },
+    "sign-inn.png": {
+      "x": 64,
+      "y": 4272,
+      "w": 64,
+      "h": 32
+    },
+    "sign-market.png": {
+      "x": 128,
+      "y": 4272,
+      "w": 64,
+      "h": 32
+    },
+    "sign-provender.png": {
+      "x": 192,
+      "y": 4272,
+      "w": 64,
+      "h": 32
+    },
+    "sign-tavern.png": {
+      "x": 256,
+      "y": 4272,
+      "w": 64,
+      "h": 32
+    },
+    "throne-0.png": {
+      "x": 320,
+      "y": 4272,
+      "w": 240,
+      "h": 140
+    },
+    "throne-1.png": {
+      "x": 560,
+      "y": 4272,
+      "w": 240,
+      "h": 140
+    },
+    "throne-2.png": {
+      "x": 0,
+      "y": 4412,
+      "w": 240,
+      "h": 140
+    },
+    "throne-3.png": {
+      "x": 240,
+      "y": 4412,
+      "w": 240,
+      "h": 140
+    },
+    "throne-4.png": {
+      "x": 480,
+      "y": 4412,
+      "w": 240,
+      "h": 140
+    },
+    "throne-5.png": {
+      "x": 720,
+      "y": 4412,
+      "w": 240,
+      "h": 140
+    },
+    "tile-bureau-0.png": {
+      "x": 960,
+      "y": 4412,
+      "w": 64,
+      "h": 64
+    },
+    "tile-bureau-1.png": {
+      "x": 0,
+      "y": 4552,
+      "w": 64,
+      "h": 64
+    },
+    "tile-bureau-2.png": {
+      "x": 64,
+      "y": 4552,
+      "w": 64,
+      "h": 64
+    },
+    "tile-bureau-3.png": {
+      "x": 128,
+      "y": 4552,
+      "w": 64,
+      "h": 64
+    },
+    "tile-bureau-4.png": {
+      "x": 192,
+      "y": 4552,
+      "w": 64,
+      "h": 64
+    },
+    "tile-bureau-5.png": {
+      "x": 256,
+      "y": 4552,
+      "w": 64,
+      "h": 64
+    },
+    "tile-caverns-0.png": {
+      "x": 320,
+      "y": 4552,
+      "w": 64,
+      "h": 64
+    },
+    "tile-caverns-1.png": {
+      "x": 384,
+      "y": 4552,
+      "w": 64,
+      "h": 64
+    },
+    "tile-caverns-2.png": {
+      "x": 448,
+      "y": 4552,
+      "w": 64,
+      "h": 64
+    },
+    "tile-caverns-3.png": {
+      "x": 512,
+      "y": 4552,
+      "w": 64,
+      "h": 64
+    },
+    "tile-caverns-4.png": {
+      "x": 576,
+      "y": 4552,
+      "w": 64,
+      "h": 64
+    },
+    "tile-caverns-5.png": {
+      "x": 640,
+      "y": 4552,
+      "w": 64,
+      "h": 64
+    },
+    "tile-cog-0.png": {
+      "x": 704,
+      "y": 4552,
+      "w": 64,
+      "h": 64
+    },
+    "tile-cog-1.png": {
+      "x": 768,
+      "y": 4552,
+      "w": 64,
+      "h": 64
+    },
+    "tile-cog-2.png": {
+      "x": 832,
+      "y": 4552,
+      "w": 64,
+      "h": 64
+    },
+    "tile-cog-3.png": {
+      "x": 896,
+      "y": 4552,
+      "w": 64,
+      "h": 64
+    },
+    "tile-cog-4.png": {
+      "x": 960,
+      "y": 4552,
+      "w": 64,
+      "h": 64
+    },
+    "tile-cog-5.png": {
+      "x": 0,
+      "y": 4616,
+      "w": 64,
+      "h": 64
+    },
+    "tile-fire-0.png": {
+      "x": 64,
+      "y": 4616,
+      "w": 64,
+      "h": 64
+    },
+    "tile-fire-1.png": {
+      "x": 128,
+      "y": 4616,
+      "w": 64,
+      "h": 64
+    },
+    "tile-fire-2.png": {
+      "x": 192,
+      "y": 4616,
+      "w": 64,
+      "h": 64
+    },
+    "tile-fire-3.png": {
+      "x": 256,
+      "y": 4616,
+      "w": 64,
+      "h": 64
+    },
+    "tile-fire-4.png": {
+      "x": 320,
+      "y": 4616,
+      "w": 64,
+      "h": 64
+    },
+    "tile-fire-5.png": {
+      "x": 384,
+      "y": 4616,
+      "w": 64,
+      "h": 64
+    },
+    "tile-fire2-0.png": {
+      "x": 448,
+      "y": 4616,
+      "w": 64,
+      "h": 64
+    },
+    "tile-fire2-1.png": {
+      "x": 512,
+      "y": 4616,
+      "w": 64,
+      "h": 64
+    },
+    "tile-fire2-2.png": {
+      "x": 576,
+      "y": 4616,
+      "w": 64,
+      "h": 64
+    },
+    "tile-fire2-3.png": {
+      "x": 640,
+      "y": 4616,
+      "w": 64,
+      "h": 64
+    },
+    "tile-fire2-4.png": {
+      "x": 704,
+      "y": 4616,
+      "w": 64,
+      "h": 64
+    },
+    "tile-fire2-5.png": {
+      "x": 768,
+      "y": 4616,
+      "w": 64,
+      "h": 64
+    },
+    "tile-frost-0.png": {
+      "x": 832,
+      "y": 4616,
+      "w": 64,
+      "h": 64
+    },
+    "tile-frost-1.png": {
+      "x": 896,
+      "y": 4616,
+      "w": 64,
+      "h": 64
+    },
+    "tile-frost-2.png": {
+      "x": 960,
+      "y": 4616,
+      "w": 64,
+      "h": 64
+    },
+    "tile-frost-3.png": {
+      "x": 0,
+      "y": 4680,
+      "w": 64,
+      "h": 64
+    },
+    "tile-frost-4.png": {
+      "x": 64,
+      "y": 4680,
+      "w": 64,
+      "h": 64
+    },
+    "tile-frost-5.png": {
+      "x": 128,
+      "y": 4680,
+      "w": 64,
+      "h": 64
+    },
+    "tile-frost2-0.png": {
+      "x": 192,
+      "y": 4680,
+      "w": 64,
+      "h": 64
+    },
+    "tile-frost2-1.png": {
+      "x": 256,
+      "y": 4680,
+      "w": 64,
+      "h": 64
+    },
+    "tile-frost2-2.png": {
+      "x": 320,
+      "y": 4680,
+      "w": 64,
+      "h": 64
+    },
+    "tile-frost2-3.png": {
+      "x": 384,
+      "y": 4680,
+      "w": 64,
+      "h": 64
+    },
+    "tile-frost2-4.png": {
+      "x": 448,
+      "y": 4680,
+      "w": 64,
+      "h": 64
+    },
+    "tile-frost2-5.png": {
+      "x": 512,
+      "y": 4680,
+      "w": 64,
+      "h": 64
+    },
+    "tile-gilded-0.png": {
+      "x": 576,
+      "y": 4680,
+      "w": 64,
+      "h": 64
+    },
+    "tile-gilded-1.png": {
+      "x": 640,
+      "y": 4680,
+      "w": 64,
+      "h": 64
+    },
+    "tile-gilded-2.png": {
+      "x": 704,
+      "y": 4680,
+      "w": 64,
+      "h": 64
+    },
+    "tile-gilded-3.png": {
+      "x": 768,
+      "y": 4680,
+      "w": 64,
+      "h": 64
+    },
+    "tile-gilded-4.png": {
+      "x": 832,
+      "y": 4680,
+      "w": 64,
+      "h": 64
+    },
+    "tile-gilded-5.png": {
+      "x": 896,
+      "y": 4680,
+      "w": 64,
+      "h": 64
+    },
+    "tile-kiln-0.png": {
+      "x": 960,
+      "y": 4680,
+      "w": 64,
+      "h": 64
+    },
+    "tile-kiln-1.png": {
+      "x": 0,
+      "y": 4744,
+      "w": 64,
+      "h": 64
+    },
+    "tile-kiln-2.png": {
+      "x": 64,
+      "y": 4744,
+      "w": 64,
+      "h": 64
+    },
+    "tile-kiln-3.png": {
+      "x": 128,
+      "y": 4744,
+      "w": 64,
+      "h": 64
+    },
+    "tile-kiln-4.png": {
+      "x": 192,
+      "y": 4744,
+      "w": 64,
+      "h": 64
+    },
+    "tile-kiln-5.png": {
+      "x": 256,
+      "y": 4744,
+      "w": 64,
+      "h": 64
+    },
+    "tile-material-0.png": {
+      "x": 320,
+      "y": 4744,
+      "w": 64,
+      "h": 64
+    },
+    "tile-material-1.png": {
+      "x": 384,
+      "y": 4744,
+      "w": 64,
+      "h": 64
+    },
+    "tile-material-2.png": {
+      "x": 448,
+      "y": 4744,
+      "w": 64,
+      "h": 64
+    },
+    "tile-material-3.png": {
+      "x": 512,
+      "y": 4744,
+      "w": 64,
+      "h": 64
+    },
+    "tile-material-4.png": {
+      "x": 576,
+      "y": 4744,
+      "w": 64,
+      "h": 64
+    },
+    "tile-material-5.png": {
+      "x": 640,
+      "y": 4744,
+      "w": 64,
+      "h": 64
+    },
+    "tile-material2-0.png": {
+      "x": 704,
+      "y": 4744,
+      "w": 64,
+      "h": 64
+    },
+    "tile-material2-1.png": {
+      "x": 768,
+      "y": 4744,
+      "w": 64,
+      "h": 64
+    },
+    "tile-material2-2.png": {
+      "x": 832,
+      "y": 4744,
+      "w": 64,
+      "h": 64
+    },
+    "tile-material2-3.png": {
+      "x": 896,
+      "y": 4744,
+      "w": 64,
+      "h": 64
+    },
+    "tile-material2-4.png": {
+      "x": 960,
+      "y": 4744,
+      "w": 64,
+      "h": 64
+    },
+    "tile-material2-5.png": {
+      "x": 0,
+      "y": 4808,
+      "w": 64,
+      "h": 64
+    },
+    "tile-nodes-0.png": {
+      "x": 64,
+      "y": 4808,
+      "w": 64,
+      "h": 64
+    },
+    "tile-nodes-1.png": {
+      "x": 128,
+      "y": 4808,
+      "w": 64,
+      "h": 64
+    },
+    "tile-nodes-2.png": {
+      "x": 192,
+      "y": 4808,
+      "w": 64,
+      "h": 64
+    },
+    "tile-nodes-3.png": {
+      "x": 256,
+      "y": 4808,
+      "w": 64,
+      "h": 64
+    },
+    "tile-nodes-4.png": {
+      "x": 320,
+      "y": 4808,
+      "w": 64,
+      "h": 64
+    },
+    "tile-nodes-5.png": {
+      "x": 384,
+      "y": 4808,
+      "w": 64,
+      "h": 64
+    },
+    "tile-salt-0.png": {
+      "x": 448,
+      "y": 4808,
+      "w": 64,
+      "h": 64
+    },
+    "tile-salt-1.png": {
+      "x": 512,
+      "y": 4808,
+      "w": 64,
+      "h": 64
+    },
+    "tile-salt-2.png": {
+      "x": 576,
+      "y": 4808,
+      "w": 64,
+      "h": 64
+    },
+    "tile-salt-3.png": {
+      "x": 640,
+      "y": 4808,
+      "w": 64,
+      "h": 64
+    },
+    "tile-salt-4.png": {
+      "x": 704,
+      "y": 4808,
+      "w": 64,
+      "h": 64
+    },
+    "tile-salt-5.png": {
+      "x": 768,
+      "y": 4808,
+      "w": 64,
+      "h": 64
+    },
+    "tile-seal-0.png": {
+      "x": 832,
+      "y": 4808,
+      "w": 64,
+      "h": 64
+    },
+    "tile-seal-1.png": {
+      "x": 896,
+      "y": 4808,
+      "w": 64,
+      "h": 64
+    },
+    "tile-seal-2.png": {
+      "x": 960,
+      "y": 4808,
+      "w": 64,
+      "h": 64
+    },
+    "tile-seal-3.png": {
+      "x": 0,
+      "y": 4872,
+      "w": 64,
+      "h": 64
+    },
+    "tile-seal-4.png": {
+      "x": 64,
+      "y": 4872,
+      "w": 64,
+      "h": 64
+    },
+    "tile-seal-5.png": {
+      "x": 128,
+      "y": 4872,
+      "w": 64,
+      "h": 64
+    },
+    "tile-shadow-0.png": {
+      "x": 192,
+      "y": 4872,
+      "w": 64,
+      "h": 64
+    },
+    "tile-shadow-1.png": {
+      "x": 256,
+      "y": 4872,
+      "w": 64,
+      "h": 64
+    },
+    "tile-shadow-2.png": {
+      "x": 320,
+      "y": 4872,
+      "w": 64,
+      "h": 64
+    },
+    "tile-shadow-3.png": {
+      "x": 384,
+      "y": 4872,
+      "w": 64,
+      "h": 64
+    },
+    "tile-shadow-4.png": {
+      "x": 448,
+      "y": 4872,
+      "w": 64,
+      "h": 64
+    },
+    "tile-shadow-5.png": {
+      "x": 512,
+      "y": 4872,
+      "w": 64,
+      "h": 64
+    },
+    "tile-under-0.png": {
+      "x": 576,
+      "y": 4872,
+      "w": 64,
+      "h": 64
+    },
+    "tile-under-1.png": {
+      "x": 640,
+      "y": 4872,
+      "w": 64,
+      "h": 64
+    },
+    "tile-under-2.png": {
+      "x": 704,
+      "y": 4872,
+      "w": 64,
+      "h": 64
+    },
+    "tile-under-3.png": {
+      "x": 768,
+      "y": 4872,
+      "w": 64,
+      "h": 64
+    },
+    "tile-under-4.png": {
+      "x": 832,
+      "y": 4872,
+      "w": 64,
+      "h": 64
+    },
+    "tile-under-5.png": {
+      "x": 896,
+      "y": 4872,
+      "w": 64,
+      "h": 64
+    },
+    "tile-verdant-0.png": {
+      "x": 960,
+      "y": 4872,
+      "w": 64,
+      "h": 64
+    },
+    "tile-verdant-1.png": {
+      "x": 0,
+      "y": 4936,
+      "w": 64,
+      "h": 64
+    },
+    "tile-verdant-2.png": {
+      "x": 64,
+      "y": 4936,
+      "w": 64,
+      "h": 64
+    },
+    "tile-verdant-3.png": {
+      "x": 128,
+      "y": 4936,
+      "w": 64,
+      "h": 64
+    },
+    "tile-verdant-4.png": {
+      "x": 192,
+      "y": 4936,
+      "w": 64,
+      "h": 64
+    },
+    "tile-verdant-5.png": {
+      "x": 256,
+      "y": 4936,
+      "w": 64,
+      "h": 64
+    },
+    "tile-void-0.png": {
+      "x": 320,
+      "y": 4936,
+      "w": 64,
+      "h": 64
+    },
+    "tile-void-1.png": {
+      "x": 384,
+      "y": 4936,
+      "w": 64,
+      "h": 64
+    },
+    "tile-void-2.png": {
+      "x": 448,
+      "y": 4936,
+      "w": 64,
+      "h": 64
+    },
+    "tile-void-3.png": {
+      "x": 512,
+      "y": 4936,
+      "w": 64,
+      "h": 64
+    },
+    "tile-void-4.png": {
+      "x": 576,
+      "y": 4936,
+      "w": 64,
+      "h": 64
+    },
+    "tile-void-5.png": {
+      "x": 640,
+      "y": 4936,
+      "w": 64,
+      "h": 64
+    },
+    "town-cobble.png": {
+      "x": 704,
+      "y": 4936,
+      "w": 64,
+      "h": 64
+    },
+    "town-flag.png": {
+      "x": 768,
+      "y": 4936,
+      "w": 64,
+      "h": 64
+    },
+    "town-garden.png": {
+      "x": 832,
+      "y": 4936,
+      "w": 64,
+      "h": 64
+    },
+    "town-plaza.png": {
+      "x": 896,
+      "y": 4936,
+      "w": 64,
+      "h": 64
+    },
+    "town-thatch.png": {
+      "x": 960,
+      "y": 4936,
+      "w": 64,
+      "h": 64
+    },
+    "trade-arbalest.png": {
+      "x": 0,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-bard.png": {
+      "x": 40,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-beastward.png": {
+      "x": 80,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-bill.png": {
+      "x": 120,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-bulwark.png": {
+      "x": 160,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-bureau.png": {
+      "x": 200,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-guard.png": {
+      "x": 240,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-healer.png": {
+      "x": 280,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-household.png": {
+      "x": 320,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-lancer.png": {
+      "x": 360,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-loremaster.png": {
+      "x": 400,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-magus.png": {
+      "x": 440,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-officer.png": {
+      "x": 480,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-retainer.png": {
+      "x": 520,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-sap.png": {
+      "x": 560,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-scout.png": {
+      "x": 600,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-seeker.png": {
+      "x": 640,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-serjeant.png": {
+      "x": 680,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-sling.png": {
+      "x": 720,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-smith.png": {
+      "x": 760,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-spear.png": {
+      "x": 800,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-thief.png": {
+      "x": 840,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-veteranretainer.png": {
+      "x": 880,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "trade-whitemage.png": {
+      "x": 920,
+      "y": 5000,
+      "w": 40,
+      "h": 40
+    },
+    "water-bureau.png": {
+      "x": 960,
+      "y": 5000,
+      "w": 64,
+      "h": 64
+    },
+    "water-caverns.png": {
+      "x": 0,
+      "y": 5064,
+      "w": 64,
+      "h": 64
+    },
+    "water-cog.png": {
+      "x": 64,
+      "y": 5064,
+      "w": 64,
+      "h": 64
+    },
+    "water-fire.png": {
+      "x": 128,
+      "y": 5064,
+      "w": 64,
+      "h": 64
+    },
+    "water-fire2.png": {
+      "x": 192,
+      "y": 5064,
+      "w": 64,
+      "h": 64
+    },
+    "water-frost.png": {
+      "x": 256,
+      "y": 5064,
+      "w": 64,
+      "h": 64
+    },
+    "water-frost2.png": {
+      "x": 320,
+      "y": 5064,
+      "w": 64,
+      "h": 64
+    },
+    "water-gilded.png": {
+      "x": 384,
+      "y": 5064,
+      "w": 64,
+      "h": 64
+    },
+    "water-kiln.png": {
+      "x": 448,
+      "y": 5064,
+      "w": 64,
+      "h": 64
+    },
+    "water-material.png": {
+      "x": 512,
+      "y": 5064,
+      "w": 64,
+      "h": 64
+    },
+    "water-material2.png": {
+      "x": 576,
+      "y": 5064,
+      "w": 64,
+      "h": 64
+    },
+    "water-nodes.png": {
+      "x": 640,
+      "y": 5064,
+      "w": 64,
+      "h": 64
+    },
+    "water-salt.png": {
+      "x": 704,
+      "y": 5064,
+      "w": 64,
+      "h": 64
+    },
+    "water-seal.png": {
+      "x": 768,
+      "y": 5064,
+      "w": 64,
+      "h": 64
+    },
+    "water-shadow.png": {
+      "x": 832,
+      "y": 5064,
+      "w": 64,
+      "h": 64
+    },
+    "water-under.png": {
+      "x": 896,
+      "y": 5064,
+      "w": 64,
+      "h": 64
+    },
+    "water-verdant.png": {
+      "x": 960,
+      "y": 5064,
+      "w": 64,
+      "h": 64
+    },
+    "water-void.png": {
+      "x": 0,
+      "y": 5128,
+      "w": 64,
+      "h": 64
+    }
+  }
+}

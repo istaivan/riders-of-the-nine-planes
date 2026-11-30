@@ -1,0 +1,8 @@
+rtl 1
+run seed=314
+budget dt_ms=80 blit=2 wipe=0 boot_ms=500
+frame n=1 dt_ms=2000 state=shuffle blit=24 miss=0 wipe=24 boot=0
+STALL kind=dt_over n=1 got=2000 max=80 state=shuffle
+STALL kind=blit_over n=1 got=24 max=2 state=shuffle
+STALL kind=wipe n=1 got=24 max=0 state=shuffle
+FAIL n=3

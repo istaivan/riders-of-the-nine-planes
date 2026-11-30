@@ -1,0 +1,280 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "stem": "form-b",
+      "kind": "plate",
+      "subject": "FORM B \u2014 PROVENANCE OF THE BEAST",
+      "house": "form-b.dxf",
+      "twin": "form-b.png",
+      "house_bytes": 1487,
+      "motive": "better",
+      "files": [
+        "form-b.dxf",
+        "form-b.png"
+      ]
+    },
+    {
+      "stem": "claim-roll",
+      "kind": "olap",
+      "subject": "The Claim Roll",
+      "house": "claim-roll.ndc",
+      "twin": "claim-roll.png",
+      "house_bytes": 575,
+      "motive": "both",
+      "files": [
+        "claim-roll.ndc",
+        "claim-roll.png"
+      ]
+    },
+    {
+      "stem": "prov-godstable",
+      "kind": "alias",
+      "subject": "Out Of A God's Stable",
+      "house": "prov-godstable.mdl",
+      "twin": "prov-godstable.png",
+      "house_bytes": 4388,
+      "motive": "better",
+      "files": [
+        "prov-godstable.mdl",
+        "prov-godstable.png"
+      ]
+    },
+    {
+      "stem": "prov-eightgait",
+      "kind": "hopf",
+      "subject": "The Eight-Gaited",
+      "house": "prov-eightgait.dxf",
+      "twin": "prov-eightgait.png",
+      "house_bytes": 27601,
+      "motive": "both",
+      "files": [
+        "prov-eightgait.dxf",
+        "prov-eightgait.png"
+      ]
+    },
+    {
+      "stem": "prov-wavehorse",
+      "kind": "quat",
+      "subject": "The Wave-Horse",
+      "house": "prov-wavehorse.doi",
+      "twin": "prov-wavehorse.png",
+      "house_bytes": 5937,
+      "motive": "brag",
+      "files": [
+        "prov-wavehorse.doi",
+        "prov-wavehorse.png"
+      ]
+    },
+    {
+      "stem": "prov-outran-sun",
+      "kind": "lorenz",
+      "subject": "It Outran The Sun",
+      "house": "prov-outran-sun.dxf",
+      "twin": "prov-outran-sun.png",
+      "house_bytes": 109018,
+      "motive": "both",
+      "files": [
+        "prov-outran-sun.dxf",
+        "prov-outran-sun.png"
+      ]
+    },
+    {
+      "stem": "prov-bequest",
+      "kind": "rune",
+      "subject": "A Dying Bequest",
+      "house": "prov-bequest.doi",
+      "twin": "prov-bequest.png",
+      "house_bytes": 8081,
+      "motive": "brag",
+      "files": [
+        "prov-bequest.doi",
+        "prov-bequest.png"
+      ]
+    },
+    {
+      "stem": "prov-atlaw",
+      "kind": "punchcard",
+      "subject": "Won At Law",
+      "house": "prov-atlaw.pcx",
+      "twin": "prov-atlaw.png",
+      "house_bytes": 4160,
+      "motive": "brag",
+      "files": [
+        "prov-atlaw.pcx",
+        "prov-atlaw.png"
+      ]
+    },
+    {
+      "stem": "prov-tyrant-mares",
+      "kind": "plasma",
+      "subject": "Bred From The Tyrant's Mares",
+      "house": "prov-tyrant-mares.doi",
+      "twin": "prov-tyrant-mares.png",
+      "house_bytes": 44153,
+      "motive": "brag",
+      "files": [
+        "prov-tyrant-mares.doi",
+        "prov-tyrant-mares.png"
+      ]
+    },
+    {
+      "stem": "prov-itchose",
+      "kind": "harmonic",
+      "subject": "It Chose You",
+      "house": "prov-itchose.doi",
+      "twin": "prov-itchose.png",
+      "house_bytes": 1365,
+      "motive": "brag",
+      "files": [
+        "prov-itchose.doi",
+        "prov-itchose.png"
+      ]
+    },
+    {
+      "stem": "prov-salvage",
+      "kind": "qmap",
+      "subject": "Battlefield Salvage",
+      "house": "prov-salvage.map",
+      "twin": "prov-salvage.png",
+      "house_bytes": 420,
+      "motive": "better",
+      "files": [
+        "prov-salvage.map",
+        "prov-salvage.png"
+      ]
+    },
+    {
+      "stem": "prov-badstar",
+      "kind": "ulam",
+      "subject": "Foaled Under A Bad Star",
+      "house": "prov-badstar.doi",
+      "twin": "prov-badstar.png",
+      "house_bytes": 6376,
+      "motive": "brag",
+      "files": [
+        "prov-badstar.doi",
+        "prov-badstar.png"
+      ]
+    },
+    {
+      "stem": "prov-debt",
+      "kind": "spectre",
+      "subject": "Payment For A Debt Not Yours",
+      "house": "prov-debt.ndc",
+      "twin": "prov-debt.png",
+      "house_bytes": 4630,
+      "motive": "both",
+      "files": [
+        "prov-debt.ndc",
+        "prov-debt.png",
+        "prov-debt.wav"
+      ]
+    },
+    {
+      "stem": "prov-olderthanpapers",
+      "kind": "zeta",
+      "subject": "Older Than Its Papers",
+      "house": "prov-olderthanpapers.ndc",
+      "twin": "prov-olderthanpapers.png",
+      "house_bytes": 2324,
+      "motive": "both",
+      "files": [
+        "prov-olderthanpapers.ndc",
+        "prov-olderthanpapers.png",
+        "prov-olderthanpapers.wav"
+      ]
+    },
+    {
+      "stem": "prov-soldtwice",
+      "kind": "automata",
+      "subject": "Sold Twice",
+      "house": "prov-soldtwice.tld",
+      "twin": "prov-soldtwice.png",
+      "house_bytes": 66064,
+      "motive": "brag",
+      "files": [
+        "prov-soldtwice.tld",
+        "prov-soldtwice.png"
+      ]
+    },
+    {
+      "stem": "prov-nightmare",
+      "kind": "starfield",
+      "subject": "The One That Follows",
+      "house": "prov-nightmare.doi",
+      "twin": "prov-nightmare.png",
+      "house_bytes": 17914,
+      "motive": "brag",
+      "files": [
+        "prov-nightmare.doi",
+        "prov-nightmare.png"
+      ]
+    },
+    {
+      "stem": "prov-strandled",
+      "kind": "poincare",
+      "subject": "Ferried And Cannot Go Home",
+      "house": "prov-strandled.dxf",
+      "twin": "prov-strandled.png",
+      "house_bytes": 845,
+      "motive": "better",
+      "files": [
+        "prov-strandled.dxf",
+        "prov-strandled.png"
+      ]
+    },
+    {
+      "stem": "prov-seconded",
+      "kind": "crt",
+      "subject": "Guild Property, Seconded",
+      "house": "prov-seconded.doi",
+      "twin": "prov-seconded.png",
+      "house_bytes": 30616,
+      "motive": "brag",
+      "files": [
+        "prov-seconded.doi",
+        "prov-seconded.png"
+      ]
+    },
+    {
+      "stem": "prov-changeling",
+      "kind": "clifford",
+      "subject": "Not The Beast You Bought",
+      "house": "prov-changeling.doi",
+      "twin": "prov-changeling.png",
+      "house_bytes": 13181,
+      "motive": "better",
+      "files": [
+        "prov-changeling.doi",
+        "prov-changeling.png"
+      ]
+    },
+    {
+      "stem": "prov-warprize",
+      "kind": "wal",
+      "subject": "A War Prize, Twice Taken",
+      "house": "prov-warprize.wal",
+      "twin": "prov-warprize.png",
+      "house_bytes": 21860,
+      "motive": "brag",
+      "files": [
+        "prov-warprize.wal",
+        "prov-warprize.png"
+      ]
+    },
+    {
+      "stem": "prov-nostrings",
+      "kind": "silk",
+      "subject": "No Strings Attached",
+      "house": "prov-nostrings.qoi",
+      "twin": "prov-nostrings.png",
+      "house_bytes": 54038,
+      "motive": "brag",
+      "files": [
+        "prov-nostrings.qoi",
+        "prov-nostrings.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "pax": "bundle.pax",
+  "members": [
+    {
+      "name": "born-escheat.doi",
+      "arc": "house/born-escheat.doi",
+      "bytes": 6352
+    },
+    {
+      "name": "born-march.dxf",
+      "arc": "house/born-march.dxf",
+      "bytes": 933
+    },
+    {
+      "name": "born-moongate.dxf",
+      "arc": "house/born-moongate.dxf",
+      "bytes": 27536
+    },
+    {
+      "name": "born-nowhere.plt",
+      "arc": "house/born-nowhere.plt",
+      "bytes": 4386
+    },
+    {
+      "name": "born-snarl.doi",
+      "arc": "house/born-snarl.doi",
+      "bytes": 6012
+    },
+    {
+      "name": "deg-attainted.doi",
+      "arc": "house/deg-attainted.doi",
+      "bytes": 8253
+    },
+    {
+      "name": "deg-bonded.tld",
+      "arc": "house/deg-bonded.tld",
+      "bytes": 66064
+    },
+    {
+      "name": "deg-clerk.pcx",
+      "arc": "house/deg-clerk.pcx",
+      "bytes": 4880
+    },
+    {
+      "name": "deg-foundling.mac",
+      "arc": "house/deg-foundling.mac",
+      "bytes": 2192
+    },
+    {
+      "name": "deg-guildbred.tld",
+      "arc": "house/deg-guildbred.tld",
+      "bytes": 1552
+    },
+    {
+      "name": "deg-soldier.doi",
+      "arc": "house/deg-soldier.doi",
+      "bytes": 31118
+    },
+    {
+      "name": "deg-unregistered.scr",
+      "arc": "house/deg-unregistered.scr",
+      "bytes": 6912
+    },
+    {
+      "name": "form-a.dxf",
+      "arc": "house/form-a.dxf",
+      "bytes": 1493
+    },
+    {
+      "name": "kind-ashling.doi",
+      "arc": "house/kind-ashling.doi",
+      "bytes": 45265
+    },
+    {
+      "name": "kind-brasskin.doi",
+      "arc": "house/kind-brasskin.doi",
+      "bytes": 4199
+    },
+    {
+      "name": "kind-duskborn.doi",
+      "arc": "house/kind-duskborn.doi",
+      "bytes": 17755
+    },
+    {
+      "name": "kind-fenkin.doi",
+      "arc": "house/kind-fenkin.doi",
+      "bytes": 12155
+    },
+    {
+      "name": "kind-human.qoi",
+      "arc": "house/kind-human.qoi",
+      "bytes": 54222
+    },
+    {
+      "name": "kind-rimeling.doi",
+      "arc": "house/kind-rimeling.doi",
+      "bytes": 9564
+    },
+    {
+      "name": "kind-stonewrought.qoi",
+      "arc": "house/kind-stonewrought.qoi",
+      "bytes": 1073
+    },
+    {
+      "name": "kind-thornborn.doi",
+      "arc": "house/kind-thornborn.doi",
+      "bytes": 2902
+    },
+    {
+      "name": "pedigree.ndc",
+      "arc": "house/pedigree.ndc",
+      "bytes": 10393
+    }
+  ]
+}

@@ -1,0 +1,453 @@
+module Herald
+
+// =============================================================================
+// THE HERALD — who is announced, in what order, and what the crowd makes of it.
+//
+// WHY THIS IS IN GRAIN (the technique citation — see POLYGLOT ROADMAP §--brag)
+// =============================================================================
+// v2.17, the fifth of the Grain graft and the one that joins the others up.
+// `rollofarms.d` decides which coats outrank which; `lists.gr` resolves the
+// passes; `testimony.gr` decides what the Register believes. The Herald is the
+// voice between them — the announcement before a course, and the crowd's
+// answer after it.
+//
+// It is small on purpose. Its job is ORDERING and REACTION, both of which are
+// list problems, and both of which are one line each in a language with folds.
+//
+//   `sorting`   — precedence order is a sort by a derived key, expressed as a
+//                 comparison over structure rather than as an index shuffle.
+//   `folds`     — the crowd's mood is folded from what it has seen, so it can
+//                 never disagree with the passes that produced it.
+//   `adt`       — a proclamation is a kind, and each kind carries its own data.
+//   `matching`  — the crowd's reaction is a match over (mood, outcome), which
+//                 is the shape the rule actually has.
+// =============================================================================
+
+from "list" include List
+from "option" include Option
+from "number" include Number
+
+provide let idiv = (a: Number, b: Number) => {
+  if (b == 0) 0 else Number.trunc(a / b)
+}
+
+// -----------------------------------------------------------------------------
+// 0. WHAT IS PROCLAIMED
+// -----------------------------------------------------------------------------
+
+provide enum Proclamation {
+  Styles(Number, Number),   // house, precedence of its arms
+  Charges(Number),          // the claim being tried, by pretext id
+  Wager(Number),            // stakes, in standing
+  Peace,                    // the Code's stricture: no blade within the Lists
+  Silence,                  // the herald calls the ground quiet
+}
+
+provide let proclamationOf = (kind: Number, a: Number, b: Number) => {
+  match (kind) {
+    0 => Styles(a, b),
+    1 => Charges(a),
+    2 => Wager(a),
+    3 => Peace,
+    _ => Silence,
+  }
+}
+
+provide let proclamationIndex = (p: Proclamation) => {
+  match (p) {
+    Styles(_, _) => 0,
+    Charges(_) => 1,
+    Wager(_) => 2,
+    Peace => 3,
+    Silence => 4,
+  }
+}
+
+/// The order a herald says things in. This is not arbitrary — a herald calls
+/// the ground quiet, states the peace, names the parties by their arms, then
+/// the matter, then the stakes. Saying the stakes before the peace is how a
+/// crowd learns there is money on it before it learns there is a rule.
+provide let callOrder = (p: Proclamation) => {
+  match (p) {
+    Silence => 0,
+    Peace => 1,
+    Styles(_, _) => 2,
+    Charges(_) => 3,
+    Wager(_) => 4,
+  }
+}
+
+/// Within the styles, the higher precedence is named FIRST. That is the whole
+/// function of the Roll of Arms, and the moment it becomes audible.
+provide let stylePrecedence = (p: Proclamation) => {
+  match (p) {
+    Styles(_, prec) => prec,
+    _ => 0,
+  }
+}
+
+// -----------------------------------------------------------------------------
+// 1. THE CALL
+//
+// TECHNIQUE: sorting by a derived key. The call is the proclamations put in
+// order — first by what kind of thing they are, then, among styles, by
+// precedence descending. Expressed as a comparison over the values themselves.
+// -----------------------------------------------------------------------------
+
+provide let beforeInCall = (a: Proclamation, b: Proclamation) => {
+  let oa = callOrder(a)
+  let ob = callOrder(b)
+  if (oa != ob) oa < ob
+  else stylePrecedence(a) > stylePrecedence(b)
+}
+
+/// Insertion sort, written as a fold. For a call of five items this is exactly
+/// the right algorithm, and it is stable, which matters: two houses of equal
+/// precedence must be named in the order they were entered, not arbitrarily.
+provide let orderCall = (ps: List<Proclamation>) => {
+  let rec insert = (p, rest) => {
+    match (rest) {
+      [] => [p],
+      [h, ...tail] =>
+        if (beforeInCall(p, h)) [p, h, ...tail]
+        else [h, ...insert(p, tail)],
+    }
+  }
+  List.reduce((acc, p) => insert(p, acc), [], ps)
+}
+
+/// Is this call well formed? A herald who names the parties before calling the
+/// peace has made a procedural error, and the Guild will hear about it.
+provide let callIsOrderly = (ps: List<Proclamation>) => {
+  let rec walk = (rest, last) => {
+    match (rest) {
+      [] => true,
+      [h, ...tail] => {
+        let o = callOrder(h)
+        if (o < last) false else walk(tail, o)
+      },
+    }
+  }
+  walk(ps, 0)
+}
+
+/// The first house named — the one with precedence. `Option`, because a call
+/// that names no houses is possible and must not be papered over with a zero.
+provide let firstNamed = (ps: List<Proclamation>) => {
+  let ordered = orderCall(ps)
+  let styles = List.filter(p => match (p) { Styles(_, _) => true, _ => false }, ordered)
+  match (styles) {
+    [] => None,
+    [Styles(h, _), ..._] => Some(h),
+    [_, ..._] => None,
+  }
+}
+
+// -----------------------------------------------------------------------------
+// 2. THE CROWD
+//
+// TECHNIQUE: folds. The crowd's mood is derived from what it has watched. It is
+// never stored and incremented, so it cannot drift from the passes that caused
+// it — the same guarantee the Reckoning makes about a career.
+// -----------------------------------------------------------------------------
+
+provide enum Mood {
+  Restless,     // nothing has happened and they came a long way
+  Attentive,
+  Roused,
+  Ugly,         // somebody has broken the peace, or bored them past patience
+}
+
+provide let moodIndex = (m: Mood) => {
+  match (m) {
+    Restless => 0,
+    Attentive => 1,
+    Roused => 2,
+    Ugly => 3,
+  }
+}
+
+/// What a pass outcome does to the crowd. Indexes match `lists.gr`'s Pass.
+/// A bounce is worth something — the crowd came to see a contest, not an
+/// execution — but three of them in a row is how a crowd turns.
+provide let passExcitement = (passIdx: Number) => {
+  match (passIdx) {
+    0 => 4,     // Unhorsed
+    1 => 6,     // UnhorsedAndWinded
+    2 => 2,     // Bounced
+    3 => 1,     // BothBounce
+    4 => 4,     // YouAreUnhorsed - a crowd does not care who fell
+    5 => 6,     // YouAreRuined
+    _ => 0,
+  }
+}
+
+/// The mood, folded from the passes seen and the turns spent not fighting.
+provide let moodOf = (passes: List<Number>, dawdled: Number) => {
+  let heat = List.reduce((acc, p) => acc + passExcitement(p), 0, passes)
+  let cooled = heat - dawdled * 2
+  if (cooled < 0) Ugly
+  else if (cooled < 4) Restless
+  else if (cooled < 12) Attentive
+  else Roused
+}
+
+/// TECHNIQUE: matching over a PAIR. What the crowd does next depends on both
+/// its mood and what just happened, and the rule is the tuple.
+provide enum Reaction {
+  Nothing,
+  Murmur,
+  Cheer,
+  Jeer,
+  Riot,
+}
+
+provide let reactionIndex = (r: Reaction) => {
+  match (r) {
+    Nothing => 0,
+    Murmur => 1,
+    Cheer => 2,
+    Jeer => 3,
+    Riot => 4,
+  }
+}
+
+provide let react = (m: Mood, passIdx: Number) => {
+  match ((m, passIdx)) {
+    (Ugly, 3) => Riot,           // another bounce, in front of an ugly crowd
+    (Ugly, _) => Jeer,
+    (Restless, 3) => Jeer,
+    (Restless, _) => Murmur,
+    (Attentive, 1) => Cheer,
+    (Attentive, 5) => Cheer,
+    (Attentive, 3) => Murmur,
+    (Attentive, _) => Murmur,
+    (Roused, 3) => Murmur,
+    (Roused, _) => Cheer,
+  }
+}
+
+/// Standing gained or lost with the onlookers. A riot costs you regardless of
+/// whether you won the pass, which is the point of the no-turtling rule.
+provide let crowdStanding = (r: Reaction) => {
+  match (r) {
+    Nothing => 0,
+    Murmur => 0,
+    Cheer => 3,
+    Jeer => -2,
+    Riot => -8,
+  }
+}
+
+// -----------------------------------------------------------------------------
+// 2b. THE CROWD REMEMBERS BETWEEN COURSES
+//
+// A tourney is several courses, and the crowd does not reset between them. A
+// house that bored them in the first course is already on thin ice in the
+// second — which is what stops a player from farming safe bounces across a
+// whole afternoon.
+//
+// TECHNIQUE: folds, again, but carrying state ACROSS the fold rather than
+// accumulating a total. The carried value is the residual heat; each course
+// starts from what the last one left behind, damped, because a crowd does
+// forget — slowly.
+// -----------------------------------------------------------------------------
+
+/// Heat left over after a course, damped. Never negative: a crowd cannot be
+/// less than indifferent, and letting this go negative would let one dull
+/// course buy immunity for the next three.
+provide let residualHeat = (passes: List<Number>, dawdled: Number) => {
+  let heat = List.reduce((acc, p) => acc + passExcitement(p), 0, passes)
+  let cooled = heat - dawdled * 2
+  let carried = idiv(cooled, 3)
+  if (carried < 0) 0 else carried
+}
+
+/// The mood at the start of a course, given what came before it.
+provide let moodWithMemory = (passes: List<Number>, dawdled: Number, carried: Number) => {
+  let heat = List.reduce((acc, p) => acc + passExcitement(p), 0, passes)
+  let total = heat + carried - dawdled * 2
+  if (total < 0) Ugly
+  else if (total < 4) Restless
+  else if (total < 12) Attentive
+  else Roused
+}
+
+/// Fold a whole tourney: a list of courses, each a list of pass indices, with
+/// the dawdle count per course. Returns the FINAL mood index.
+///
+/// The carry is the interesting part — it is why the third course of a dull
+/// afternoon is played in front of a different crowd from the first.
+provide let tourneyMood = (courses: List<List<Number>>, dawdlePer: Number) => {
+  let rec go = (rest, carried) => {
+    match (rest) {
+      [] => carried,
+      [c, ...tail] => go(tail, residualHeat(c, dawdlePer) + idiv(carried, 2)),
+    }
+  }
+  let finalCarry = go(courses, 0)
+  moodIndex(moodWithMemory([], 0, finalCarry))
+}
+
+provide let abiResidualHeat = (p1: Number, p2: Number, p3: Number, dawdled: Number) => {
+  residualHeat([p1, p2, p3], dawdled)
+}
+
+provide let abiTourneyMood = (dull: Number, dawdlePer: Number) => {
+  // `dull` selects the shape of the afternoon: 1 = three courses of bounces,
+  // 0 = three courses of unhorsings.
+  let c = if (dull == 1) [3, 3, 3] else [1, 0, 1]
+  tourneyMood([c, c, c], dawdlePer)
+}
+
+/// A dull afternoon must end with a worse crowd than a lively one. If it did
+/// not, the whole no-turtling rule would be decoration.
+provide let checkDullAfternoonIsWorse = () => {
+  if (abiTourneyMood(1, 2) < abiTourneyMood(0, 0)) 1 else 0
+}
+
+/// Residual heat must never go negative.
+provide let checkResidualFloors = () => {
+  if (residualHeat([3, 3, 3], 40) == 0) 1 else 0
+}
+
+/// And a lively course must leave something behind for the next one.
+provide let checkLivelyCarries = () => {
+  if (residualHeat([1, 1, 0], 0) > 0) 1 else 0
+}
+
+// -----------------------------------------------------------------------------
+// 3. THE ABI
+// -----------------------------------------------------------------------------
+
+provide let sampleCall = () => {
+  [
+    proclamationOf(2, 40, 0),     // wager, named too early on purpose
+    proclamationOf(0, 3, 67),     // house 3, precedence 67
+    proclamationOf(4, 0, 0),      // silence
+    proclamationOf(0, 5, 83),     // house 5, precedence 83 - outranks house 3
+    proclamationOf(3, 0, 0),      // peace
+    proclamationOf(1, 7, 0),      // the charge
+  ]
+}
+
+provide let abiCallLength = () => List.length(orderCall(sampleCall()))
+
+provide let abiCallAt = (i: Number) => {
+  let ordered = orderCall(sampleCall())
+  match (List.nth(i, ordered)) {
+    Some(p) => proclamationIndex(p),
+    None => -1,
+  }
+}
+
+provide let abiFirstNamed = () => {
+  match (firstNamed(sampleCall())) {
+    Some(h) => h,
+    None => -1,
+  }
+}
+
+provide let abiRawCallOrderly = () => if (callIsOrderly(sampleCall())) 1 else 0
+provide let abiSortedCallOrderly = () => if (callIsOrderly(orderCall(sampleCall()))) 1 else 0
+
+provide let abiMood = (p1: Number, p2: Number, p3: Number, dawdled: Number) => {
+  moodIndex(moodOf([p1, p2, p3], dawdled))
+}
+
+provide let abiReact = (mood: Number, passIdx: Number) => {
+  let m = match (mood) {
+    0 => Restless,
+    1 => Attentive,
+    2 => Roused,
+    _ => Ugly,
+  }
+  reactionIndex(react(m, passIdx))
+}
+
+provide let abiCrowdStanding = (mood: Number, passIdx: Number) => {
+  let m = match (mood) {
+    0 => Restless,
+    1 => Attentive,
+    2 => Roused,
+    _ => Ugly,
+  }
+  crowdStanding(react(m, passIdx))
+}
+
+// -----------------------------------------------------------------------------
+// 4. SELF-CHECKS
+// -----------------------------------------------------------------------------
+
+/// The sample call is deliberately out of order; sorting must fix it.
+provide let checkSortingFixesOrder = () => {
+  if (abiRawCallOrderly() == 0 && abiSortedCallOrderly() == 1) 1 else 0
+}
+
+/// Silence must come first and the wager last.
+provide let checkCallEndpoints = () => {
+  if (abiCallAt(0) == 4 && abiCallAt(5) == 2) 1 else 0
+}
+
+/// The higher precedence house must be named first. This is the Roll of Arms
+/// becoming audible, and if it fails the heraldry was decorative after all.
+provide let checkPrecedenceNamedFirst = () => {
+  if (abiFirstNamed() == 5) 1 else 0
+}
+
+/// Sorting must not lose or duplicate a proclamation.
+provide let checkSortPreservesCount = () => {
+  if (abiCallLength() == List.length(sampleCall())) 1 else 0
+}
+
+/// A crowd that has seen nothing and waited must turn ugly.
+provide let checkDawdlingTurnsThemUgly = () => {
+  if (moodIndex(moodOf([3, 3, 3], 8)) == 3) 1 else 0
+}
+
+/// A crowd that has seen unhorsings must be roused.
+provide let checkActionRousesThem = () => {
+  if (moodIndex(moodOf([1, 1, 0], 0)) == 2) 1 else 0
+}
+
+/// An ugly crowd watching another bounce must riot.
+provide let checkUglyCrowdRiots = () => {
+  if (reactionIndex(react(Ugly, 3)) == 4) 1 else 0
+}
+
+/// A riot must cost standing even though no pass was lost.
+provide let checkRiotCosts = () => {
+  if (crowdStanding(Riot) < 0 && crowdStanding(Cheer) > 0) 1 else 0
+}
+
+/// The crowd must not care WHO fell — being unhorsed is as exciting as
+/// unhorsing, which is why the duel cannot be farmed safely.
+provide let checkCrowdIsImpartial = () => {
+  if (passExcitement(0) == passExcitement(4) && passExcitement(1) == passExcitement(5)) 1 else 0
+}
+
+/// An empty call must have no first-named house rather than house zero.
+provide let checkEmptyCallHasNoFirst = () => {
+  match (firstNamed([])) {
+    None => 1,
+    Some(_) => 0,
+  }
+}
+
+provide let checkAll = () => {
+  checkSortingFixesOrder() +
+    checkCallEndpoints() +
+    checkPrecedenceNamedFirst() +
+    checkSortPreservesCount() +
+    checkDawdlingTurnsThemUgly() +
+    checkActionRousesThem() +
+    checkUglyCrowdRiots() +
+    checkRiotCosts() +
+    checkCrowdIsImpartial() +
+    checkEmptyCallHasNoFirst() +
+    checkDullAfternoonIsWorse() +
+    checkResidualFloors() +
+    checkLivelyCarries()
+}
+
+provide let checkCount = () => 13

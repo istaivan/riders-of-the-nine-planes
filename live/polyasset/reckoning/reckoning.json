@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "stem": "writ-replevin",
+      "kind": "plate",
+      "note": "WRIT OF REPLEVIN - the King wants his mount back",
+      "house": "writ-replevin.dxf",
+      "twin": "writ-replevin.png",
+      "bytes": 1489,
+      "motive": "better"
+    },
+    {
+      "stem": "steward-arrives",
+      "kind": "alias",
+      "note": "the demigod sends a steward",
+      "house": "steward-arrives.mdl",
+      "twin": "steward-arrives.png",
+      "bytes": 4388,
+      "motive": "better"
+    },
+    {
+      "stem": "heir-contests",
+      "kind": "rune",
+      "note": "the dying knight had an heir",
+      "house": "heir-contests.doi",
+      "twin": "heir-contests.png",
+      "bytes": 7712,
+      "motive": "brag"
+    },
+    {
+      "stem": "bloodline-claimed",
+      "kind": "plasma",
+      "note": "the tyrant line claims the blood",
+      "house": "bloodline-claimed.doi",
+      "twin": "bloodline-claimed.png",
+      "bytes": 44522,
+      "motive": "brag"
+    },
+    {
+      "stem": "second-receipt",
+      "kind": "punchcard",
+      "note": "the second buyer produces a receipt",
+      "house": "second-receipt.pcx",
+      "twin": "second-receipt.png",
+      "bytes": 4016,
+      "motive": "brag"
+    },
+    {
+      "stem": "old-groom",
+      "kind": "mac",
+      "note": "an old groom recognises it at a Seat",
+      "house": "old-groom.mac",
+      "twin": "old-groom.png",
+      "bytes": 4471,
+      "motive": "both"
+    },
+    {
+      "stem": "water-calls",
+      "kind": "quat",
+      "note": "the water calls the wave-horse home",
+      "house": "water-calls.doi",
+      "twin": "water-calls.png",
+      "bytes": 5958,
+      "motive": "brag"
+    },
+    {
+      "stem": "rival-presses",
+      "kind": "olap",
+      "note": "a rival presses the claim to embarrass your patron",
+      "house": "rival-presses.ndc",
+      "twin": "rival-presses.png",
+      "bytes": 575,
+      "motive": "both"
+    },
+    {
+      "stem": "papers-found",
+      "kind": "punchcard",
+      "note": "the Bureau finds the papers it lost",
+      "house": "papers-found.pcx",
+      "twin": "papers-found.png",
+      "bytes": 4772,
+      "motive": "brag"
+    },
+    {
+      "stem": "true-name",
+      "kind": "harmonic",
+      "note": "someone speaks its true name and it answers",
+      "house": "true-name.doi",
+      "twin": "true-name.png",
+      "bytes": 1365,
+      "motive": "brag"
+    },
+    {
+      "stem": "order-relic",
+      "kind": "qmap",
+      "note": "the Order says the beast is a relic of the Seal",
+      "house": "order-relic.map",
+      "twin": "order-relic.png",
+      "bytes": 420,
+      "motive": "better"
+    },
+    {
+      "stem": "debt-called",
+      "kind": "spectre",
+      "note": "the collateral is called in",
+      "house": "debt-called.ndc",
+      "twin": "debt-called.png",
+      "bytes": 4630,
+      "motive": "both"
+    },
+    {
+      "stem": "false-blazon",
+      "kind": "voronoi",
+      "note": "a herald blazons your arms wrongly, on purpose",
+      "house": "false-blazon.qoi",
+      "twin": "false-blazon.png",
+      "bytes": 1203,
+      "motive": "brag"
+    },
+    {
+      "stem": "muster-summons",
+      "kind": "q2",
+      "note": "its original muster summons it to war",
+      "house": "muster-summons.md2",
+      "twin": "muster-summons.png",
+      "bytes": 384,
+      "motive": "better"
+    },
+    {
+      "stem": "sun-remembers",
+      "kind": "lorenz",
+      "note": "it outran the sun once and the sun remembers",
+      "house": "sun-remembers.dxf",
+      "twin": "sun-remembers.png",
+      "bytes": 108940,
+      "motive": "both"
+    },
+    {
+      "stem": "crowd-turns",
+      "kind": "automata",
+      "note": "the crowd at the Seat turns",
+      "house": "crowd-turns.tld",
+      "twin": "crowd-turns.png",
+      "bytes": 66064,
+      "motive": "brag"
+    },
+    {
+      "stem": "audit",
+      "kind": "zeta",
+      "note": " the audit reaches your file",
+      "house": "audit.ndc",
+      "twin": "audit.png",
+      "bytes": 2324,
+      "motive": "both"
+    },
+    {
+      "stem": "night-claim",
+      "kind": "starfield",
+      "note": "something claims it at night, quietly",
+      "house": "night-claim.doi",
+      "twin": "night-claim.png",
+      "bytes": 17970,
+      "motive": "brag"
+    },
+    {
+      "stem": "pattern-noticed",
+      "kind": "ulam",
+      "note": "a clerk notices the pattern in your file",
+      "house": "pattern-noticed.doi",
+      "twin": "pattern-noticed.png",
+      "bytes": 6310,
+      "motive": "brag"
+    },
+    {
+      "stem": "nothing-happens",
+      "kind": "silk",
+      "note": "NOTHING HAPPENS - no strings, and none appear",
+      "house": "nothing-happens.qoi",
+      "twin": "nothing-happens.png",
+      "bytes": 54397,
+      "motive": "brag"
+    }
+  ]
+}

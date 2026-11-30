@@ -1,0 +1,21 @@
+{
+  "phaseMarks": {
+    "title_menagerie": 0,
+    "early_material_ride": 6,
+    "deep_plane_contours": 26,
+    "retinue_duskbreach": 48,
+    "interplanar_march": 72,
+    "walled_town_honour": 94,
+    "field_dragons_casters": 112,
+    "plane_physics_siege": 144,
+    "field_portal_reinforce": 178,
+    "steep_beasts_hover": 208,
+    "the_bill_wager": 230,
+    "dominion_succession": 248,
+    "emperor_coronation": 264,
+    "splash_explanations": 282,
+    "hall_of_riders": 294
+  },
+  "takeSeed": "#5454FFE4",
+  "runSeed": "#CA638655"
+}

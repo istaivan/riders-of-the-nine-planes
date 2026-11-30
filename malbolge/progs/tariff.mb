@@ -1,0 +1,11 @@
+# The Bureau tariff for the Ostlers Guild.
+# 1 programs. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# tariff
+DCBA@?>=~|4Xy1Uv.-Q+Op(Lm%I#G!Ef|Bcy?`v<t:[q7Xnm3Tj0Q.Oe+Lb(
+`&G]#[!BX|VzTxRv9Os6Lp3Im0FEi,BfSooooooooooooooooooooooooooo
+oooooooZ=olKoQ6PoJolLoQ@o!oJoTAoQ@o!6o,o$:oQ6ko$+o`oQ@oQ7o1o
+Z<o5oQ?o*o"o%o!6o$+o$:oQ6ko!$oo

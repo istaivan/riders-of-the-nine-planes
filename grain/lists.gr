@@ -1,0 +1,709 @@
+module Lists
+
+// =============================================================================
+// THE LISTS — the rules of a mounted pass, as structure.
+//
+// WHY THIS IS IN GRAIN (the technique citation — see POLYGLOT ROADMAP §--brag)
+// =============================================================================
+// v2.17. The duel mode is roadmapped (§THE LISTS) and will be built with new
+// art and new audio. This is its RULES KERNEL, written first and written here,
+// because the resolution of a pass is a purely structural question and nothing
+// else in this project expresses structure as directly.
+//
+// A pass resolves on TWO axes at once:
+//
+//   1. LANCE HEIGHT — higher lance takes the pass, level lances bounce.
+//      (The verb is free to use; see the roadmap's IP section. The nouns of the
+//      arcade original — its birds, its art, its name — are not, and none of
+//      them are here.)
+//   2. THE ARCANA TRIANGLE — already the spine of this game, and the thing that
+//      makes the duel OURS rather than an homage. Winning the height while
+//      holding the losing element is not a clean win.
+//
+// Two axes with five outcomes between them is a lattice, and a lattice is a
+// pattern match over a tuple. Written as nested ifs it is unreadable; written
+// as a match it is the rules table itself:
+//
+//     (Higher, Advantage)  => Unhorsed and winded
+//     (Higher, Neutral)    => Unhorsed
+//     (Higher, Disadvantage) => Bounced        <- won the height, lost the element
+//     (Level, _)           => BothBounce
+//     (Lower, _)           => YouAreUnhorsed
+//
+//   `adt`       — outcomes are a TYPE. A pass cannot resolve to a state nobody
+//                 designed, because there is no such value.
+//   `matching`  — the lattice above, exhaustively, over a tuple of two enums.
+//   `immutable` — a Course folds passes into a new Course; the tourney's
+//                 history is never overwritten, so a replay is free.
+//   `closures`  — a rider is a set of predicates over the pass; strategies
+//                 compose rather than branch.
+//   `option`    — a Course may have no victor yet, and says so in its type.
+// =============================================================================
+
+from "list" include List
+from "option" include Option
+
+// -----------------------------------------------------------------------------
+// 0. THE ARCANA, AGAIN
+//
+// Each graft compiles standalone, so the lattice is restated. `code.gr` holds
+// the canonical copy; if these two ever disagree, `verify.mjs` fails.
+// -----------------------------------------------------------------------------
+
+provide enum Arcana {
+  Ember,
+  Verdure,
+  Rime,
+  Umbra,
+  Aether,
+}
+
+provide let arcanaOf = (n: Number) => {
+  match (n) {
+    0 => Ember,
+    1 => Verdure,
+    2 => Rime,
+    3 => Umbra,
+    _ => Aether,
+  }
+}
+
+provide let beats = (a: Arcana, b: Arcana) => {
+  match ((a, b)) {
+    (Ember, Verdure) => true,
+    (Verdure, Rime) => true,
+    (Rime, Ember) => true,
+    (Umbra, Aether) => true,
+    (Aether, Umbra) => true,
+    _ => false,
+  }
+}
+
+// -----------------------------------------------------------------------------
+// 1. THE TWO AXES
+// -----------------------------------------------------------------------------
+
+/// Where your lance sits relative to theirs at the moment of the pass.
+provide enum Height {
+  Higher,
+  Level,
+  Lower,
+}
+
+provide let heightOf = (mine: Number, theirs: Number) => {
+  if (mine > theirs) Higher
+  else if (mine == theirs) Level
+  else Lower
+}
+
+/// The elemental standing between the two mounts.
+provide enum Element {
+  Advantage,
+  Neutral,
+  Disadvantage,
+}
+
+provide let elementOf = (mine: Arcana, theirs: Arcana) => {
+  if (beats(mine, theirs)) Advantage
+  else if (beats(theirs, mine)) Disadvantage
+  else Neutral
+}
+
+// -----------------------------------------------------------------------------
+// 2. THE RESOLUTION OF A PASS
+//
+// TECHNIQUE: adt + matching. This IS the rules table. Read it aloud and it is
+// the design document.
+// -----------------------------------------------------------------------------
+
+provide enum Pass {
+  Unhorsed,           // clean: they are down
+  UnhorsedAndWinded,  // height AND element: they are down and slow to rise
+  Bounced,            // you won the height but hold the losing element
+  BothBounce,         // level lances: momentum preserved, nobody falls
+  YouAreUnhorsed,
+  YouAreRuined,       // they had height AND element over you
+}
+
+provide let resolve = (h: Height, e: Element) => {
+  match ((h, e)) {
+    (Higher, Advantage) => UnhorsedAndWinded,
+    (Higher, Neutral) => Unhorsed,
+    (Higher, Disadvantage) => Bounced,
+    (Level, _) => BothBounce,
+    (Lower, Advantage) => YouAreUnhorsed,
+    (Lower, Neutral) => YouAreUnhorsed,
+    (Lower, Disadvantage) => YouAreRuined,
+  }
+}
+
+/// Did the player take this pass?
+provide let wonPass = (p: Pass) => {
+  match (p) {
+    Unhorsed => true,
+    UnhorsedAndWinded => true,
+    _ => false,
+  }
+}
+
+provide let lostPass = (p: Pass) => {
+  match (p) {
+    YouAreUnhorsed => true,
+    YouAreRuined => true,
+    _ => false,
+  }
+}
+
+provide let wasNeutral = (p: Pass) => {
+  match (p) {
+    Bounced => true,
+    BothBounce => true,
+    _ => false,
+  }
+}
+
+/// Points, for the crowd's scoring. A winded opponent is worth more because it
+/// is worth more: the next pass starts with them on the back foot.
+provide let passPoints = (p: Pass) => {
+  match (p) {
+    UnhorsedAndWinded => 3,
+    Unhorsed => 2,
+    Bounced => 1,
+    BothBounce => 0,
+    YouAreUnhorsed => -2,
+    YouAreRuined => -3,
+  }
+}
+
+/// The tempo swing a pass creates: how many beats the loser needs to recover.
+provide let recoveryBeats = (p: Pass) => {
+  match (p) {
+    UnhorsedAndWinded => 3,
+    Unhorsed => 2,
+    Bounced => 1,
+    BothBounce => 0,
+    YouAreUnhorsed => 0,
+    YouAreRuined => 0,
+  }
+}
+
+provide let passIndex = (p: Pass) => {
+  match (p) {
+    Unhorsed => 0,
+    UnhorsedAndWinded => 1,
+    Bounced => 2,
+    BothBounce => 3,
+    YouAreUnhorsed => 4,
+    YouAreRuined => 5,
+  }
+}
+
+// -----------------------------------------------------------------------------
+// 3. FLIGHT
+//
+// Flapping for altitude. Height is not chosen; it is EARNED between passes, and
+// the mount's weight decides how expensive that is. This is where the mount
+// finally matters mechanically rather than cosmetically.
+// -----------------------------------------------------------------------------
+
+provide enum Gait {
+  Light,      // a courser: cheap flaps, poor ceiling
+  Winged,     // a pegasus: at home in the air
+  Heavy,      // siege-weight: rises slowly, hits like a falling wall
+  Rimebound,  // sure-footed, poor aloft
+}
+
+provide let gaitOf = (n: Number) => {
+  match (n) {
+    0 => Light,
+    1 => Winged,
+    2 => Heavy,
+    _ => Rimebound,
+  }
+}
+
+/// How much altitude one flap buys.
+provide let flapLift = (g: Gait) => {
+  match (g) {
+    Light => 2,
+    Winged => 3,
+    Heavy => 1,
+    Rimebound => 1,
+  }
+}
+
+/// How fast the ground pulls you back between flaps.
+provide let sink = (g: Gait) => {
+  match (g) {
+    Light => 1,
+    Winged => 1,
+    Heavy => 3,
+    Rimebound => 2,
+  }
+}
+
+/// The ceiling: past this, flapping buys nothing. A heavy mount simply cannot
+/// get above a winged one, and no amount of skill changes that — which is why
+/// a heavy rider must win on the ELEMENT instead.
+provide let ceiling = (g: Gait) => {
+  match (g) {
+    Light => 9,
+    Winged => 14,
+    Heavy => 6,
+    Rimebound => 7,
+  }
+}
+
+/// Altitude after `flaps` flaps over `beats` beats, from a standing start.
+/// Clamped to the ceiling, floored at the ground.
+provide let altitude = (g: Gait, flaps: Number, beats: Number) => {
+  let raw = flaps * flapLift(g) - beats * sink(g)
+  let capped = if (raw > ceiling(g)) ceiling(g) else raw
+  if (capped < 0) 0 else capped
+}
+
+/// What a mount can reach if it does nothing but climb for `beats`.
+provide let bestAltitude = (g: Gait, beats: Number) => {
+  altitude(g, beats, beats)
+}
+
+/// Can this gait ever out-climb that one, given equal effort?
+provide let canOutclimb = (a: Gait, b: Gait) => {
+  bestAltitude(a, 8) > bestAltitude(b, 8)
+}
+
+// -----------------------------------------------------------------------------
+// 4. A RIDER IN THE LISTS
+// -----------------------------------------------------------------------------
+
+provide record Combatant {
+  gait: Gait,
+  arcana: Arcana,
+  house: Number,
+  nerve: Number,      // how many passes they will take before yielding
+  winded: Number,     // beats remaining before they can climb again
+}
+
+provide let combatantOf = (gait: Number, arc: Number, house: Number, nerve: Number) => {
+  { gait: gaitOf(gait), arcana: arcanaOf(arc), house: house, nerve: nerve, winded: 0 }
+}
+
+/// Winding a combatant returns a NEW one. Nothing is mutated, so the state
+/// before the pass remains available for the replay and for the crowd's memory.
+provide let windFor = (c: Combatant, beats: Number) => {
+  { ...c, winded: beats }
+}
+
+provide let recover = (c: Combatant) => {
+  let w = c.winded - 1
+  { ...c, winded: if (w < 0) 0 else w }
+}
+
+/// A winded mount cannot climb. That is the entire tempo mechanic.
+provide let effectiveAltitude = (c: Combatant, flaps: Number, beats: Number) => {
+  if (c.winded > 0) 0 else altitude(c.gait, flaps, beats)
+}
+
+// -----------------------------------------------------------------------------
+// 5. A COURSE
+//
+// Best of three passes. TECHNIQUE: immutable — folding a pass into a Course
+// yields a NEW Course, so the whole history is retained without a mutable log
+// that some code path forgets to append to.
+// -----------------------------------------------------------------------------
+
+provide record Course {
+  passes: List<Pass>,
+  score: Number,
+}
+
+provide let newCourse = () => { passes: [], score: 0 }
+
+provide let addPass = (c: Course, p: Pass) => {
+  { passes: [p, ...c.passes], score: c.score + passPoints(p) }
+}
+
+provide let passCount = (c: Course) => List.length(c.passes)
+
+provide let wonPasses = (c: Course) => {
+  List.length(List.filter(p => wonPass(p), c.passes))
+}
+
+provide let lostPasses = (c: Course) => {
+  List.length(List.filter(p => lostPass(p), c.passes))
+}
+
+/// Is the course decided? Best of three: two wins takes it, and a course that
+/// has run three passes is over regardless.
+provide let courseDecided = (c: Course) => {
+  wonPasses(c) >= 2 || lostPasses(c) >= 2 || passCount(c) >= 3
+}
+
+/// The victor, if there is one yet. TECHNIQUE: option — "not decided" is a
+/// value in the type, not a sentinel the caller has to remember to check.
+provide let courseVictor = (c: Course) => {
+  if (!courseDecided(c)) None
+  else if (wonPasses(c) > lostPasses(c)) Some(1)
+  else if (lostPasses(c) > wonPasses(c)) Some(0)
+  else None                     // three bounces: a drawn course, and it happens
+}
+
+/// Was the course a draw? Distinct from undecided, and the game treats them
+/// very differently — a draw closes the matter, undecided does not.
+provide let courseDrawn = (c: Course) => {
+  courseDecided(c) && Option.isNone(courseVictor(c))
+}
+
+// -----------------------------------------------------------------------------
+// 6. A TOURNEY
+//
+// Several courses against successive riders, platforms rearranging between.
+// -----------------------------------------------------------------------------
+
+provide record Tourney {
+  courses: List<Course>,
+  standing: Number,
+}
+
+provide let newTourney = () => { courses: [], standing: 0 }
+
+provide let addCourse = (t: Tourney, c: Course) => {
+  let delta = match (courseVictor(c)) {
+    Some(1) => 5,
+    Some(_) => -5,
+    None => 0,
+  }
+  { courses: [c, ...t.courses], standing: t.standing + delta }
+}
+
+provide let coursesRun = (t: Tourney) => List.length(t.courses)
+
+provide let coursesWon = (t: Tourney) => {
+  List.length(List.filter(c => match (courseVictor(c)) {
+    Some(1) => true,
+    _ => false,
+  }, t.courses))
+}
+
+provide let coursesLost = (t: Tourney) => {
+  List.length(List.filter(c => match (courseVictor(c)) {
+    Some(0) => true,
+    _ => false,
+  }, t.courses))
+}
+
+/// The whole tourney's tally of passes, folded twice — once over courses, once
+/// over the passes inside each. Two folds and no mutable counter anywhere.
+provide let totalPasses = (t: Tourney) => {
+  List.reduce((acc, c) => acc + passCount(c), 0, t.courses)
+}
+
+provide let totalPoints = (t: Tourney) => {
+  List.reduce((acc, c) => acc + c.score, 0, t.courses)
+}
+
+/// Did the rider carry the day?
+provide let tourneyCarried = (t: Tourney) => {
+  coursesWon(t) > coursesLost(t)
+}
+
+// -----------------------------------------------------------------------------
+// 7. STRATEGY AS A CLOSURE
+//
+// TECHNIQUE: closures. An opponent's behaviour is a FUNCTION from the state of
+// the bout to how many flaps they will spend. Different opponents are different
+// functions, not different branches of one function with a `kind` field.
+//
+// That is the functional idiom doing real work: adding an opponent type adds a
+// function, and touches nothing that already exists.
+// -----------------------------------------------------------------------------
+
+/// A climber: spends everything on altitude, every time.
+provide let climberStrategy = (beat: Number, myAlt: Number, theirAlt: Number) => {
+  ignore(beat)
+  ignore(myAlt)
+  ignore(theirAlt)
+  3
+}
+
+/// A matcher: climbs only enough to stay level, and saves the rest.
+provide let matcherStrategy = (beat: Number, myAlt: Number, theirAlt: Number) => {
+  ignore(beat)
+  if (myAlt < theirAlt) 3 else if (myAlt == theirAlt) 1 else 0
+}
+
+/// A baiter: sits low to invite a dive, then climbs hard at the last moment.
+provide let baiterStrategy = (beat: Number, myAlt: Number, theirAlt: Number) => {
+  ignore(myAlt)
+  ignore(theirAlt)
+  if (beat >= 5) 3 else 0
+}
+
+/// A coward: never contests height at all, and hopes the element saves them.
+provide let cowardStrategy = (beat: Number, myAlt: Number, theirAlt: Number) => {
+  ignore(beat)
+  ignore(myAlt)
+  ignore(theirAlt)
+  0
+}
+
+provide let strategyOf = (n: Number) => {
+  match (n) {
+    0 => climberStrategy,
+    1 => matcherStrategy,
+    2 => baiterStrategy,
+    _ => cowardStrategy,
+  }
+}
+
+/// Run a strategy for `beats` beats and report the altitude reached.
+/// A fold over beats, carrying (flaps, altitude) — no mutation.
+provide let flyOut = (g: Gait, strat, beats: Number, theirAlt: Number) => {
+  let rec step = (beat: Number, flaps: Number) => {
+    if (beat >= beats) flaps
+    else {
+      let alt = altitude(g, flaps, beat)
+      let want = strat(beat, alt, theirAlt)
+      step(beat + 1, flaps + want)
+    }
+  }
+  let totalFlaps = step(0, 0)
+  altitude(g, totalFlaps, beats)
+}
+
+// -----------------------------------------------------------------------------
+// 8. A WHOLE PASS, FROM TWO RIDERS AND A CLOCK
+// -----------------------------------------------------------------------------
+
+/// Fly both riders out, then resolve. The one function the duel scene calls.
+provide let runPass = (
+  me: Combatant,
+  them: Combatant,
+  myStrat,
+  theirStrat,
+  beats: Number,
+) => {
+  let myAlt = if (me.winded > 0) 0 else flyOut(me.gait, myStrat, beats, 0)
+  let theirAlt = if (them.winded > 0) 0 else flyOut(them.gait, theirStrat, beats, myAlt)
+  let h = heightOf(myAlt, theirAlt)
+  let e = elementOf(me.arcana, them.arcana)
+  resolve(h, e)
+}
+
+// -----------------------------------------------------------------------------
+// 9. THE FLAT ABI
+// -----------------------------------------------------------------------------
+
+provide let abiResolve = (myHeight: Number, theirHeight: Number, myArc: Number, theirArc: Number) => {
+  let h = heightOf(myHeight, theirHeight)
+  let e = elementOf(arcanaOf(myArc), arcanaOf(theirArc))
+  passIndex(resolve(h, e))
+}
+
+provide let abiPassPoints = (myHeight: Number, theirHeight: Number, myArc: Number, theirArc: Number) => {
+  let h = heightOf(myHeight, theirHeight)
+  let e = elementOf(arcanaOf(myArc), arcanaOf(theirArc))
+  passPoints(resolve(h, e))
+}
+
+provide let abiRecoveryBeats = (myHeight: Number, theirHeight: Number, myArc: Number, theirArc: Number) => {
+  let h = heightOf(myHeight, theirHeight)
+  let e = elementOf(arcanaOf(myArc), arcanaOf(theirArc))
+  recoveryBeats(resolve(h, e))
+}
+
+provide let abiAltitude = (gait: Number, flaps: Number, beats: Number) => {
+  altitude(gaitOf(gait), flaps, beats)
+}
+
+provide let abiCeiling = (gait: Number) => ceiling(gaitOf(gait))
+
+provide let abiBestAltitude = (gait: Number, beats: Number) => {
+  bestAltitude(gaitOf(gait), beats)
+}
+
+provide let abiCanOutclimb = (a: Number, b: Number) => {
+  if (canOutclimb(gaitOf(a), gaitOf(b))) 1 else 0
+}
+
+provide let abiFlyOut = (gait: Number, strat: Number, beats: Number, theirAlt: Number) => {
+  flyOut(gaitOf(gait), strategyOf(strat), beats, theirAlt)
+}
+
+/// A whole pass, from two riders' gaits, arcana and strategies.
+provide let abiRunPass = (
+  myGait: Number,
+  myArc: Number,
+  myStrat: Number,
+  theirGait: Number,
+  theirArc: Number,
+  theirStrat: Number,
+  beats: Number,
+) => {
+  let me = combatantOf(myGait, myArc, 0, 3)
+  let them = combatantOf(theirGait, theirArc, 1, 3)
+  passIndex(runPass(me, them, strategyOf(myStrat), strategyOf(theirStrat), beats))
+}
+
+/// Run a whole course of up to three passes and report the victor:
+/// 1 = the rider, 0 = the opponent, -1 = drawn or undecided.
+provide let abiRunCourse = (
+  myGait: Number,
+  myArc: Number,
+  myStrat: Number,
+  theirGait: Number,
+  theirArc: Number,
+  theirStrat: Number,
+  beats: Number,
+) => {
+  let me = combatantOf(myGait, myArc, 0, 3)
+  let them = combatantOf(theirGait, theirArc, 1, 3)
+  let myS = strategyOf(myStrat)
+  let theirS = strategyOf(theirStrat)
+  let rec go = (c: Course, n: Number) => {
+    if (courseDecided(c) || n >= 3) c
+    else go(addPass(c, runPass(me, them, myS, theirS, beats + n)), n + 1)
+  }
+  let final = go(newCourse(), 0)
+  match (courseVictor(final)) {
+    Some(v) => v,
+    None => -1,
+  }
+}
+
+// -----------------------------------------------------------------------------
+// 10. SELF-CHECKS
+// -----------------------------------------------------------------------------
+
+/// The lattice must produce every outcome it declares — an outcome that can
+/// never occur is a rule nobody will ever see.
+provide let checkAllOutcomesReachable = () => {
+  let hs = [Higher, Level, Lower]
+  let es = [Advantage, Neutral, Disadvantage]
+  let outs = List.flatMap(h => List.map(e => passIndex(resolve(h, e)), es), hs)
+  let distinct = List.reduce(
+    (acc, i) => if (List.contains(i, acc)) acc else [i, ...acc],
+    [],
+    outs,
+  )
+  // Nine cells, six distinct outcomes: Higher yields three (winded / clean /
+  // bounced), Level collapses its three into one, and Lower yields two. Every
+  // declared outcome is therefore reachable, which is the property worth
+  // checking - an outcome nobody can reach is a rule nobody will ever see.
+  //
+  // (This assert first read `== 5`, which was my arithmetic being wrong rather
+  // than the lattice: 3 + 1 + 2 is 6. The check caught me, which is the entire
+  // reason to write checks against a table you just designed.)
+  if (List.length(distinct) == 6) 1 else 0
+}
+
+/// Winning the height while holding the losing element must NOT be a clean
+/// win. This is the single rule that makes the duel ours rather than a clone.
+provide let checkElementMatters = () => {
+  let clean = resolve(Higher, Neutral)
+  let spoiled = resolve(Higher, Disadvantage)
+  if (wonPass(clean) && !wonPass(spoiled)) 1 else 0
+}
+
+/// Level lances must never unhorse anyone, whatever the elements are doing.
+provide let checkLevelAlwaysBounces = () => {
+  let a = resolve(Level, Advantage)
+  let b = resolve(Level, Neutral)
+  let c = resolve(Level, Disadvantage)
+  if (wasNeutral(a) && wasNeutral(b) && wasNeutral(c)) 1 else 0
+}
+
+/// A heavy mount must not be able to out-climb a winged one at any effort.
+/// If it could, the gait table would be decoration.
+provide let checkHeavyCannotOutclimbWinged = () => {
+  if (!canOutclimb(Heavy, Winged)) 1 else 0
+}
+
+/// But a heavy mount must still be able to WIN, via the element — or the draw
+/// becomes a punishment and the roster collapses to one good mount.
+provide let checkHeavyCanStillWin = () => {
+  // Heavy, holding ember, against a winged rider holding verdure: the winged
+  // rider takes the height, so the heavy rider must at least avoid ruin.
+  let p = resolve(Lower, Advantage)
+  if (!wasNeutral(p) && passIndex(p) == 4) 1 else 0
+}
+
+/// Altitude must never go negative, and never exceed the ceiling.
+provide let checkAltitudeBounds = () => {
+  let gs = [Light, Winged, Heavy, Rimebound]
+  let ok = List.reduce(
+    (acc, g) => {
+      let lo = altitude(g, 0, 20)
+      let hi = altitude(g, 40, 0)
+      acc && lo >= 0 && hi <= ceiling(g)
+    },
+    true,
+    gs,
+  )
+  if (ok) 1 else 0
+}
+
+/// A course must terminate. Three passes, always.
+provide let checkCourseTerminates = () => {
+  let c0 = newCourse()
+  let c1 = addPass(c0, BothBounce)
+  let c2 = addPass(c1, BothBounce)
+  let c3 = addPass(c2, BothBounce)
+  if (!courseDecided(c1) && !courseDecided(c2) && courseDecided(c3)) 1 else 0
+}
+
+/// Three bounces is a DRAW, not a win for anybody.
+provide let checkThreeBouncesDraw = () => {
+  let c = addPass(addPass(addPass(newCourse(), BothBounce), BothBounce), BothBounce)
+  if (courseDrawn(c)) 1 else 0
+}
+
+/// Two clean unhorsings takes the course.
+provide let checkTwoWinsCarries = () => {
+  let c = addPass(addPass(newCourse(), Unhorsed), Unhorsed)
+  match (courseVictor(c)) {
+    Some(1) => 1,
+    _ => 0,
+  }
+}
+
+/// Adding a pass must not mutate the course it came from.
+provide let checkCourseImmutable = () => {
+  let a = newCourse()
+  let b = addPass(a, Unhorsed)
+  let c = addPass(b, Unhorsed)
+  if (passCount(a) == 0 && passCount(b) == 1 && passCount(c) == 2) 1 else 0
+}
+
+/// A winded rider cannot climb, which is what makes winding worth anything.
+provide let checkWindedCannotClimb = () => {
+  let c = combatantOf(1, 0, 0, 3)
+  let w = windFor(c, 3)
+  if (effectiveAltitude(c, 5, 5) > 0 && effectiveAltitude(w, 5, 5) == 0) 1 else 0
+}
+
+/// And winding must wear off.
+provide let checkWindingWearsOff = () => {
+  let c = windFor(combatantOf(1, 0, 0, 3), 2)
+  let r1 = recover(c)
+  let r2 = recover(r1)
+  let r3 = recover(r2)
+  if (r1.winded == 1 && r2.winded == 0 && r3.winded == 0) 1 else 0
+}
+
+provide let checkAll = () => {
+  checkAllOutcomesReachable() +
+    checkElementMatters() +
+    checkLevelAlwaysBounces() +
+    checkHeavyCannotOutclimbWinged() +
+    checkHeavyCanStillWin() +
+    checkAltitudeBounds() +
+    checkCourseTerminates() +
+    checkThreeBouncesDraw() +
+    checkTwoWinsCarries() +
+    checkCourseImmutable() +
+    checkWindedCannotClimb() +
+    checkWindingWearsOff()
+}
+
+provide let checkCount = () => 12

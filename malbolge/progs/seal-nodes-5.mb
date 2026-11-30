@@ -1,0 +1,41 @@
+# The Aetheric Nodes, stanchion 5 of nine.
+# 7 fragments. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# fragment 1
+DCBA@?>=~|4X2VwTu-Qr*N(LmJk#G!Ef|Bz@aw=^;\r8Yo5Vl2j0Qg-Nd*K(
+I_%F\"CY}@{>TxRvPtNrLp3Im0k.Dh+Ae(>b%;_"8\}5Y3WDoooooooooooo
+oooooooS?o'o`o\=onLo0o`oS:o!o$4o$oV8o`o\=oS9o\<oHoS@o$(o`oVD
+o$3o\=o`oS9o'o'o?o#o$.o`o_GoS9o\<oS:o\=o$3o%oo
+# fragment 2
+DCBA@?>=~|4X2Vw/S-Qr*NoLm%Ij"FgDe{Ab?`v<t:[q7Xn4Uk1i/Pf,d*K(
+I_%]#[!BX|?z=Sw:Pt7r5KoImGk.i,Bf)?c&<`#9]7[Hoooooooooooooooo
+oooooooS6o$o$4o$oS6o`o$.o\=o`o$.o`oVAo#oS:o!-o\=o*oS9o"o`oVD
+o#o(oV8o`o\=oS9o`oS9o"o(o`oV;o\Eo$.o!-o#oo
+# fragment 3
+DCBA@?>=~|4Xy1Uv.RsPq)M'Kl$HiFg}Cdz@aw=^t:[q7X5Vl2j0h.Oe+L)J
+`&G]#D!BX|VzTx;v9Os6LpJnHl/EiCg*e(>b%;_"8\Iooooooooooooooooo
+ooooooo$.oS:o$4o`oS@o$oV8o`oS@oS9oS6oV8o$3o`oVDo#o(oV8o`o\=o
+S9o`o\=o+o(o`oS9o\=o+o(oS6oDo`o$.oS:o$4oo
+# fragment 4
+DCBA@?>=~|4X2V0TuRs+O)Mn&J$Hi!Ef|Bc@aw=^t:r8Yo5V3Tj0h.Oe+L)J
+`&^$\"CY}@VzTx;v9Os6LpJn1Gk.DhBf@d'=a;_Loooooooooooooooooooo
+ooooooo\=o+o(o`oV8oHo$4o%o\Eo$3o`o$4oS9o(oV8o`oS:o!o\=o`o$4o
+$o#oS?o$4o$o`onLoS@o$o!-oS@o?o#oS9o"oo
+# fragment 5
+DCBA@?>=~|4X2Vw/S-QrOp(L&J$Hi!Ef|Bc@aw=^t:r8p6W4Uk1R/Pf,Mc)J
+`&G]#D!BX|Vz=x;QuOs6LpJn1l/EiCg*@d'b%;_9]Joooooooooooooooooo
+oooooooqMo2o\<o!o`o'5o&o$o\=o$(o`onLoS?o"o+o`o$.o`oS@o$.oS:o
+$4o`oS9o"o`oS@o(oS6oDo`oqMo2o\<o`oVDo#oo
+# fragment 6
+DCBA@?>=~|4Xy1U/St,Pq)M'K%Ij"F~D|Bcy?w=u;\r8Y6Wm3Tj0Q.Oe+c)a
+'H%F\"Z~AW{>Tx;v9Os6Lp3Im0FjDh+f)?c&<`:^!7[5YFoooooooooooooo
+ooooooo\=oS9o)o$3o\=o+o(oS6o?o#o\=o+o$oV8o`oS?oV8o`o\=o+o(o`
+oS9o"o\EoqMo`oV;o\Eo$.oS:o(o`onLoS@o(oS6o(oo
+# fragment 7
+DCBA@?>=~|4X2Vw/St,Pq)MnKl$Hi!Ef|Bcy?`v<]s9q7X5Vl2Si/P-Nd*b(
+`&G$E[!Y}@Vz=Sw:Pt7Mq4Jn1GkEi,g*@d'=a$:^8\}5Y3Wx0TAooooooooo
+ooooooo!/o!oS?oS:oVDo`o_GoS9o\<oS:o\=o$3o%o`oS?oV8o`o\=o+o(o
+`o$4o"oS:oVDo$3oS6oS9o\<o#o`o!-oS@oS9o$o!-o#o!'oo

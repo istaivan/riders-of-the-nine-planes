@@ -1,0 +1,26 @@
+# A pretender manifesto, 4 of 12.
+# 4 programs. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# manifesto, fragment 1
+DCBA@?>=~|4Xy1U/St,Pq)Mn&%I#Gh~De{Ay?w=^t:[q7Xn4U2Si/Pf,d*Ka
+'_%F\"Z~AW{>y<Rv9OsMq4Jn1Gk.DhBf)?>b%;_"8\}Z{3WDoooooooooooo
+oooooooS:oQ6oXoZ=olKoQ6PoJolLoQ@o!oJoTAoQ@o$(o`oQ7oQ6oXoQ9o%
+ooMo$o$(o`oQ7oQ6oXo!/olKoZ<o+oQ6PolKo!'o`o$.oo
+# manifesto, fragment 2
+DCBA@?>=~|4Xy10Tu-Q+O)M'Kl$Hi!EfCdz@x>_u;\9Zp6n4l2Si/Pf,d*Ka
+`&G]#DZ~A|?UySw:Pt7r5KoIm0FEiCg*@d'=a;_"87[|4Xy1UBoooooooooo
+oooooooT;oQ6PoQ7oXo!o.oQ@o]>o`oZFo$o]>o`oZFo!o!o]>oQ@oXoQ6Po
+Q7oTDo`oZFo$o]>o`oZFo+oQ6PoJolLoZFoRoQ6PoQ7oTDoo
+# manifesto, fragment 3
+DCBA@?>=~|4Xy1U/St,P*N(Lm%IjGh~De{Abx>_u;\r8Y6Wm3Tj0h.f,Mc)J
+`&^$\"CY}W{UySw:u8NMq4o2Hl/Ei,Bf)?c=aNoooooooooooooooooooooo
+oooooooQ7oQ6o1oZFo$o"oTAo`oQ@oQ9o]>oQ@o!'o`onLoZFo!o%ooMoQ@o
+!oRoT8oNo<o3o`oQ6Po`olLoZEolLoZFo+oo
+# manifesto, fragment 4
+DCBA@?>=~|43Wx0Tu-Qr*N(L&Jk#Gh~D|Bcy?`=u;\rq7o5V3k1i/g-e+L)a
+'H^$E"CY}W{Uy<RQu8s6Lp3ImGkEiCg*@dQooooooooooooooooooooooooo
+oooooooQ6PoQ?olLoQ@o!oRolLoZFo$o]>o`oBoQ6Po<o`o6oNo<o3o`oGol
+Lo`olLo-oXoQ6Po`olLoZFo$o+o$o!'oo

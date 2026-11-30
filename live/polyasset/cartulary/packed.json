@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "pax": "bundle.pax",
+  "members": [
+    {
+      "name": "almanac.mac",
+      "arc": "house/almanac.mac",
+      "bytes": 4471
+    },
+    {
+      "name": "arcana.doi",
+      "arc": "house/arcana.doi",
+      "bytes": 4289
+    },
+    {
+      "name": "arms.dxf",
+      "arc": "house/arms.dxf",
+      "bytes": 1346
+    },
+    {
+      "name": "bestiary.doi",
+      "arc": "house/bestiary.doi",
+      "bytes": 8024
+    },
+    {
+      "name": "chronicle.plt",
+      "arc": "house/chronicle.plt",
+      "bytes": 12116
+    },
+    {
+      "name": "fodder.doi",
+      "arc": "house/fodder.doi",
+      "bytes": 2871
+    },
+    {
+      "name": "goetica.ndc",
+      "arc": "house/goetica.ndc",
+      "bytes": 4630
+    },
+    {
+      "name": "greatgame.ndc",
+      "arc": "house/greatgame.ndc",
+      "bytes": 575
+    },
+    {
+      "name": "lattice.doi",
+      "arc": "house/lattice.doi",
+      "bytes": 6414
+    },
+    {
+      "name": "leyrift.doi",
+      "arc": "house/leyrift.doi",
+      "bytes": 5968
+    },
+    {
+      "name": "moongate.dxf",
+      "arc": "house/moongate.dxf",
+      "bytes": 27581
+    },
+    {
+      "name": "ninepoints.dxf",
+      "arc": "house/ninepoints.dxf",
+      "bytes": 768
+    },
+    {
+      "name": "planes.doi",
+      "arc": "house/planes.doi",
+      "bytes": 9778
+    },
+    {
+      "name": "register.ndc",
+      "arc": "house/register.ndc",
+      "bytes": 10393
+    },
+    {
+      "name": "requisition.pcx",
+      "arc": "house/requisition.pcx",
+      "bytes": 4556
+    },
+    {
+      "name": "roster.tld",
+      "arc": "house/roster.tld",
+      "bytes": 1552
+    },
+    {
+      "name": "seal.ndc",
+      "arc": "house/seal.ndc",
+      "bytes": 2324
+    },
+    {
+      "name": "survey.plt",
+      "arc": "house/survey.plt",
+      "bytes": 4386
+    },
+    {
+      "name": "unmaking.dxf",
+      "arc": "house/unmaking.dxf",
+      "bytes": 109174
+    },
+    {
+      "name": "warden-hull.map",
+      "arc": "house/warden-hull.map",
+      "bytes": 420
+    },
+    {
+      "name": "warden-skin.wal",
+      "arc": "house/warden-skin.wal",
+      "bytes": 21860
+    },
+    {
+      "name": "weave.doi",
+      "arc": "house/weave.doi",
+      "bytes": 15544
+    }
+  ]
+}

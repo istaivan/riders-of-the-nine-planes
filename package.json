@@ -1,0 +1,107 @@
+{
+  "name": "riders-of-the-nine-planes",
+  "version": "12.51.0",
+  "description": "Riders of the Nine Planes — a mixed-ASCII roguelike of momentum-magic. Ride, charge, descend. Nine planes, one Seal.",
+  "author": "Douglas P. Stoothoff",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "desktop/main.js",
+  "scripts": {
+    "start": "electron .",
+    "probe": "node tools/probe_wrap.mjs",
+    "dist": "electron-builder --win portable",
+    "dist:steam": "electron-builder --win dir",
+    "wasm": "powershell -ExecutionPolicy Bypass -File tools/build_wasm.ps1",
+    "lines": "python tools/linecount.py",
+    "zip": "python tools/package_zips.py",
+    "soundtrack": "python tools/build_soundtrack.py",
+    "capsules": "python tools/steam_capsules.py",
+    "valve": "python tools/valve_check.py",
+    "tandem": "powershell -ExecutionPolicy Bypass -File tools/tandem_windows.ps1"
+  },
+  "build": {
+    "appId": "com.stoothoff.ridersofthenineplanes",
+    "productName": "Riders of the Nine Planes",
+    "copyright": "Copyright © 2026 Douglas P. Stoothoff",
+    "files": [
+      "desktop/**",
+      "live/**",
+      "!live/JAM_COMPLIANCE.md",
+      "!live/AGENTS.md",
+      "!live/export-metadata.json",
+      "!live/art_direction.md",
+      "!live/asset_rationale.md",
+      "!live/sound_direction.md",
+      "!live/tools/**",
+      "!live/assets/music/**/*.mp3",
+      "!live/assets/music/**/*.ogg",
+      "!live/assets/music/**/*.wav",
+      "!live/assets/music/**/*.flac",
+      "!live/assets/audio/**/*.mp3",
+      "!live/assets/audio/**/*.ogg",
+      "!live/assets/audio/**/*.wav",
+      "!live/assets/audio/**/*.flac",
+      "!live/assets/sfx/**/*.mp3",
+      "!live/assets/sfx/**/*.ogg",
+      "!live/assets/sfx/**/*.wav",
+      "!live/assets/sfx/**/*.flac",
+      "!live/steam-extra/**/*.mp3",
+      "!live/steam-extra/**/*.ogg",
+      "!live/steam-extra/**/*.wav",
+      "!live/steam-extra/**/*.flac",
+      "!live/steam-extra/**/*.aiff",
+      "!live/steam-extra/**/*.aif",
+      "!live/polyasset/ornaments/**/*.mp3",
+      "!live/polyasset/ornaments/**/*.ogg",
+      "!live/polyasset/ornaments/**/*.wav",
+      "!live/polyasset/ornaments/**/*.flac",
+      "!live/polyasset/ornaments/**/*.aiff",
+      "!live/polyasset/ornaments/**/*.aif",
+      "node_modules/steamworks.js/**/*"
+    ],
+    "extraFiles": [
+      {
+        "from": "steam/input",
+        "to": "steam/input"
+      },
+      {
+        "from": "steam/APPID",
+        "to": "steam_appid.txt"
+      },
+      {
+        "from": "node_modules/steamworks.js/dist/win64/steam_api64.dll",
+        "to": "steam_api64.dll"
+      }
+    ],
+    "directories": {
+      "output": "dist-desktop"
+    },
+    "win": {
+      "target": [
+        "portable",
+        "dir"
+      ],
+      "icon": "desktop/icon.png",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "portable": {
+      "artifactName": "RidersOfTheNinePlanes-v${version}-win64.exe"
+    },
+    "asarUnpack": [
+      "**/*.opus",
+      "**/*.mp3",
+      "**/*.ogg",
+      "**/*.wav",
+      "**/*.flac",
+      "**/steamworks.js/**/*.node",
+      "**/steamworks.js/**/*.dll"
+    ]
+  },
+  "dependencies": {
+    "steamworks.js": "0.4.0"
+  },
+  "devDependencies": {
+    "electron": "^43.2.0",
+    "electron-builder": "^26.15.3"
+  }
+}

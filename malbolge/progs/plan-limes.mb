@@ -1,0 +1,45 @@
+# The wrights plan, limes: 4 rows from row 14.
+# 8 programs. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# caption, fragment 1
+DCBA@?>=~|4Xy1Uv.-Qr*N(L&J$H"Fg}|Bc@x>v<t:[q7o5Vl2j0h.f,d*Ka
+`&G]#[!B}@Vz=Sw:Pt7Mq^oooooooooooooooooooooooooooooooooooooo
+oooooooV;oQ9oQ6PoQ7oXo!o$oXoQ6Po`oAo!o!oQ7o1oZEo+o!oRo4oQ6Po
+Q9o!o`olIoZEolLoZFoo
+# caption, fragment 2
+DCBA@?>=~|4Xy1Uv.R,P*No'&J$Hi!E}C{Abx>_u;\9Zpo5m3T1Rh.Oe+c)a
+'_%]#[!Y}@Vz=Sw:Pt7rLp3ImGk.DhBf@d'=a$:^Kooooooooooooooooooo
+oooooooT;oZEoQ9o%o'oQ6PoHolLo0o%o]>o$(o`oQ6PoHo`olLoZFo+oXo4
+o3o$o,oZFolLo]>o`oBoZ<o+olIojo$olLo!6oo
+# caption, fragment 3
+DCBA@?>=~|4Xy1U/St,Pq)M'Kl$H"Fg}CdAy?`vu;\r8Yo5m3Tj0Qg-N+Lb(
+`&^$E[!Y}@Vz=x;QuOs6q4JnHlFj-Cg*e(>b%;_Loooooooooooooooooooo
+oooooooQ7oQ6o!olLoZFoRolKo/o$(o`o?oQ6PolLoQ@oXoS@o$(o`olLo-o
+.oQ@o!o]>o`oS9oDo`oQ:o%o%oT8o`o!0o$(oo
+# caption, fragment 4
+DCBA@?>=~|4Xy1Uv.Rs+Op(L&Jk#Gh~D1ooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooTDoZEolLoQBoZFoRo'#o!'oo
+# row 14
+DCBA@?>=~|Yz2V0TuRsPqNoLmJkHi!E}C{Ab?`=^;\9Z7X5Vl2j0Q.O,M*K(
+I&G$E[!Y}W{>y<w:u8s6q4o2HlFjDhUooooooooooooooooooooooooooooo
+ooooooo`oS9o!o`o`o`o`o`o`oS9o!o!o`o`o`o`o`o`oS9o!o`o`o`o`o`o
+`oS9o!o!o`o`o`o`o`o`oS9o!o!oo
+# row 15
+DCBA@?>=~|Yz2V0TuRsPqNoLmJkHi!EfCdz@a>_<]:[8Y6W4Uk1i/P-N+L)J
+'H%F#DZ~A|?Uy<w:u8s6q4o2m0Fj-h+AeRoooooooooooooooooooooooooo
+ooooooo`oS9o!oioioioioioioS9oioS9oioioioioioioS@o%oioioioioi
+oioS9oioS9oioioioioioioS9oioS9oo
+# row 16
+DCBA@?>=~|Yz2V0TuRsPqNoLmJkHi!E}C{Ab?`=^;\9Z7X5Vl2j0Q.O,M*K(
+I&G$E[!Y}W{>y<w:u8s6q4o2HlFjDhUooooooooooooooooooooooooooooo
+ooooooo`oS9o!o`o`o`o`o`o`oS9o!o!o`o`o`o`o`o`oS9o!o`o`o`o`o`o
+`oS9o!o!o`o`o`o`o`o`oS9o!o!oo
+# row 17
+DCBA@?>=~|Y3W1U/S-Q+O)M'K%I#G!E}C{Ay?w=u;s9q7o5m3k1i/g-e+c)a
+'_%]#[!Y}W{UySwQuOsMqKo2mZoooooooooooooooooooooooooooooooooo
+ooooooo`o!o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6o6
+o6o6o6o6o6o6o6o6o6o6o`oo

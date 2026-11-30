@@ -1,0 +1,41 @@
+# The Material Steppe, stanchion 7 of nine.
+# 7 fragments. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# fragment 1
+DCBA@?>=~|4Xy1Uv.Rs+Op(LmJk#G!E}CdAbx>_u;\r8Yo5Vl2Si/g-Nd*b(
+I_%F#DZ~AW{>Tx;QuOs6q4Jn1GkEi,Bf)?c=a;_Loooooooooooooooooooo
+ooooooo!-oS9o\<oS:o\=o`o\=o+o(o`oV8o\=o$.oS:o!-oS@o$oS9o"oV8
+o`o$3o_>o$3oS6o2o`oV8o$3o"oV8oS9o"o?oo
+# fragment 2
+DCBA@?>=~|4X2Vw/S-QrOp(Lm%IjGh~D|Bz@aw=u;s9q7Xn4Uk1i/Pf,d*K(
+I_%F\"Z~AW{>Tx;v9OsMqKo2m0Fj-Cg*@dQooooooooooooooooooooooooo
+oooooooS:o$oS:o(o`oS?oV8o`oS6o$o)oS@o"oEo#o$3oS?o)oS@o"o`o_G
+o$3o"oS:oV8o`oS9o"o(o`oS@o$.oV8oo
+# fragment 3
+DCBA@?>=~|4X2V0Tu-QrOp(Lm%Ij"Fg}Cdz@aw=^;\r8Yo5Vl2S0Qg-N+Lb(
+I_%F\"CY}@Vz=x;Qu8Nr5Ko2Hl/Ei,Bf@d'=a;_"]~6Z{3WDoooooooooooo
+ooooooo!/o!o$oS:o`o\=o$.o\Fo$3oS:o$(o`o$.oS:o$4o`o$.o`o\=o$.
+o\Fo$3oS:o`oV8o\=o$.oS:o!-oS@o$oS9o"o`oS?oV8oo
+# fragment 4
+DCBA@?>=~|4X2Vw/St,Pq)MnKl$Hi!Ef|Bcy?`v<]:[q7Xn4Uk1Rh.Oe+Lb(
+I&G]#[!BX|?Uy<w:PtNr5Ko2Hl/Ei,Bf@d>b%;_"]~6Z{3Wx0TAooooooooo
+oooooooS:o(o_>o$3oS6o`o'5oS9o\<oS:o$4o`o$.oVDo$.oS?oS:o$(o`o
+S9o"o\EoqMo`oS6o(oV;o\Eo$.o!-o#o%o!'o`o\=o$3oS:oo
+# fragment 5
+DCBA@?>=~|4Xy1U/St,Pq)MnKl$Hi!Ef|Bcy?`v<t:r8Yo5Vl2S0Qg-Nd*Ka
+'H%F\"CY}@Vz=x;QuOsMq4o2HlFj-h+Ae?c&<`Mooooooooooooooooooooo
+ooooooo_Go$3o"oS:oV8o`oV8oS9o_Go$3o\=o+o$oS:oVDo`oS@o$.oV8o`
+oV8o$3o\=o`oS9o"o(o`oS9o'o`oS?o"oV8oo
+# fragment 6
+DCBA@?>=~|4X2V0Tu-QrOp(Lm%Ij"FgDe{Ay?`v<]s9Z7Xn4Uk1R/Pf,d*b(
+I&G]#DZ~AW{>Tx;Qu8s6Lp3Im0k.Dh+Ae?c&a$:^!7[5YFoooooooooooooo
+oooooooS9o1o1o$(o`o$.oS:o$4o`o\=o+o$.o\=o`oS?oV8o`o\=o+o(o`o
+!-oS9o\<oS:o\=o`onLo$3o`o$.oS6o(o`o$.o\Eo$oo
+# fragment 7
+DCBA@?>=~|4Xy1Uv.R,Pq)Mn&JkHi!E}C{Ay?`v<]s9Z7Xn4Uk1Rh.Oe+L)J
+`&G]#DZ~AW{>Tx;QuOs6q4Jn1Gk.Dh+f)?c=a$:^8\}5YFoooooooooooooo
+ooooooo$.o'5oS6oJoS?o$4o`oS9o'o?o#onLo$3o`oS@o$.o_>o$3o`o!-o
+S9o\<oS:o\=o$3o%o`o\=o$3oS:o`oS9o"o!-o#o!'oo

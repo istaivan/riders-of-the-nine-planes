@@ -1,0 +1,40 @@
+# The Sunless Caverns, stanchion 6 of nine.
+# 7 fragments. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# fragment 1
+DCBA@?>=~|4X2V0TuRs+Op(Lm%I#Gh~DeBcy?w=^;\r8p6n4U2Si/Pf,Mc)a
+'_%F#DZ~X|?z=SwQuOs6q4JnHl/Ei,Bf@dQooooooooooooooooooooooooo
+ooooooo\=o+o(o`o_Go$.oS6o+oV8o`oS9o"o`o\=o+o(o`onLo$.o\Eo$o#
+o`oS9o'o`o\=o+o(o`oV8o&onKo\=o+oo
+# fragment 2
+DCBA@?>=~|4Xy1Uv.Rs+Op(L&Jk#GhEf|Bcy?w=^;\r8Y6Wm3Tj0Qg-e+Lb(
+I_%F#DZ~AW{>y<Rv9OsMq4o2HlFj-CgAe(>b%;_"8\}Z{3W1UBoooooooooo
+ooooooo!-oS@o$.o_Go!/o!oS6o`o$.oS6o(o`o$.o`o\=o$.o\Eo$oqMo!'
+o`onLo$3o`o$.oS6o(o`o!-o#oS6o"o$.oS?oS:o`oS9o'oo
+# fragment 3
+DCBA@?>=~|4X2Vw/St,PqNo'Kl$Hi!EfCdz@x>_<]s9q7Xn4l2j0Qg-Nd*K(
+I_%F\"Z~AW{>y<RvPt7Mq4Jn1Gk.i,Bf@d>b%;_9]Joooooooooooooooooo
+ooooooo\=o+o$.o\=o`o$.oS:o$4o`oS9o'o`oS:o!o\=o+o$oS:oVDo`o$3
+o\Eo#o$3o`o$.o$oS9o\<o\=o`o\=o+o(o_GoGoo
+# fragment 4
+DCBA@?>=~|4X2V0TuRs+Op(Lm%Ij"Fg}CdAbx>v<t:[q7X5Vl2Si/g-e+Lb(
+`&G$E[!BX|?Uy<Rv9t7Mq4Jn1l/Ei,Bf)?c&<`:^Kooooooooooooooooooo
+ooooooo\=o+o(o`o!-oS9o\<oS:o\=o`oVDo#o(oV8o`o\<oV;oAo#oS?o"o
+`onLo$3oS:o\=o`o\<oV;o`o\=onLoS?o!-o#oo
+# fragment 5
+DCBA@?>=~|4Xy1U/S-Qr*NoLm%I#G!EfCdz@aw=^t:[q7Xn4Uk1i/Pf,d*K(
+I_%]#[!Y}@Vz=x;Qu8Nr5Ko2m0Fj-Cg*@d'=a$:^8\Iooooooooooooooooo
+ooooooonLoS@o$o*o$3o`o\=o+o(o`oV8o\=o$.oS:o!-oS@o$oS9o"o`oV;
+oHoJo"oqMo`onLo$.oV8o`o!-o$.o_GoV;o$3o%oo
+# fragment 6
+DCBA@?>=~|4X2V0Tu-Q+OpMn&Jk#Gh~DeBcy?w=^t:[q7Xn4Uk1R/Pf,d*Ka
+'H%F\"C~AW{>Tx;Qu8Nr5p3Im0Fj-Cg*@d'b%;_9]7[Hoooooooooooooooo
+ooooooo\=o+o(oS6o(o`o$.oS:o$4o`oS:o!o!/oS9o$4oqMo`oV8oHonLo`
+o$.o`oS@o$.oS:o$4o`o_Go$.o\Fo$3o`o\=o+o(oo
+# fragment 7
+DCBA@?>=~|4Xy1Uv.R,P*N;ooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+ooooooo_Go$.oS6o+oEoo

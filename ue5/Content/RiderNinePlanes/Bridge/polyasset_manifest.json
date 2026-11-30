@@ -1,0 +1,615 @@
+{
+  "format": "polyasset-bridge",
+  "version": 1,
+  "written": "2026-08-21T19:10:53.798411+00:00",
+  "philosophy": "web primary \u00b7 UE5 parallel \u00b7 Electron later (same live/)",
+  "project": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes",
+  "web": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live",
+  "ue5": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5",
+  "electron": null,
+  "staging": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset",
+  "note": "CONTENT tables stay with export_bridge.mjs / Bridge CSVs. This file is ART/AUDIO only. Stable IDs (pa_*). Electron must point at the same live/ itch already hosts.",
+  "entries": [
+    {
+      "id": "pa_still_tile-frost-snow",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\tile-frost-snow.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_tile-frost-snow.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_tile-frost-snow.png",
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "id": "pa_still_vfx-level-up",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\vfx-level-up.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_vfx-level-up.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_vfx-level-up.png",
+      "w": 789,
+      "h": 1023
+    },
+    {
+      "id": "pa_still_mount-direwolf",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\mount-direwolf.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_mount-direwolf.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_mount-direwolf.png",
+      "w": 699,
+      "h": 972
+    },
+    {
+      "id": "pa_still_mount-wardrake",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\mount-wardrake.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_mount-wardrake.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_mount-wardrake.png",
+      "w": 658,
+      "h": 779
+    },
+    {
+      "id": "pa_still_prop-rune-shrine",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\prop-rune-shrine.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_prop-rune-shrine.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_prop-rune-shrine.png",
+      "w": 516,
+      "h": 715
+    },
+    {
+      "id": "pa_still_mount-unicorn",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\mount-unicorn.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_mount-unicorn.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_mount-unicorn.png",
+      "w": 687,
+      "h": 988
+    },
+    {
+      "id": "pa_still_tile-shadow-obsidian",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\tile-shadow-obsidian.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_tile-shadow-obsidian.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_tile-shadow-obsidian.png",
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "id": "pa_still_plane-backdrop",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\plane-backdrop.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_plane-backdrop.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_plane-backdrop.png",
+      "w": 1024,
+      "h": 576
+    },
+    {
+      "id": "pa_still_prop-brazier",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\prop-brazier.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_prop-brazier.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_prop-brazier.png",
+      "w": 656,
+      "h": 883
+    },
+    {
+      "id": "pa_still_vfx-chain-bolt",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\vfx-chain-bolt.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_vfx-chain-bolt.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_vfx-chain-bolt.png",
+      "w": 699,
+      "h": 825
+    },
+    {
+      "id": "pa_still_mount-dread",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\mount-dread.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_mount-dread.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_mount-dread.png",
+      "w": 607,
+      "h": 884
+    },
+    {
+      "id": "pa_still_mount-nightmare",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\mount-nightmare.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_mount-nightmare.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_mount-nightmare.png",
+      "w": 618,
+      "h": 955
+    },
+    {
+      "id": "pa_still_mount-peryton",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\mount-peryton.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_mount-peryton.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_mount-peryton.png",
+      "w": 657,
+      "h": 992
+    },
+    {
+      "id": "pa_still_mount-elk",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\mount-elk.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_mount-elk.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_mount-elk.png",
+      "w": 630,
+      "h": 990
+    },
+    {
+      "id": "pa_still_mount-giantspider",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\mount-giantspider.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_mount-giantspider.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_mount-giantspider.png",
+      "w": 672,
+      "h": 594
+    },
+    {
+      "id": "pa_still_ui-panel-frame",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\ui-panel-frame.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_ui-panel-frame.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ui-panel-frame.png",
+      "w": 702,
+      "h": 831
+    },
+    {
+      "id": "pa_still_mount-pegasus",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\mount-pegasus.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_mount-pegasus.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_mount-pegasus.png",
+      "w": 712,
+      "h": 925
+    },
+    {
+      "id": "pa_still_vfx-graze-spark",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\vfx-graze-spark.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_vfx-graze-spark.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_vfx-graze-spark.png",
+      "w": 650,
+      "h": 604
+    },
+    {
+      "id": "pa_still_prop-portal",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\prop-portal.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_prop-portal.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_prop-portal.png",
+      "w": 808,
+      "h": 802
+    },
+    {
+      "id": "pa_still_mount-warboar",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\mount-warboar.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_mount-warboar.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_mount-warboar.png",
+      "w": 670,
+      "h": 769
+    },
+    {
+      "id": "pa_still_prop-crystal-cluster",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\prop-crystal-cluster.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_prop-crystal-cluster.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_prop-crystal-cluster.png",
+      "w": 500,
+      "h": 784
+    },
+    {
+      "id": "pa_still_prop-trainer-banner",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\prop-trainer-banner.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_prop-trainer-banner.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_prop-trainer-banner.png",
+      "w": 425,
+      "h": 940
+    },
+    {
+      "id": "pa_still_mount-giantbat",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\mount-giantbat.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_mount-giantbat.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_mount-giantbat.png",
+      "w": 640,
+      "h": 808
+    },
+    {
+      "id": "pa_still_mount-warelephant",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\mount-warelephant.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_mount-warelephant.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_mount-warelephant.png",
+      "w": 725,
+      "h": 916
+    },
+    {
+      "id": "pa_still_mount-emblem",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\mount-emblem.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_mount-emblem.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_mount-emblem.png",
+      "w": 832,
+      "h": 835
+    },
+    {
+      "id": "pa_still_tile-shadow-void",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\tile-shadow-void.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_tile-shadow-void.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_tile-shadow-void.png",
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "id": "pa_still_portrait-companion",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\portrait-companion.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_portrait-companion.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_portrait-companion.png",
+      "w": 685,
+      "h": 893
+    },
+    {
+      "id": "pa_still_tile-material-rock",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\tile-material-rock.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_tile-material-rock.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_tile-material-rock.png",
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "id": "pa_still_tile-frost-ice",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\tile-frost-ice.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_tile-frost-ice.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_tile-frost-ice.png",
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "id": "pa_still_tile-fire-ash",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\tile-fire-ash.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_tile-fire-ash.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_tile-fire-ash.png",
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "id": "pa_still_mount-sabertooth",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\mount-sabertooth.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_mount-sabertooth.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_mount-sabertooth.png",
+      "w": 687,
+      "h": 831
+    },
+    {
+      "id": "pa_still_mount-courser",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\mount-courser.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_mount-courser.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_mount-courser.png",
+      "w": 475,
+      "h": 863
+    },
+    {
+      "id": "pa_still_vfx-cinder-burst",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\vfx-cinder-burst.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_vfx-cinder-burst.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_vfx-cinder-burst.png",
+      "w": 997,
+      "h": 983
+    },
+    {
+      "id": "pa_still_prop-dead-tree",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\prop-dead-tree.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_prop-dead-tree.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_prop-dead-tree.png",
+      "w": 725,
+      "h": 840
+    },
+    {
+      "id": "pa_still_mount-hippocampus",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\mount-hippocampus.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_mount-hippocampus.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_mount-hippocampus.png",
+      "w": 594,
+      "h": 939
+    },
+    {
+      "id": "pa_still_tile-material-grass",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\tile-material-grass.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_tile-material-grass.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_tile-material-grass.png",
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "id": "pa_still_vfx-dust-trail",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\vfx-dust-trail.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_vfx-dust-trail.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_vfx-dust-trail.png",
+      "w": 811,
+      "h": 627
+    },
+    {
+      "id": "pa_still_mount-griffon",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\mount-griffon.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_mount-griffon.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_mount-griffon.png",
+      "w": 632,
+      "h": 862
+    },
+    {
+      "id": "pa_still_tile-fire-magma",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\tile-fire-magma.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_tile-fire-magma.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_tile-fire-magma.png",
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "id": "pa_still_vfx-frost-nova",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\vfx-frost-nova.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Art\\pa_still_vfx-frost-nova.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_vfx-frost-nova.png",
+      "w": 980,
+      "h": 976
+    },
+    {
+      "id": "pa_sound_orn-portal",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\polyasset\\ornaments\\orn-portal.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Audio\\pa_sound_orn-portal.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_orn-portal.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_orn-graze",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\polyasset\\ornaments\\orn-graze.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Audio\\pa_sound_orn-graze.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_orn-graze.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_orn-burst",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\polyasset\\ornaments\\orn-burst.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Audio\\pa_sound_orn-burst.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_orn-burst.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_orn-mastery",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\polyasset\\ornaments\\orn-mastery.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Audio\\pa_sound_orn-mastery.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_orn-mastery.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_orn-descend",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\polyasset\\ornaments\\orn-descend.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Audio\\pa_sound_orn-descend.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_orn-descend.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_orn-achievement",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\polyasset\\ornaments\\orn-achievement.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Audio\\pa_sound_orn-achievement.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_orn-achievement.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_orn-sitting",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\polyasset\\ornaments\\orn-sitting.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Audio\\pa_sound_orn-sitting.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_orn-sitting.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_orn-seizure",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\polyasset\\ornaments\\orn-seizure.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Audio\\pa_sound_orn-seizure.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_orn-seizure.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_orn-coronation",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\polyasset\\ornaments\\orn-coronation.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Audio\\pa_sound_orn-coronation.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_orn-coronation.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_seal",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\polyasset\\cartulary\\seal.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Audio\\pa_sound_seal.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_seal.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_goetica",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\polyasset\\cartulary\\goetica.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Audio\\pa_sound_goetica.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_goetica.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_falloff",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\polyasset\\practicum\\falloff.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Audio\\pa_sound_falloff.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_falloff.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_graze",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\polyasset\\practicum\\graze.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Audio\\pa_sound_graze.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_graze.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_weather",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\polyasset\\cadastre\\weather.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Audio\\pa_sound_weather.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_weather.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_watertable",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\polyasset\\cadastre\\watertable.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Audio\\pa_sound_watertable.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_watertable.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_prov-debt",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\polyasset\\provenance\\prov-debt.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Audio\\pa_sound_prov-debt.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_prov-debt.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_prov-olderthanpapers",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\polyasset\\provenance\\prov-olderthanpapers.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Audio\\pa_sound_prov-olderthanpapers.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_prov-olderthanpapers.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_debt-called",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\polyasset\\reckoning\\debt-called.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Audio\\pa_sound_debt-called.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_debt-called.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_audit",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\polyasset\\reckoning\\audit.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Audio\\pa_sound_audit.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_audit.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_portal-descend",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\live\\assets\\audio\\portal-descend.mp3",
+      "web_twin": "D:\\DPS Phaser Projects\\Rider Of The Nine Planes\\ue5\\Content\\RiderNinePlanes\\ImportStaging\\Polyasset\\Audio\\pa_sound_portal-descend.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_portal-descend.wav",
+      "rate": 44100,
+      "ch": 2
+    }
+  ],
+  "errors": []
+}

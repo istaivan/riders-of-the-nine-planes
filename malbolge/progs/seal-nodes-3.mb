@@ -1,0 +1,41 @@
+# The Aetheric Nodes, stanchion 3 of nine.
+# 7 fragments. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# fragment 1
+DCBA@?>=~|4Xy1Uv.Rs+Op(Lm%Ij"F~DeBcy?`v<]:[q7o5Vl2S0Qg-N+Lb(
+I_%]#DZ~X|?Uy<w:PtNr5p3ImGkEi,g*@d>b%;_9]~6Z4XEooooooooooooo
+ooooooo$4oS?oV8o\=o$.oS:o!-o#o`oS?oV8o`oS:o!o\=o`o$.o`oS:o\<
+o&o!/o!oS6o`oS9o"o`o\=o+o(o`oS:o!o$4o$oV8oBoo
+# fragment 2
+DCBA@?>=~|4X2VwTu-Qr*NoLm%IjGh~D|Bcy?w=^t:r8Yo5Vl2j0Qg-e+c)a
+'H^$\"Z~A|?UySw:Pt7Mq4o2HlFj-CgAeRoooooooooooooooooooooooooo
+oooooooS?o"o`oS?oV8o`o$.o`oS:o(oVDo#o\=o*o$.o\=o*oS9o"o?o#o\
+=o+o(o`oV8oHo_Go$3o`oS6o$o$4o$oo
+# fragment 3
+DCBA@?>=~|4Xy1Uv.Rs+Op(LmJk#GhEf|Bcy?`v<]s9q7Xn4Uk1R/Pf,Mc)J
+'H^$E"CY}@VzTx;QuOsMq4Jn1Gk.i,Bf@d'=aNoooooooooooooooooooooo
+ooooooo\=o$.o\Fo$3oV8o`o$.o`o_GoS9oS6oS:o$oS:oVDo`oS9oS6o`o$
+.o`onLo$3o$o\FoEo#o$4oS9o`oS:o!o\=oo
+# fragment 4
+DCBA@?>=~|4Xy1Uv.Rs+O)Mn&J$Hi!E}CdAbx>_u;\9Zp6Wm3Tj0Qg-Nd*Ka
+'H^$\"CY}@{>Tx;Qu8Nr5KoIm0FjDh+Ae?c&a$:^!7[Hoooooooooooooooo
+oooooooV;oS6oS9o_>o,oV8o&oS9o"o`o!/oqMo`o$4oS?oV8o\=o$.oS:o!
+-o#o!'o`oV;oS6oS9o_>o,oV8o&oS9o"o`o!/oqMoo
+# fragment 5
+DCBA@?>=~|4X2V0TuRs+O)Mn&Jk#Gh~DeBcy?w=^t:r8Y6Wm3Tj0Qg-Nd*Ka
+'H^$E[!B}@Vz=Sw:u8NrLp3ImGk.i,Bf)?c&<`#9]7[|4XEooooooooooooo
+ooooooo\=o+o(o`onLo0oS6oV8o\=o`oS6o$o$4o$o`o$.oS:oqMo!/oS9o$
+4oqMo`oS?oS:o`oqMo2o\<o!o`o!-oS9o\Eo\<o&oS:oo
+# fragment 6
+DCBA@?>=~|4Xy1Uv.RsPq)Mn&Jk#Gh~DeBcy?`v<t:[q7X5Vl2Si/Pf,M*Ka
+'_%]#[!B}@VzTxRv9t7Mq4o2HlFj-Cg*@d'b%;_"8\}5YFoooooooooooooo
+oooooooS@o$.oV8o`o$3o_>o$3oS6o`oS@o$.o"o$(o`o$.oS:o$4o`o\=o+
+o(o"o`o$.o"o%o`o$.o`o$4o"oqMo$(o`o$.oS:o$4oo
+# fragment 7
+DCBA@?>=~|4X2Vw/StQr*No'K%I#GhEf|Bcy?w=u;s9Z7Xn4Uk1Rh.Oe+Lb(
+`&^$E[!BX|?z=SwQu8s6Lp3Im0Fj-CgAe?cPoooooooooooooooooooooooo
+oooooooqMo2o\<o`onLoS?o*o$o`oV8o\=o*o*o$o`oV8oS9o_Go$3o\=o*o
+,o$3oV8o`o!/o!o`oV8oS@oS9oS6o"oEoo

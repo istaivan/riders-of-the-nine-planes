@@ -1,0 +1,4372 @@
+{
+ "about": "polyasset forms shelf - house recipes for js/bodykit.js (1.39.0, 2026-11-16; 1.40.0: nine off the gap table, default stops). Unit space: feet y 0, head top y 1, head +z, saddle over the origin. Built and gated by `polyasset forms check`. The first five were measured and looked at in Riders of the Nine Planes 12.30-12.31 (truebodies.js); the rest are starters for forms past DPS games used (wyrms, drakes, fish, penguins, cats, beetles, bats) - each gated by the same conventions, to be looked at in the first game that uses it.",
+ "licenceClass": "house",
+ "recipes": [
+  {
+   "id": "roc",
+   "name": "Roc / great eagle",
+   "archetype": "bird",
+   "tags": [
+    "bird",
+    "eagle",
+    "roc",
+    "hawk",
+    "falcon",
+    "flyer",
+    "mount"
+   ],
+   "mount": true,
+   "flies": true,
+   "origin": "Riders of the Nine Planes 12.30 (truebodies roc), looked at",
+   "palette": {
+    "beak": "#cfc6b2",
+    "eye": "#7fd4ff",
+    "claw": "#15171d",
+    "leg": "#55627c"
+   },
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "feather",
+     "at": [
+      0,
+      0.59,
+      -0.02
+     ],
+     "r": [
+      0.23,
+      0.19,
+      0.42
+     ],
+     "rot": [
+      -0.28,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "feather",
+     "at": [
+      0,
+      0.63,
+      0.28
+     ],
+     "r": [
+      0.19,
+      0.19,
+      0.19
+     ],
+     "rot": [
+      -0.4,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "feather",
+     "pts": [
+      [
+       0,
+       0.66,
+       0.3
+      ],
+      [
+       0,
+       0.8,
+       0.4
+      ],
+      [
+       0,
+       0.88,
+       0.47
+      ]
+     ],
+     "radii": [
+      0.15,
+      0.11,
+      0.085
+     ]
+    },
+    {
+     "kind": "hackles",
+     "from": [
+      0,
+      0.9,
+      0.46
+     ],
+     "to": [
+      0,
+      0.72,
+      0.3
+     ],
+     "n": 6
+    },
+    {
+     "kind": "head",
+     "type": "eagle",
+     "at": [
+      0,
+      0.9,
+      0.52
+     ]
+    },
+    {
+     "kind": "fan",
+     "mat": "feather",
+     "at": [
+      0,
+      0.5,
+      -0.36
+     ],
+     "n": 7,
+     "len": 0.36,
+     "spread": 36
+    },
+    {
+     "kind": "legs",
+     "type": "eagle",
+     "pivot": "talons",
+     "hip": [
+      0,
+      0.45,
+      0.06
+     ],
+     "pairs": [
+      {
+       "hip": [
+        0.12,
+        0.38,
+        0.07
+       ],
+       "foot": [
+        0.13,
+        0,
+        0.12
+       ],
+       "thigh": [
+        0.085,
+        0.12,
+        0.1
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "wings",
+     "type": "feather",
+     "at": [
+      0.17,
+      0.7,
+      0.16
+     ],
+     "size": 1.0
+    }
+   ],
+   "stops": [
+    "#2a1e14",
+    "#4a3420",
+    "#6a4a2c",
+    "#8a6640",
+    "#a8865c",
+    "#d0b48a"
+   ]
+  },
+  {
+   "id": "griffon",
+   "name": "Griffon (eagle and lion)",
+   "archetype": "griffon",
+   "tags": [
+    "griffon",
+    "gryphon",
+    "flyer",
+    "mount"
+   ],
+   "mount": true,
+   "flies": true,
+   "origin": "Riders 12.30 (truebodies griffon), looked at",
+   "palette": {
+    "beak": "#f2c43a",
+    "eye": "#f4d040",
+    "claw": "#2a1a10",
+    "leg": "#c8962a"
+   },
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "feather",
+     "at": [
+      0,
+      0.58,
+      0.2
+     ],
+     "r": [
+      0.21,
+      0.25,
+      0.26
+     ],
+     "rot": [
+      -0.3,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "feather",
+     "pts": [
+      [
+       0,
+       0.66,
+       0.3
+      ],
+      [
+       0,
+       0.82,
+       0.42
+      ],
+      [
+       0,
+       0.9,
+       0.48
+      ]
+     ],
+     "radii": [
+      0.15,
+      0.11,
+      0.088
+     ]
+    },
+    {
+     "kind": "hackles",
+     "from": [
+      0,
+      0.94,
+      0.44
+     ],
+     "to": [
+      0,
+      0.72,
+      0.28
+     ],
+     "n": 7
+    },
+    {
+     "kind": "head",
+     "type": "eagle",
+     "at": [
+      0,
+      0.9,
+      0.53
+     ]
+    },
+    {
+     "kind": "legs",
+     "type": "eagle",
+     "pivot": "talons",
+     "hip": [
+      0,
+      0.44,
+      0.29
+     ],
+     "pairs": [
+      {
+       "hip": [
+        0.11,
+        0.36,
+        0.29
+       ],
+       "foot": [
+        0.12,
+        0,
+        0.34
+       ],
+       "thigh": [
+        0.07,
+        0.12,
+        0.09
+       ],
+       "s": 0.95
+      }
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.52,
+      -0.14
+     ],
+     "r": [
+      0.19,
+      0.19,
+      0.32
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0.11,
+      0.47,
+      -0.3
+     ],
+     "r": [
+      0.085,
+      0.16,
+      0.14
+     ],
+     "mirror": true
+    },
+    {
+     "kind": "legs",
+     "type": "paw",
+     "pairs": [
+      {
+       "hip": [
+        0.12,
+        0.38,
+        -0.32
+       ],
+       "foot": [
+        0.12,
+        0,
+        -0.27
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "coat",
+     "pts": [
+      [
+       0,
+       0.56,
+       -0.44
+      ],
+      [
+       0,
+       0.44,
+       -0.6
+      ],
+      [
+       0,
+       0.3,
+       -0.66
+      ],
+      [
+       0,
+       0.26,
+       -0.75
+      ]
+     ],
+     "radii": [
+      0.035,
+      0.026,
+      0.02,
+      0.018
+     ],
+     "radial": 7
+    },
+    {
+     "kind": "blob",
+     "mat": "coatDark",
+     "at": [
+      0,
+      0.25,
+      -0.79
+     ],
+     "r": [
+      0.035,
+      0.04,
+      0.055
+     ]
+    },
+    {
+     "kind": "wings",
+     "type": "feather",
+     "at": [
+      0.15,
+      0.7,
+      0.18
+     ],
+     "size": 0.88
+    }
+   ],
+   "stops": [
+    "#3a2408",
+    "#5e3c10",
+    "#8a5a18",
+    "#b07c24",
+    "#d4a63c",
+    "#f0d070"
+   ]
+  },
+  {
+   "id": "hippogriff",
+   "name": "Hippogriff (eagle and horse)",
+   "archetype": "griffon",
+   "tags": [
+    "hippogriff",
+    "flyer",
+    "mount"
+   ],
+   "mount": true,
+   "flies": true,
+   "origin": "Riders 12.30 (truebodies hippogriff: the Dread, the Sable), looked at",
+   "palette": {
+    "beak": "#eab828",
+    "eye": "#f0c030",
+    "claw": "#2a160c",
+    "leg": "#d4952c"
+   },
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "feather",
+     "at": [
+      0,
+      0.58,
+      0.2
+     ],
+     "r": [
+      0.21,
+      0.25,
+      0.26
+     ],
+     "rot": [
+      -0.3,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "feather",
+     "pts": [
+      [
+       0,
+       0.66,
+       0.3
+      ],
+      [
+       0,
+       0.82,
+       0.42
+      ],
+      [
+       0,
+       0.9,
+       0.48
+      ]
+     ],
+     "radii": [
+      0.15,
+      0.11,
+      0.088
+     ]
+    },
+    {
+     "kind": "hackles",
+     "from": [
+      0,
+      0.94,
+      0.44
+     ],
+     "to": [
+      0,
+      0.72,
+      0.28
+     ],
+     "n": 7
+    },
+    {
+     "kind": "head",
+     "type": "eagle",
+     "at": [
+      0,
+      0.9,
+      0.53
+     ]
+    },
+    {
+     "kind": "legs",
+     "type": "eagle",
+     "pivot": "talons",
+     "hip": [
+      0,
+      0.44,
+      0.29
+     ],
+     "pairs": [
+      {
+       "hip": [
+        0.11,
+        0.36,
+        0.29
+       ],
+       "foot": [
+        0.12,
+        0,
+        0.34
+       ],
+       "thigh": [
+        0.07,
+        0.12,
+        0.09
+       ],
+       "s": 0.95
+      }
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.53,
+      -0.15
+     ],
+     "r": [
+      0.19,
+      0.2,
+      0.33
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0.1,
+      0.5,
+      -0.3
+     ],
+     "r": [
+      0.085,
+      0.15,
+      0.13
+     ],
+     "mirror": true
+    },
+    {
+     "kind": "legs",
+     "type": "hoof",
+     "pairs": [
+      {
+       "hip": [
+        0.11,
+        0.42,
+        -0.32
+       ],
+       "foot": [
+        0.11,
+        0,
+        -0.3
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "coatDark",
+     "pts": [
+      [
+       0,
+       0.6,
+       -0.46
+      ],
+      [
+       0,
+       0.5,
+       -0.58
+      ],
+      [
+       0,
+       0.32,
+       -0.62
+      ],
+      [
+       0,
+       0.18,
+       -0.6
+      ]
+     ],
+     "radii": [
+      0.04,
+      0.05,
+      0.045,
+      0.02
+     ],
+     "flat": 0.55
+    },
+    {
+     "kind": "wings",
+     "type": "feather",
+     "at": [
+      0.15,
+      0.7,
+      0.18
+     ],
+     "size": 0.86
+    }
+   ],
+   "stops": [
+    "#2a1410",
+    "#4a241a",
+    "#6e3a26",
+    "#8e5636",
+    "#ae764e",
+    "#d0a07a"
+   ]
+  },
+  {
+   "id": "batbeast",
+   "name": "Bat-beast (giant bat on four legs)",
+   "archetype": "bat",
+   "tags": [
+    "bat",
+    "vampire",
+    "flyer",
+    "mount"
+   ],
+   "mount": true,
+   "flies": true,
+   "origin": "Riders 12.30 (truebodies giantbat), looked at",
+   "palette": {
+    "coat": "#1b1a2a",
+    "membrane": "#2c2238",
+    "rim": "#36c8d4",
+    "eye": "#e8a050",
+    "claw": "#0c0c10"
+   },
+   "eyeGlow": 0.5,
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.5,
+      -0.02
+     ],
+     "r": [
+      0.17,
+      0.18,
+      0.34
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.55,
+      0.22
+     ],
+     "r": [
+      0.16,
+      0.18,
+      0.17
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "coat",
+     "pts": [
+      [
+       0,
+       0.6,
+       0.3
+      ],
+      [
+       0,
+       0.7,
+       0.4
+      ]
+     ],
+     "radii": [
+      0.12,
+      0.1
+     ],
+     "radial": 10
+    },
+    {
+     "kind": "head",
+     "type": "bat",
+     "at": [
+      0,
+      0.74,
+      0.46
+     ],
+     "s": 1.0
+    },
+    {
+     "kind": "legs",
+     "type": "hoof",
+     "pairs": [
+      {
+       "hip": [
+        0.1,
+        0.42,
+        0.25
+       ],
+       "foot": [
+        0.1,
+        0,
+        0.27
+       ],
+       "s": 0.85
+      },
+      {
+       "hip": [
+        0.1,
+        0.42,
+        -0.24
+       ],
+       "foot": [
+        0.1,
+        0,
+        -0.27
+       ],
+       "s": 0.85
+      }
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "coat",
+     "pts": [
+      [
+       0,
+       0.5,
+       -0.34
+      ],
+      [
+       0,
+       0.44,
+       -0.46
+      ],
+      [
+       0,
+       0.4,
+       -0.52
+      ]
+     ],
+     "radii": [
+      0.03,
+      0.02,
+      0.004
+     ],
+     "radial": 6
+    },
+    {
+     "kind": "wings",
+     "type": "membrane",
+     "at": [
+      0.13,
+      0.64,
+      0.16
+     ],
+     "size": 1.0
+    }
+   ]
+  },
+  {
+   "id": "wingedstag",
+   "name": "Winged stag (peryton)",
+   "archetype": "quadruped",
+   "tags": [
+    "peryton",
+    "stag",
+    "deer",
+    "elk",
+    "flyer",
+    "mount"
+   ],
+   "mount": true,
+   "flies": true,
+   "origin": "Riders 12.30 (truebodies peryton), looked at",
+   "palette": {
+    "coat": "#23062e",
+    "wing": "#2a0a3a",
+    "antler": "#d27aff",
+    "eye": "#ff7cff",
+    "hoof": "#0a020c"
+   },
+   "eyeGlow": 1,
+   "antlerGlow": 0.9,
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.55,
+      -0.02
+     ],
+     "r": [
+      0.16,
+      0.17,
+      0.38
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.58,
+      0.24
+     ],
+     "r": [
+      0.15,
+      0.19,
+      0.18
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "coat",
+     "pts": [
+      [
+       0,
+       0.62,
+       0.3
+      ],
+      [
+       0,
+       0.76,
+       0.4
+      ],
+      [
+       0,
+       0.84,
+       0.46
+      ]
+     ],
+     "radii": [
+      0.1,
+      0.075,
+      0.06
+     ],
+     "radial": 10
+    },
+    {
+     "kind": "head",
+     "type": "horse",
+     "at": [
+      0,
+      0.88,
+      0.52
+     ],
+     "s": 0.9
+    },
+    {
+     "kind": "antlers",
+     "at": [
+      0,
+      0.92,
+      0.5
+     ]
+    },
+    {
+     "kind": "legs",
+     "type": "hoof",
+     "pairs": [
+      {
+       "hip": [
+        0.09,
+        0.45,
+        0.25
+       ],
+       "foot": [
+        0.09,
+        0,
+        0.27
+       ],
+       "s": 0.9
+      },
+      {
+       "hip": [
+        0.09,
+        0.45,
+        -0.27
+       ],
+       "foot": [
+        0.09,
+        0,
+        -0.3
+       ],
+       "s": 0.95
+      }
+     ]
+    },
+    {
+     "kind": "wings",
+     "type": "feather",
+     "at": [
+      0.13,
+      0.68,
+      0.2
+     ],
+     "size": 0.84
+    }
+   ]
+  },
+  {
+   "id": "pegasus",
+   "name": "Winged horse (pegasus)",
+   "archetype": "quadruped",
+   "tags": [
+    "pegasus",
+    "winged horse",
+    "flyer",
+    "mount"
+   ],
+   "mount": true,
+   "flies": true,
+   "origin": "house starter (the horse below with the peryton's wings)",
+   "palette": {
+    "coat": "#e8e4dc",
+    "wing": "#f2efe8",
+    "hoof": "#3a3430",
+    "eye": "#202020"
+   },
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.56,
+      -0.02
+     ],
+     "r": [
+      0.17,
+      0.18,
+      0.4
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.6,
+      0.26
+     ],
+     "r": [
+      0.16,
+      0.19,
+      0.18
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "coat",
+     "pts": [
+      [
+       0,
+       0.64,
+       0.32
+      ],
+      [
+       0,
+       0.8,
+       0.42
+      ],
+      [
+       0,
+       0.88,
+       0.47
+      ]
+     ],
+     "radii": [
+      0.11,
+      0.085,
+      0.065
+     ],
+     "radial": 10
+    },
+    {
+     "kind": "head",
+     "type": "horse",
+     "at": [
+      0,
+      0.9,
+      0.52
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "coatDark",
+     "pts": [
+      [
+       0,
+       0.6,
+       -0.42
+      ],
+      [
+       0,
+       0.48,
+       -0.56
+      ],
+      [
+       0,
+       0.3,
+       -0.6
+      ]
+     ],
+     "radii": [
+      0.04,
+      0.05,
+      0.02
+     ],
+     "flat": 0.55
+    },
+    {
+     "kind": "legs",
+     "type": "hoof",
+     "pairs": [
+      {
+       "hip": [
+        0.09,
+        0.46,
+        0.27
+       ],
+       "foot": [
+        0.09,
+        0,
+        0.29
+       ]
+      },
+      {
+       "hip": [
+        0.1,
+        0.46,
+        -0.29
+       ],
+       "foot": [
+        0.1,
+        0,
+        -0.31
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "wings",
+     "type": "feather",
+     "at": [
+      0.14,
+      0.7,
+      0.2
+     ],
+     "size": 0.9
+    }
+   ]
+  },
+  {
+   "id": "horse",
+   "name": "Horse",
+   "archetype": "quadruped",
+   "tags": [
+    "horse",
+    "mare",
+    "steed",
+    "courser",
+    "pony",
+    "mule",
+    "mount"
+   ],
+   "mount": true,
+   "origin": "house starter",
+   "palette": {
+    "coat": "#7a4a2a",
+    "hoof": "#2a2018",
+    "eye": "#202020"
+   },
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.56,
+      -0.02
+     ],
+     "r": [
+      0.17,
+      0.18,
+      0.4
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.6,
+      0.26
+     ],
+     "r": [
+      0.16,
+      0.19,
+      0.18
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "coat",
+     "pts": [
+      [
+       0,
+       0.64,
+       0.32
+      ],
+      [
+       0,
+       0.8,
+       0.42
+      ],
+      [
+       0,
+       0.88,
+       0.47
+      ]
+     ],
+     "radii": [
+      0.11,
+      0.085,
+      0.065
+     ],
+     "radial": 10
+    },
+    {
+     "kind": "head",
+     "type": "horse",
+     "at": [
+      0,
+      0.9,
+      0.52
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "coatDark",
+     "pts": [
+      [
+       0,
+       0.6,
+       -0.42
+      ],
+      [
+       0,
+       0.48,
+       -0.56
+      ],
+      [
+       0,
+       0.3,
+       -0.6
+      ]
+     ],
+     "radii": [
+      0.04,
+      0.05,
+      0.02
+     ],
+     "flat": 0.55
+    },
+    {
+     "kind": "legs",
+     "type": "hoof",
+     "pairs": [
+      {
+       "hip": [
+        0.09,
+        0.46,
+        0.27
+       ],
+       "foot": [
+        0.09,
+        0,
+        0.29
+       ]
+      },
+      {
+       "hip": [
+        0.1,
+        0.46,
+        -0.29
+       ],
+       "foot": [
+        0.1,
+        0,
+        -0.31
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stag",
+   "name": "Stag / elk",
+   "archetype": "quadruped",
+   "tags": [
+    "stag",
+    "deer",
+    "elk",
+    "moose",
+    "mount"
+   ],
+   "mount": true,
+   "origin": "house starter (the peryton without wings)",
+   "palette": {
+    "coat": "#8a6040",
+    "antler": "#d8cdb0",
+    "hoof": "#2a2018"
+   },
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.55,
+      -0.02
+     ],
+     "r": [
+      0.16,
+      0.17,
+      0.38
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.58,
+      0.24
+     ],
+     "r": [
+      0.15,
+      0.19,
+      0.18
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "coat",
+     "pts": [
+      [
+       0,
+       0.62,
+       0.3
+      ],
+      [
+       0,
+       0.76,
+       0.4
+      ],
+      [
+       0,
+       0.84,
+       0.46
+      ]
+     ],
+     "radii": [
+      0.1,
+      0.075,
+      0.06
+     ],
+     "radial": 10
+    },
+    {
+     "kind": "head",
+     "type": "horse",
+     "at": [
+      0,
+      0.88,
+      0.52
+     ],
+     "s": 0.9
+    },
+    {
+     "kind": "antlers",
+     "at": [
+      0,
+      0.92,
+      0.5
+     ]
+    },
+    {
+     "kind": "legs",
+     "type": "hoof",
+     "pairs": [
+      {
+       "hip": [
+        0.09,
+        0.45,
+        0.25
+       ],
+       "foot": [
+        0.09,
+        0,
+        0.27
+       ],
+       "s": 0.9
+      },
+      {
+       "hip": [
+        0.09,
+        0.45,
+        -0.27
+       ],
+       "foot": [
+        0.09,
+        0,
+        -0.3
+       ],
+       "s": 0.95
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wolf",
+   "name": "Wolf / hound",
+   "archetype": "quadruped",
+   "tags": [
+    "wolf",
+    "hound",
+    "dog",
+    "fox",
+    "jackal",
+    "warg",
+    "mount"
+   ],
+   "mount": true,
+   "origin": "house starter",
+   "palette": {
+    "coat": "#8a8c90",
+    "eye": "#e0b040",
+    "claw": "#202020"
+   },
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.55,
+      -0.05
+     ],
+     "r": [
+      0.15,
+      0.16,
+      0.4
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.6,
+      0.22
+     ],
+     "r": [
+      0.15,
+      0.18,
+      0.17
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "coat",
+     "pts": [
+      [
+       0,
+       0.64,
+       0.3
+      ],
+      [
+       0,
+       0.76,
+       0.4
+      ],
+      [
+       0,
+       0.84,
+       0.44
+      ]
+     ],
+     "radii": [
+      0.12,
+      0.1,
+      0.08
+     ],
+     "radial": 10
+    },
+    {
+     "kind": "head",
+     "type": "canine",
+     "at": [
+      0,
+      0.84,
+      0.5
+     ],
+     "s": 1.0
+    },
+    {
+     "kind": "tube",
+     "mat": "coat",
+     "pts": [
+      [
+       0,
+       0.6,
+       -0.42
+      ],
+      [
+       0,
+       0.52,
+       -0.6
+      ],
+      [
+       0,
+       0.42,
+       -0.72
+      ]
+     ],
+     "radii": [
+      0.05,
+      0.06,
+      0.03
+     ],
+     "radial": 8
+    },
+    {
+     "kind": "legs",
+     "type": "paw",
+     "pairs": [
+      {
+       "hip": [
+        0.09,
+        0.44,
+        0.24
+       ],
+       "foot": [
+        0.09,
+        0,
+        0.27
+       ],
+       "s": 0.85
+      },
+      {
+       "hip": [
+        0.1,
+        0.44,
+        -0.3
+       ],
+       "foot": [
+        0.1,
+        0,
+        -0.28
+       ],
+       "s": 0.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "greatcat",
+   "name": "Great cat (lion, sabertooth, panther)",
+   "archetype": "quadruped",
+   "tags": [
+    "cat",
+    "lion",
+    "tiger",
+    "panther",
+    "sabertooth",
+    "lynx",
+    "mount"
+   ],
+   "mount": true,
+   "origin": "house starter",
+   "palette": {
+    "coat": "#c8963a",
+    "eye": "#e8d040",
+    "claw": "#202020"
+   },
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.54,
+      -0.04
+     ],
+     "r": [
+      0.16,
+      0.16,
+      0.4
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.6,
+      0.24
+     ],
+     "r": [
+      0.16,
+      0.19,
+      0.17
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "coat",
+     "pts": [
+      [
+       0,
+       0.64,
+       0.32
+      ],
+      [
+       0,
+       0.74,
+       0.42
+      ]
+     ],
+     "radii": [
+      0.13,
+      0.1
+     ],
+     "radial": 10
+    },
+    {
+     "kind": "head",
+     "type": "feline",
+     "at": [
+      0,
+      0.8,
+      0.5
+     ],
+     "s": 1.15
+    },
+    {
+     "kind": "tube",
+     "mat": "coat",
+     "pts": [
+      [
+       0,
+       0.58,
+       -0.42
+      ],
+      [
+       0,
+       0.45,
+       -0.58
+      ],
+      [
+       0,
+       0.4,
+       -0.75
+      ],
+      [
+       0,
+       0.48,
+       -0.86
+      ]
+     ],
+     "radii": [
+      0.035,
+      0.03,
+      0.026,
+      0.022
+     ],
+     "radial": 7
+    },
+    {
+     "kind": "legs",
+     "type": "paw",
+     "pairs": [
+      {
+       "hip": [
+        0.1,
+        0.44,
+        0.27
+       ],
+       "foot": [
+        0.1,
+        0,
+        0.3
+       ],
+       "s": 0.95
+      },
+      {
+       "hip": [
+        0.11,
+        0.44,
+        -0.3
+       ],
+       "foot": [
+        0.11,
+        0,
+        -0.27
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "manticore",
+   "name": "Letter-of-Marque Manticore",
+   "archetype": "manticore",
+   "tags": ["manticore", "marque", "lion", "mount"],
+   "mount": true,
+   "flies": true,
+   "licenceClass": "house",
+   "origin": "Riders 12.35. A man's face (AD&D) on the great cat, membrane wings, six tail spikes. Probed as greatcat-plus-tail on 2026-11-16. V1235_MANTICORE_JSON V1235_WING_CLEAR",
+   "palette": {
+    "coat": "#c4a05a",
+    "head": "#e0b090",
+    "headDark": "#6a3a28",
+    "eye": "#3a6a28",
+    "membrane": "#8a5a3a",
+    "bone": "#efe3c4",
+    "claw": "#1a1a14"
+   },
+   "parts": [
+    { "kind": "blob", "mat": "coat", "at": [0, 0.54, -0.04], "r": [0.16, 0.16, 0.4] },
+    { "kind": "blob", "mat": "coat", "at": [0, 0.6, 0.24], "r": [0.16, 0.19, 0.17] },
+    { "kind": "tube", "mat": "coat", "pts": [[0, 0.64, 0.32], [0, 0.74, 0.42]], "radii": [0.13, 0.1], "radial": 10 },
+    { "kind": "head", "type": "human", "at": [0, 0.8, 0.5], "s": 1.15 },
+    { "kind": "wings", "type": "membrane", "at": [0.14, 0.78, 0.08], "size": 0.62 },   
+    { "kind": "tail", "mat": "coat", "tipMat": "bone", "root": [0, 0.5, -0.42], "dir": [0, 0.15, -1], "len": 0.85, "segs": 9, "radii": [0.055, 0.016], "tip": "spikes", "tipN": 6 },
+    { "kind": "legs", "type": "paw", "pairs": [
+      { "hip": [0.1, 0.44, 0.27], "foot": [0.1, 0, 0.3], "s": 0.95 },
+      { "hip": [0.11, 0.44, -0.3], "foot": [0.11, 0, -0.27] }
+    ] }
+   ]
+  },
+  {
+   "id": "drake",
+   "name": "Drake / wyvern (winged reptile)",
+   "archetype": "drake",
+   "tags": [
+    "drake",
+    "dragon",
+    "wyvern",
+    "wyrm",
+    "lizard",
+    "salamander",
+    "flyer",
+    "mount"
+   ],
+   "mount": true,
+   "flies": true,
+   "origin": "house starter for Wyrm Blaster, Pac Wyrm, Clover Delve's wyrms",
+   "palette": {
+    "coat": "#3f6a3a",
+    "membrane": "#5a3a2a",
+    "eye": "#ffb020",
+    "antler": "#d8cdb0",
+    "claw": "#1a1a14"
+   },
+   "eyeGlow": 0.6,
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.5,
+      -0.04
+     ],
+     "r": [
+      0.18,
+      0.17,
+      0.42
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.55,
+      0.24
+     ],
+     "r": [
+      0.16,
+      0.17,
+      0.18
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "coat",
+     "pts": [
+      [
+       0,
+       0.6,
+       0.3
+      ],
+      [
+       0,
+       0.74,
+       0.4
+      ],
+      [
+       0,
+       0.85,
+       0.48
+      ]
+     ],
+     "radii": [
+      0.1,
+      0.075,
+      0.06
+     ],
+     "radial": 10
+    },
+    {
+     "kind": "head",
+     "type": "reptile",
+     "at": [
+      0,
+      0.88,
+      0.56
+     ],
+     "s": 1.0
+    },
+    {
+     "kind": "horns",
+     "at": [
+      0.04,
+      0.92,
+      0.5
+     ]
+    },
+    {
+     "kind": "tail",
+     "mat": "coat",
+     "tipMat": "bone",
+     "root": [0, 0.5, -0.44],
+     "dir": [0, -0.15, -1],
+     "len": 0.9,
+     "segs": 10,
+     "radii": [0.07, 0.012],
+     "tip": "spade"
+    },
+    {
+     "kind": "legs",
+     "type": "paw",
+     "pairs": [
+      {
+       "hip": [
+        0.11,
+        0.4,
+        0.24
+       ],
+       "foot": [
+        0.13,
+        0,
+        0.3
+       ],
+       "s": 0.9
+      },
+      {
+       "hip": [
+        0.12,
+        0.4,
+        -0.28
+       ],
+       "foot": [
+        0.13,
+        0,
+        -0.26
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "wings",
+     "type": "membrane",
+     "at": [
+      0.14,
+      0.68,
+      0.14
+     ],
+     "size": 1.0
+    }
+   ]
+  },
+  {
+   "id": "serpent",
+   "name": "Serpent / wyrm (no legs)",
+   "archetype": "serpent",
+   "tags": [
+    "serpent",
+    "snake",
+    "wyrm",
+    "worm",
+    "naga",
+    "eel"
+   ],
+   "origin": "house starter for Wyrm Blaster / Pac Wyrm",
+   "palette": {
+    "coat": "#5a7a3a",
+    "eye": "#ffd040"
+   },
+   "parts": [
+    {
+     "kind": "tube",
+     "mat": "coat",
+     "pts": [
+      [
+       0,
+       0.07,
+       -0.8
+      ],
+      [
+       0.25,
+       0.08,
+       -0.45
+      ],
+      [
+       -0.2,
+       0.09,
+       -0.1
+      ],
+      [
+       0.1,
+       0.25,
+       0.25
+      ],
+      [
+       0,
+       0.6,
+       0.4
+      ],
+      [
+       0,
+       0.82,
+       0.5
+      ]
+     ],
+     "radii": [
+      0.02,
+      0.07,
+      0.085,
+      0.085,
+      0.07,
+      0.06
+     ],
+     "radial": 10
+    },
+    {
+     "kind": "head",
+     "type": "reptile",
+     "at": [
+      0,
+      0.86,
+      0.58
+     ],
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "id": "fish",
+   "name": "Fish",
+   "archetype": "fish",
+   "tags": [
+    "fish",
+    "carp",
+    "koi",
+    "shark",
+    "puddlefish",
+    "salmon"
+   ],
+   "grounded": false,
+   "origin": "house starter for PuddleFish Saga, Tidal Genesis",
+   "palette": {
+    "coat": "#d88a3a",
+    "membrane": "#e8b060",
+    "eye": "#101010"
+   },
+   "width": 1.6,
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "r": [
+      0.14,
+      0.3,
+      0.55
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "eye",
+     "at": [
+      0.1,
+      0.58,
+      0.38
+     ],
+     "r": [
+      0.03,
+      0.03,
+      0.03
+     ],
+     "mirror": true
+    },
+    {
+     "kind": "fin",
+     "mat": "membrane",
+     "plane": "yz",
+     "at": [
+      0,
+      0.5,
+      -0.52
+     ],
+     "centre": [
+      0,
+      0
+     ],
+     "outline": [
+      [
+       0.05,
+       0
+      ],
+      [
+       0.38,
+       -0.32
+      ],
+      [
+       0.05,
+       -0.22
+      ],
+      [
+       -0.05,
+       -0.22
+      ],
+      [
+       -0.38,
+       -0.32
+      ],
+      [
+       -0.05,
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "fin",
+     "mat": "membrane",
+     "plane": "yz",
+     "at": [
+      0,
+      0.78,
+      0
+     ],
+     "centre": [
+      0,
+      0
+     ],
+     "outline": [
+      [
+       0,
+       0.2
+      ],
+      [
+       0.18,
+       -0.1
+      ],
+      [
+       0,
+       -0.3
+      ],
+      [
+       0,
+       0.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "penguin",
+   "name": "Penguin (flightless bird, upright)",
+   "archetype": "bird",
+   "tags": [
+    "penguin",
+    "auk",
+    "puffin",
+    "seabird"
+   ],
+   "origin": "house starter for Penguin Game",
+   "upright": true,
+   "palette": {
+    "coat": "#f2f2ee",
+    "featherDark": "#1a1c22",
+    "headDark": "#1a1c22",
+    "beak": "#e8a020",
+    "leg": "#e8a020",
+    "eye": "#101010"
+   },
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "featherDark",
+     "at": [
+      0,
+      0.45,
+      -0.03
+     ],
+     "r": [
+      0.2,
+      0.42,
+      0.18
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.43,
+      0.04
+     ],
+     "r": [
+      0.17,
+      0.36,
+      0.14
+     ]
+    },
+    {
+     "kind": "head",
+     "type": "penguin",
+     "at": [
+      0,
+      0.9,
+      0.02
+     ],
+     "s": 1.1
+    },
+    {
+     "kind": "legs",
+     "type": "stub",
+     "pairs": [
+      {
+       "hip": [
+        0.07,
+        0.08,
+        0.02
+       ],
+       "foot": [
+        0.08,
+        0,
+        0.04
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "wings",
+     "type": "flipper",
+     "at": [
+      0.17,
+      0.62,
+      0.0
+     ],
+     "size": 0.75
+    }
+   ]
+  },
+  {
+   "id": "beetle",
+   "name": "Beetle / insect (six legs)",
+   "archetype": "insect",
+   "tags": [
+    "beetle",
+    "insect",
+    "bug",
+    "ant",
+    "spider",
+    "scarab",
+    "mantis",
+    "mount"
+   ],
+   "mount": true,
+   "origin": "house starter for Spiracle and the Riders stag-beetle mounts",
+   "palette": {
+    "shell": "#2a3a5a",
+    "leg": "#1a1a20",
+    "antler": "#2a2a30",
+    "eye": "#c0d040"
+   },
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "shell",
+     "at": [
+      0,
+      0.5,
+      -0.08
+     ],
+     "r": [
+      0.24,
+      0.24,
+      0.42
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "shell",
+     "at": [
+      0,
+      0.52,
+      0.32
+     ],
+     "r": [
+      0.15,
+      0.14,
+      0.13
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "shell",
+     "at": [
+      0,
+      0.56,
+      0.47
+     ],
+     "r": [
+      0.09,
+      0.09,
+      0.08
+     ]
+    },
+    {
+     "kind": "horns",
+     "at": [
+      0.03,
+      0.62,
+      0.52
+     ],
+     "s": 3.0
+    },
+    {
+     "kind": "legs",
+     "type": "insect",
+     "pairs": [
+      {
+       "hip": [
+        0.12,
+        0.4,
+        0.25
+       ],
+       "foot": [
+        0.32,
+        0,
+        0.42
+       ]
+      },
+      {
+       "hip": [
+        0.14,
+        0.4,
+        0.0
+       ],
+       "foot": [
+        0.36,
+        0,
+        0.0
+       ]
+      },
+      {
+       "hip": [
+        0.12,
+        0.4,
+        -0.25
+       ],
+       "foot": [
+        0.32,
+        0,
+        -0.42
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bear",
+   "name": "Bear",
+   "archetype": "quadruped",
+   "tags": [
+    "bear",
+    "bruin",
+    "grizzly",
+    "mount"
+   ],
+   "mount": true,
+   "origin": "gap table 2026-11-16 (polyasset forms gaps); from greatcat with heavy legs",
+   "stops": [
+    "#1e140c",
+    "#34241a",
+    "#4a3426",
+    "#5e4434",
+    "#7a5c48",
+    "#9a7a64"
+   ],
+   "palette": {
+    "eye": "#101010",
+    "claw": "#1a1410",
+    "hoof": "#2a2018"
+   },
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.52,
+      -0.02
+     ],
+     "r": [
+      0.22,
+      0.22,
+      0.4
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.6,
+      0.2
+     ],
+     "r": [
+      0.2,
+      0.22,
+      0.2
+     ]
+    },
+    {
+     "kind": "head",
+     "type": "bear",
+     "at": [
+      0,
+      0.72,
+      0.46
+     ],
+     "s": 1.3
+    },
+    {
+     "kind": "legs",
+     "type": "heavy",
+     "pairs": [
+      {
+       "hip": [
+        0.12,
+        0.42,
+        0.24
+       ],
+       "foot": [
+        0.12,
+        0,
+        0.27
+       ]
+      },
+      {
+       "hip": [
+        0.13,
+        0.42,
+        -0.26
+       ],
+       "foot": [
+        0.13,
+        0,
+        -0.28
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boar",
+   "name": "Boar (war boar)",
+   "archetype": "quadruped",
+   "tags": [
+    "boar",
+    "hog",
+    "warboar",
+    "mount"
+   ],
+   "mount": true,
+   "origin": "gap table 2026-11-16 (polyasset forms gaps); from horse with the pig head and tusks",
+   "stops": [
+    "#1a1614",
+    "#2e2622",
+    "#423632",
+    "#584a44",
+    "#706058",
+    "#8e7e74"
+   ],
+   "palette": {
+    "antler": "#e8e0d0",
+    "hoof": "#1a1410",
+    "eye": "#201010"
+   },
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.55,
+      -0.02
+     ],
+     "r": [
+      0.18,
+      0.2,
+      0.4
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.66,
+      0.18
+     ],
+     "r": [
+      0.17,
+      0.22,
+      0.18
+     ]
+    },
+    {
+     "kind": "head",
+     "type": "pig",
+     "at": [
+      0,
+      0.64,
+      0.46
+     ],
+     "s": 1.2
+    },
+    {
+     "kind": "tube",
+     "mat": "antler",
+     "pts": [
+      [
+       0.045,
+       0.6,
+       0.6
+      ],
+      [
+       0.09,
+       0.66,
+       0.68
+      ],
+      [
+       0.08,
+       0.76,
+       0.7
+      ]
+     ],
+     "radii": [
+      0.022,
+      0.014,
+      0.003
+     ],
+     "mirror": true
+    },
+    {
+     "kind": "legs",
+     "type": "hoof",
+     "pairs": [
+      {
+       "hip": [
+        0.09,
+        0.4,
+        0.24
+       ],
+       "foot": [
+        0.09,
+        0,
+        0.26
+       ],
+       "s": 0.9
+      },
+      {
+       "hip": [
+        0.1,
+        0.4,
+        -0.28
+       ],
+       "foot": [
+        0.1,
+        0,
+        -0.3
+       ],
+       "s": 0.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pig",
+   "name": "Pig",
+   "archetype": "quadruped",
+   "tags": [
+    "pig",
+    "swine",
+    "sow",
+    "piglet"
+   ],
+   "origin": "gap table 2026-11-16 (polyasset forms gaps); from horse with the pig head",
+   "stops": [
+    "#6a3a3a",
+    "#8a5050",
+    "#a86a66",
+    "#c4847e",
+    "#dca29a",
+    "#f0c4bc"
+   ],
+   "palette": {
+    "hoof": "#4a3030",
+    "eye": "#201010"
+   },
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.55,
+      0
+     ],
+     "r": [
+      0.24,
+      0.3,
+      0.42
+     ]
+    },
+    {
+     "kind": "head",
+     "type": "pig",
+     "at": [
+      0,
+      0.62,
+      0.46
+     ],
+     "s": 1.4
+    },
+    {
+     "kind": "tube",
+     "mat": "coat",
+     "pts": [
+      [
+       0,
+       0.6,
+       -0.42
+      ],
+      [
+       0.04,
+       0.66,
+       -0.5
+      ],
+      [
+       -0.02,
+       0.7,
+       -0.52
+      ]
+     ],
+     "radii": [
+      0.02,
+      0.014,
+      0.006
+     ],
+     "radial": 6
+    },
+    {
+     "kind": "legs",
+     "type": "hoof",
+     "pairs": [
+      {
+       "hip": [
+        0.12,
+        0.35,
+        0.24
+       ],
+       "foot": [
+        0.12,
+        0,
+        0.26
+       ],
+       "s": 0.9
+      },
+      {
+       "hip": [
+        0.12,
+        0.35,
+        -0.26
+       ],
+       "foot": [
+        0.12,
+        0,
+        -0.28
+       ],
+       "s": 0.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cow",
+   "name": "Cow / ox / aurochs",
+   "archetype": "quadruped",
+   "tags": [
+    "cow",
+    "ox",
+    "bull",
+    "aurochs",
+    "cattle",
+    "buffalo",
+    "bison"
+   ],
+   "origin": "gap table 2026-11-16 (polyasset forms gaps); from horse with horns",
+   "stops": [
+    "#1a1a1a",
+    "#3a3330",
+    "#6a5e58",
+    "#a09890",
+    "#d0c8c0",
+    "#f0ece8"
+   ],
+   "palette": {
+    "antler": "#d8cdb0",
+    "hoof": "#1a1410",
+    "eye": "#101010"
+   },
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.6,
+      -0.02
+     ],
+     "r": [
+      0.2,
+      0.22,
+      0.42
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "coat",
+     "pts": [
+      [
+       0,
+       0.66,
+       0.32
+      ],
+      [
+       0,
+       0.76,
+       0.44
+      ]
+     ],
+     "radii": [
+      0.13,
+      0.09
+     ],
+     "radial": 10
+    },
+    {
+     "kind": "head",
+     "type": "horse",
+     "at": [
+      0,
+      0.82,
+      0.52
+     ],
+     "s": 1.0
+    },
+    {
+     "kind": "horns",
+     "at": [
+      0.05,
+      0.88,
+      0.5
+     ],
+     "s": 0.9
+    },
+    {
+     "kind": "tube",
+     "mat": "coat",
+     "pts": [
+      [
+       0,
+       0.66,
+       -0.44
+      ],
+      [
+       0,
+       0.4,
+       -0.5
+      ],
+      [
+       0,
+       0.22,
+       -0.48
+      ]
+     ],
+     "radii": [
+      0.025,
+      0.02,
+      0.012
+     ],
+     "radial": 6
+    },
+    {
+     "kind": "legs",
+     "type": "hoof",
+     "pairs": [
+      {
+       "hip": [
+        0.11,
+        0.48,
+        0.27
+       ],
+       "foot": [
+        0.11,
+        0,
+        0.29
+       ]
+      },
+      {
+       "hip": [
+        0.12,
+        0.48,
+        -0.29
+       ],
+       "foot": [
+        0.12,
+        0,
+        -0.31
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elephant",
+   "name": "Elephant / mammoth",
+   "archetype": "quadruped",
+   "tags": [
+    "elephant",
+    "mammoth",
+    "warelephant",
+    "mastodon",
+    "mount"
+   ],
+   "mount": true,
+   "origin": "gap table 2026-11-16 (polyasset forms gaps); from horse with heavy legs, trunk and tusks",
+   "stops": [
+    "#2a2a2c",
+    "#3e3e42",
+    "#55555a",
+    "#6c6c72",
+    "#86868c",
+    "#a6a6ac"
+   ],
+   "palette": {
+    "antler": "#e8e0d0",
+    "eye": "#101010",
+    "hoof": "#3a3a3c"
+   },
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.57,
+      -0.02
+     ],
+     "r": [
+      0.26,
+      0.24,
+      0.42
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.76,
+      0.4
+     ],
+     "r": [
+      0.16,
+      0.17,
+      0.14
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0.17,
+      0.76,
+      0.36
+     ],
+     "r": [
+      0.02,
+      0.15,
+      0.12
+     ],
+     "mirror": true
+    },
+    {
+     "kind": "blob",
+     "mat": "eye",
+     "at": [
+      0.11,
+      0.8,
+      0.5
+     ],
+     "r": [
+      0.012,
+      0.012,
+      0.012
+     ],
+     "mirror": true
+    },
+    {
+     "kind": "tube",
+     "mat": "coat",
+     "pts": [
+      [
+       0,
+       0.72,
+       0.52
+      ],
+      [
+       0,
+       0.5,
+       0.62
+      ],
+      [
+       0,
+       0.25,
+       0.6
+      ],
+      [
+       0,
+       0.1,
+       0.66
+      ]
+     ],
+     "radii": [
+      0.06,
+      0.045,
+      0.03,
+      0.02
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "antler",
+     "pts": [
+      [
+       0.06,
+       0.66,
+       0.5
+      ],
+      [
+       0.08,
+       0.56,
+       0.64
+      ],
+      [
+       0.07,
+       0.6,
+       0.76
+      ]
+     ],
+     "radii": [
+      0.02,
+      0.014,
+      0.004
+     ],
+     "mirror": true
+    },
+    {
+     "kind": "legs",
+     "type": "heavy",
+     "pairs": [
+      {
+       "hip": [
+        0.15,
+        0.48,
+        0.25
+       ],
+       "foot": [
+        0.15,
+        0,
+        0.27
+       ],
+       "s": 1.1
+      },
+      {
+       "hip": [
+        0.15,
+        0.48,
+        -0.28
+       ],
+       "foot": [
+        0.15,
+        0,
+        -0.3
+       ],
+       "s": 1.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "owl",
+   "name": "Owl",
+   "archetype": "bird",
+   "tags": [
+    "owl",
+    "night bird",
+    "flyer"
+   ],
+   "flies": true,
+   "upright": true,
+   "origin": "gap table 2026-11-16 (polyasset forms gaps); from roc with the owl head",
+   "stops": [
+    "#2a2016",
+    "#463626",
+    "#6a5238",
+    "#8e7050",
+    "#b29470",
+    "#dccaa8"
+   ],
+   "palette": {
+    "beak": "#3a3020",
+    "eye": "#f0c020",
+    "claw": "#1a1410",
+    "leg": "#8a7050"
+   },
+   "eyeGlow": 0.4,
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "feather",
+     "at": [
+      0,
+      0.47,
+      0
+     ],
+     "r": [
+      0.2,
+      0.32,
+      0.2
+     ]
+    },
+    {
+     "kind": "head",
+     "type": "owl",
+     "at": [
+      0,
+      0.84,
+      0.03
+     ],
+     "s": 1.0
+    },
+    {
+     "kind": "fan",
+     "mat": "feather",
+     "at": [
+      0,
+      0.22,
+      -0.14
+     ],
+     "n": 5,
+     "len": 0.2,
+     "spread": 20,
+     "droop": -0.9
+    },
+    {
+     "kind": "legs",
+     "type": "eagle",
+     "pivot": "talons",
+     "hip": [
+      0,
+      0.18,
+      0.05
+     ],
+     "pairs": [
+      {
+       "hip": [
+        0.06,
+        0.14,
+        0.05
+       ],
+       "foot": [
+        0.07,
+        0,
+        0.09
+       ],
+       "s": 0.8
+      }
+     ]
+    },
+    {
+     "kind": "wings",
+     "type": "feather",
+     "at": [
+      0.18,
+      0.62,
+      0.0
+     ],
+     "size": 0.75
+    }
+   ]
+  },
+  {
+   "id": "rat",
+   "name": "Rat (giant rat)",
+   "archetype": "small-mammal",
+   "tags": [
+    "rat",
+    "mouse",
+    "vermin",
+    "squirrel"
+   ],
+   "origin": "gap table 2026-11-16 (polyasset forms gaps); from wolf",
+   "stops": [
+    "#1e1c1a",
+    "#33302c",
+    "#4a4540",
+    "#625c56",
+    "#7e7770",
+    "#a29a92"
+   ],
+   "palette": {
+    "eye": "#100808",
+    "claw": "#a07070"
+   },
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.42,
+      -0.05
+     ],
+     "r": [
+      0.2,
+      0.26,
+      0.42
+     ]
+    },
+    {
+     "kind": "head",
+     "type": "canine",
+     "at": [
+      0,
+      0.62,
+      0.46
+     ],
+     "s": 1.8
+    },
+    {
+     "kind": "tube",
+     "mat": "claw",
+     "pts": [
+      [
+       0,
+       0.4,
+       -0.45
+      ],
+      [
+       0,
+       0.2,
+       -0.8
+      ],
+      [
+       0,
+       0.05,
+       -1.0
+      ]
+     ],
+     "radii": [
+      0.03,
+      0.015,
+      0.004
+     ],
+     "radial": 6
+    },
+    {
+     "kind": "legs",
+     "type": "paw",
+     "pairs": [
+      {
+       "hip": [
+        0.1,
+        0.3,
+        0.22
+       ],
+       "foot": [
+        0.1,
+        0,
+        0.25
+       ],
+       "s": 0.8
+      },
+      {
+       "hip": [
+        0.12,
+        0.3,
+        -0.28
+       ],
+       "foot": [
+        0.12,
+        0,
+        -0.25
+       ],
+       "s": 0.85
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frog",
+   "name": "Frog / toad",
+   "archetype": "amphibian",
+   "tags": [
+    "frog",
+    "toad",
+    "newt"
+   ],
+   "origin": "gap table 2026-11-16 (polyasset forms gaps); from drake",
+   "stops": [
+    "#14301a",
+    "#1e4626",
+    "#2c5e34",
+    "#3e7a44",
+    "#5a9a56",
+    "#8ac070"
+   ],
+   "palette": {
+    "eye": "#d0b020"
+   },
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.45,
+      -0.05
+     ],
+     "r": [
+      0.3,
+      0.3,
+      0.36
+     ]
+    },
+    {
+     "kind": "head",
+     "type": "frog",
+     "at": [
+      0,
+      0.72,
+      0.28
+     ],
+     "s": 1.6
+    },
+    {
+     "kind": "legs",
+     "type": "paw",
+     "pairs": [
+      {
+       "hip": [
+        0.18,
+        0.35,
+        0.25
+       ],
+       "foot": [
+        0.22,
+        0,
+        0.35
+       ],
+       "s": 0.7
+      }
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "coat",
+     "pts": [
+      [
+       0.22,
+       0.35,
+       -0.25
+      ],
+      [
+       0.36,
+       0.2,
+       -0.1
+      ],
+      [
+       0.3,
+       0.03,
+       0.1
+      ]
+     ],
+     "radii": [
+      0.07,
+      0.05,
+      0.03
+     ],
+     "mirror": true
+    },
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0.3,
+      0.012,
+      0.16
+     ],
+     "r": [
+      0.06,
+      0.012,
+      0.08
+     ],
+     "mirror": true
+    }
+   ]
+  },
+  {
+   "id": "bee",
+   "name": "Bee / wasp (giant)",
+   "archetype": "insect-flyer",
+   "tags": [
+    "bee",
+    "wasp",
+    "hornet",
+    "moth",
+    "fly",
+    "flyer"
+   ],
+   "flies": true,
+   "origin": "gap table 2026-11-16 (polyasset forms gaps); from beetle with membrane wings",
+   "stops": [
+    "#141008",
+    "#2a2010",
+    "#6a4e10",
+    "#a87a10",
+    "#d8a820",
+    "#f4d050"
+   ],
+   "palette": {
+    "coatDark": "#141008",
+    "membrane": "#c8d8e8",
+    "leg": "#141008",
+    "antler": "#141008",
+    "eye": "#201010"
+   },
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.6,
+      0.15
+     ],
+     "r": [
+      0.14,
+      0.14,
+      0.14
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.55,
+      -0.22
+     ],
+     "r": [
+      0.17,
+      0.17,
+      0.3
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "coatDark",
+     "at": [
+      0,
+      0.55,
+      -0.15
+     ],
+     "r": [
+      0.175,
+      0.175,
+      0.04
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "coatDark",
+     "at": [
+      0,
+      0.55,
+      -0.3
+     ],
+     "r": [
+      0.172,
+      0.172,
+      0.04
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "coatDark",
+     "at": [
+      0,
+      0.68,
+      0.32
+     ],
+     "r": [
+      0.1,
+      0.1,
+      0.09
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "eye",
+     "at": [
+      0.07,
+      0.7,
+      0.36
+     ],
+     "r": [
+      0.04,
+      0.05,
+      0.04
+     ],
+     "mirror": true
+    },
+    {
+     "kind": "horns",
+     "at": [
+      0.03,
+      0.74,
+      0.35
+     ],
+     "s": 1.5
+    },
+    {
+     "kind": "legs",
+     "type": "insect",
+     "pairs": [
+      {
+       "hip": [
+        0.08,
+        0.5,
+        0.2
+       ],
+       "foot": [
+        0.25,
+        0,
+        0.32
+       ]
+      },
+      {
+       "hip": [
+        0.09,
+        0.5,
+        0.12
+       ],
+       "foot": [
+        0.28,
+        0,
+        0.12
+       ]
+      },
+      {
+       "hip": [
+        0.08,
+        0.5,
+        0.04
+       ],
+       "foot": [
+        0.25,
+        0,
+        -0.08
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "wings",
+     "type": "membrane",
+     "at": [
+      0.1,
+      0.72,
+      0.12
+     ],
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "id": "splice-heron",
+   "name": "Splice Heron (space roc)",
+   "archetype": "bird",
+   "tags": [
+    "bird",
+    "heron",
+    "space",
+    "flyer",
+    "mount",
+    "escort"
+   ],
+   "mount": true,
+   "flies": true,
+   "origin": "DPS Voidcut 0.67 (sci-fi reskin of house roc; 3D counterpart in Voidcut models)",
+   "palette": {
+    "beak": "#ffd166",
+    "eye": "#7ffce8",
+    "claw": "#101820",
+    "leg": "#5e7a8c"
+   },
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "feather",
+     "at": [
+      0,
+      0.59,
+      -0.02
+     ],
+     "r": [
+      0.23,
+      0.19,
+      0.42
+     ],
+     "rot": [
+      -0.28,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "feather",
+     "at": [
+      0,
+      0.63,
+      0.28
+     ],
+     "r": [
+      0.19,
+      0.19,
+      0.19
+     ],
+     "rot": [
+      -0.4,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "feather",
+     "pts": [
+      [
+       0,
+       0.66,
+       0.3
+      ],
+      [
+       0,
+       0.8,
+       0.4
+      ],
+      [
+       0,
+       0.88,
+       0.47
+      ]
+     ],
+     "radii": [
+      0.15,
+      0.11,
+      0.085
+     ]
+    },
+    {
+     "kind": "hackles",
+     "from": [
+      0,
+      0.9,
+      0.46
+     ],
+     "to": [
+      0,
+      0.72,
+      0.3
+     ],
+     "n": 6
+    },
+    {
+     "kind": "head",
+     "type": "eagle",
+     "at": [
+      0,
+      0.9,
+      0.52
+     ]
+    },
+    {
+     "kind": "fan",
+     "mat": "feather",
+     "at": [
+      0,
+      0.5,
+      -0.36
+     ],
+     "n": 7,
+     "len": 0.36,
+     "spread": 36
+    },
+    {
+     "kind": "legs",
+     "type": "eagle",
+     "pivot": "talons",
+     "hip": [
+      0,
+      0.45,
+      0.06
+     ],
+     "pairs": [
+      {
+       "hip": [
+        0.12,
+        0.38,
+        0.07
+       ],
+       "foot": [
+        0.13,
+        0,
+        0.12
+       ],
+       "thigh": [
+        0.085,
+        0.12,
+        0.1
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "wings",
+     "type": "feather",
+     "at": [
+      0.17,
+      0.7,
+      0.16
+     ],
+     "size": 1.08
+    }
+   ],
+   "stops": [
+    "#0b1c26",
+    "#17394a",
+    "#27677a",
+    "#39a7a3",
+    "#8fe3d2",
+    "#ffd166"
+   ]
+  },
+  {
+   "id": "caption-roc",
+   "name": "Caption Roc (space great eagle)",
+   "archetype": "bird",
+   "tags": [
+    "bird",
+    "roc",
+    "space",
+    "flyer",
+    "mount",
+    "elite"
+   ],
+   "mount": true,
+   "flies": true,
+   "origin": "DPS Voidcut 0.67 (sci-fi reskin of house roc; 3D counterpart in Voidcut models)",
+   "palette": {
+    "beak": "#ffd166",
+    "eye": "#c2a4ff",
+    "claw": "#16101f",
+    "leg": "#66548c"
+   },
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "feather",
+     "at": [
+      0,
+      0.59,
+      -0.02
+     ],
+     "r": [
+      0.23,
+      0.19,
+      0.42
+     ],
+     "rot": [
+      -0.28,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "feather",
+     "at": [
+      0,
+      0.63,
+      0.28
+     ],
+     "r": [
+      0.19,
+      0.19,
+      0.19
+     ],
+     "rot": [
+      -0.4,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "feather",
+     "pts": [
+      [
+       0,
+       0.66,
+       0.3
+      ],
+      [
+       0,
+       0.8,
+       0.4
+      ],
+      [
+       0,
+       0.88,
+       0.47
+      ]
+     ],
+     "radii": [
+      0.15,
+      0.11,
+      0.085
+     ]
+    },
+    {
+     "kind": "hackles",
+     "from": [
+      0,
+      0.9,
+      0.46
+     ],
+     "to": [
+      0,
+      0.72,
+      0.3
+     ],
+     "n": 6
+    },
+    {
+     "kind": "head",
+     "type": "eagle",
+     "at": [
+      0,
+      0.9,
+      0.52
+     ]
+    },
+    {
+     "kind": "fan",
+     "mat": "feather",
+     "at": [
+      0,
+      0.5,
+      -0.36
+     ],
+     "n": 7,
+     "len": 0.36,
+     "spread": 36
+    },
+    {
+     "kind": "legs",
+     "type": "eagle",
+     "pivot": "talons",
+     "hip": [
+      0,
+      0.45,
+      0.06
+     ],
+     "pairs": [
+      {
+       "hip": [
+        0.12,
+        0.38,
+        0.07
+       ],
+       "foot": [
+        0.13,
+        0,
+        0.12
+       ],
+       "thigh": [
+        0.085,
+        0.12,
+        0.1
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "wings",
+     "type": "feather",
+     "at": [
+      0.17,
+      0.7,
+      0.16
+     ],
+     "size": 1.28
+    }
+   ],
+   "stops": [
+    "#160f2e",
+    "#2c1e52",
+    "#51377f",
+    "#7c4dff",
+    "#c2a4ff",
+    "#ffd166"
+   ]
+  },
+  {
+   "id": "spur-skimmer",
+   "name": "Spur Skimmer (space batbird)",
+   "archetype": "bat",
+   "tags": [
+    "bat",
+    "bird",
+    "space",
+    "flyer",
+    "skimmer"
+   ],
+   "mount": true,
+   "flies": true,
+   "origin": "DPS Voidcut 0.67 (sci-fi reskin of house batbeast; 3D counterpart in Voidcut models)",
+   "palette": {
+    "coat": "#16232e",
+    "membrane": "#1f4a5e",
+    "rim": "#7fe7ff",
+    "eye": "#ffd166",
+    "claw": "#0c0c10"
+   },
+   "eyeGlow": 0.5,
+   "parts": [
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.5,
+      -0.02
+     ],
+     "r": [
+      0.17,
+      0.18,
+      0.34
+     ]
+    },
+    {
+     "kind": "blob",
+     "mat": "coat",
+     "at": [
+      0,
+      0.55,
+      0.22
+     ],
+     "r": [
+      0.16,
+      0.18,
+      0.17
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "coat",
+     "pts": [
+      [
+       0,
+       0.6,
+       0.3
+      ],
+      [
+       0,
+       0.7,
+       0.4
+      ]
+     ],
+     "radii": [
+      0.12,
+      0.1
+     ],
+     "radial": 10
+    },
+    {
+     "kind": "head",
+     "type": "bat",
+     "at": [
+      0,
+      0.74,
+      0.46
+     ],
+     "s": 1.0
+    },
+    {
+     "kind": "legs",
+     "type": "hoof",
+     "pairs": [
+      {
+       "hip": [
+        0.1,
+        0.42,
+        0.25
+       ],
+       "foot": [
+        0.1,
+        0,
+        0.27
+       ],
+       "s": 0.85
+      },
+      {
+       "hip": [
+        0.1,
+        0.42,
+        -0.24
+       ],
+       "foot": [
+        0.1,
+        0,
+        -0.27
+       ],
+       "s": 0.85
+      }
+     ]
+    },
+    {
+     "kind": "tube",
+     "mat": "coat",
+     "pts": [
+      [
+       0,
+       0.5,
+       -0.34
+      ],
+      [
+       0,
+       0.44,
+       -0.46
+      ],
+      [
+       0,
+       0.4,
+       -0.52
+      ]
+     ],
+     "radii": [
+      0.03,
+      0.02,
+      0.004
+     ],
+     "radial": 6
+    },
+    {
+     "kind": "wings",
+     "type": "membrane",
+     "at": [
+      0.13,
+      0.64,
+      0.16
+     ],
+     "size": 0.78
+    }
+   ],
+   "stops": [
+    "#101820",
+    "#1c2b3a",
+    "#28506b",
+    "#2e9db4",
+    "#7fe7ff",
+    "#f2f7ff"
+   ]
+  },
+  {
+   "id": "dragon",
+   "name": "True Dragon (four legs, membrane wings, spade tail)",
+   "archetype": "dragon",
+   "tags": ["dragon", "flyer", "breather", "tail"],
+   "mount": false,
+   "flies": true,
+   "origin": "Riders 12.46 (V1246_FLYING_DRAGONS). Fox-Davies 1909 + SRD 3.5e True Dragon: 4 legs, 2 membrane wings, prehensile spade tail.",
+   "palette": {
+    "coat": "#3a5a48",
+    "membrane": "#5a2a2a",
+    "eye": "#ffd040",
+    "antler": "#d8cdb0",
+    "bone": "#d8cdb0",
+    "claw": "#181814"
+   },
+   "eyeGlow": 0.7,
+   "parts": [
+    { "kind": "blob", "mat": "coat", "at": [0, 0.5, -0.05], "r": [0.2, 0.18, 0.44] },
+    { "kind": "blob", "mat": "coat", "at": [0, 0.56, 0.26], "r": [0.18, 0.19, 0.2] },
+    { "kind": "tube", "mat": "coat", "pts": [[0, 0.62, 0.32], [0, 0.78, 0.44], [0, 0.9, 0.52]], "radii": [0.11, 0.08, 0.065], "radial": 10 },
+    { "kind": "head", "type": "reptile", "at": [0, 0.92, 0.6], "s": 1.06 },
+    { "kind": "horns", "at": [0.045, 0.96, 0.53], "s": 1.1 },
+    { "kind": "tail", "mat": "coat", "tipMat": "bone", "root": [0, 0.5, -0.46], "dir": [0, -0.1, -1], "len": 1.0, "segs": 10, "radii": [0.075, 0.013], "tip": "spade" },
+    { "kind": "legs", "type": "paw", "pairs": [
+      { "hip": [0.12, 0.4, 0.26], "foot": [0.14, 0, 0.32], "s": 0.95 },
+      { "hip": [0.13, 0.4, -0.3], "foot": [0.14, 0, -0.28], "s": 1.0 }
+    ] },
+    { "kind": "wings", "type": "membrane", "at": [0.16, 0.72, 0.14], "size": 1.12 }
+   ],
+   "stops": ["#1a241e", "#2c3e34", "#3e5848", "#567862", "#789e82", "#a8caa8"]
+  },
+  {
+   "id": "wyvern",
+   "name": "Wyvern (two taloned legs, membrane wings, barbed stinger tail)",
+   "archetype": "wyvern",
+   "tags": ["wyvern", "dragon", "flyer", "talons", "sting"],
+   "mount": false,
+   "flies": true,
+   "origin": "Riders 12.46 (V1246_FLYING_DRAGONS). Fox-Davies 1909 + SRD 3.5e/5e Wyvern: 2 taloned hind legs, 2 membrane wings, venomous tail sting.",
+   "palette": {
+    "coat": "#6a3c28",
+    "membrane": "#3a221c",
+    "leg": "#4a3424",
+    "eye": "#ffaa28",
+    "antler": "#d8cdb0",
+    "bone": "#e6d8b4",
+    "claw": "#181410"
+   },
+   "eyeGlow": 0.7,
+   "parts": [
+    { "kind": "blob", "mat": "coat", "at": [0, 0.54, -0.04], "r": [0.17, 0.17, 0.36], "rot": [-0.26, 0, 0] },
+    { "kind": "blob", "mat": "coat", "at": [0, 0.62, 0.2], "r": [0.15, 0.17, 0.17], "rot": [-0.35, 0, 0] },
+    { "kind": "tube", "mat": "coat", "pts": [[0, 0.66, 0.26], [0, 0.8, 0.38], [0, 0.9, 0.46]], "radii": [0.095, 0.07, 0.055], "radial": 10 },
+    { "kind": "head", "type": "reptile", "at": [0, 0.91, 0.54], "s": 0.96 },
+    { "kind": "horns", "at": [0.04, 0.95, 0.48], "s": 0.95 },
+    { "kind": "tail", "mat": "coat", "tipMat": "bone", "root": [0, 0.46, -0.36], "dir": [0, -0.1, -1], "len": 0.95, "segs": 10, "radii": [0.065, 0.014], "tip": "sting" },
+    { "kind": "legs", "type": "eagle", "pivot": "talons", "hip": [0, 0.44, 0.02], "pairs": [
+      { "hip": [0.11, 0.38, 0.02], "foot": [0.13, 0, 0.08], "thigh": [0.08, 0.12, 0.1], "thighMat": "coat" }
+    ] },
+    { "kind": "wings", "type": "membrane", "at": [0.14, 0.73, 0.14], "size": 1.08 }
+   ],
+   "stops": ["#281610", "#48281c", "#6a3c28", "#8c5438", "#b0724c", "#d8a074"]
+  },
+  {
+   "id": "amphiptere",
+   "name": "Amphiptere (legless winged serpent with feathered wings)",
+   "archetype": "amphiptere",
+   "tags": ["amphiptere", "dragon", "serpent", "flyer", "feathered"],
+   "mount": false,
+   "flies": true,
+   "origin": "Riders 12.46 (V1246_FLYING_DRAGONS). Topsell 1608 + European heraldry: limbless winged serpent with feathered wings.",
+   "palette": {
+    "coat": "#8a6e28",
+    "wing": "#c9a84c",
+    "eye": "#ffe066",
+    "bone": "#efe3c4",
+    "claw": "#1a1814"
+   },
+   "eyeGlow": 0.75,
+   "parts": [
+    { "kind": "tube", "mat": "coat", "pts": [[0, 0.06, -0.5], [0.15, 0.065, -0.22], [-0.1, 0.16, 0], [0.04, 0.5, 0.14], [0, 0.74, 0.28], [0, 0.88, 0.4]], "radii": [0.055, 0.065, 0.08, 0.09, 0.075, 0.058], "radial": 10 },
+    { "kind": "blob", "mat": "coat", "at": [0, 0.54, 0.1], "r": [0.13, 0.13, 0.2] },
+    { "kind": "hackles", "from": [0, 0.9, 0.38], "to": [0, 0.68, 0.22], "n": 5, "s": 0.9 },
+    { "kind": "head", "type": "reptile", "at": [0, 0.9, 0.48], "s": 0.94 },
+    { "kind": "tail", "mat": "coat", "tipMat": "bone", "root": [0, 0.09, -0.48], "dir": [0, 0.08, -1], "len": 0.72, "segs": 8, "radii": [0.052, 0.012], "tip": "spade" },
+    { "kind": "wings", "type": "feather", "at": [0.11, 0.72, 0.16], "size": 1.02 }
+   ],
+   "stops": ["#2a200c", "#523e16", "#7a5e22", "#a88432", "#d0aa4c", "#f0d47c"]
+  },
+  {
+   "id": "salamander",
+   "name": "Fire Salamander (four sprawling legs, serpentine tail-slapper, wingless)",
+   "archetype": "salamander",
+   "tags": ["salamander", "reptile", "tail", "walker"],
+   "mount": false,
+   "flies": false,
+   "origin": "Riders 12.46 (V1246_TAIL_FIELD). SRD 3.5e Salamander: wingless fiery reptilian tail-slapper.",
+   "palette": {
+    "coat": "#a8421c",
+    "coatDark": "#4a180c",
+    "eye": "#ffd040",
+    "bone": "#ff9a3c",
+    "claw": "#1a100c"
+   },
+   "eyeGlow": 0.7,
+   "parts": [
+    { "kind": "blob", "mat": "coat", "at": [0, 0.34, -0.05], "r": [0.16, 0.13, 0.4] },
+    { "kind": "blob", "mat": "coat", "at": [0, 0.44, 0.25], "r": [0.15, 0.15, 0.18] },
+    { "kind": "tube", "mat": "coat", "pts": [[0, 0.5, 0.33], [0, 0.7, 0.43], [0, 0.85, 0.5]], "radii": [0.1, 0.08, 0.065], "radial": 10 },
+    { "kind": "head", "type": "reptile", "at": [0, 0.87, 0.58], "s": 0.96 },
+    { "kind": "fin", "mat": "bone", "plane": "yz", "at": [0, 0.44, 0], "centre": [0.04, 0], "outline": [[0, 0.3], [0.12, 0.2], [0.1, 0], [0.09, -0.22], [0.04, -0.36], [0, -0.38], [0, 0.3]] },
+    { "kind": "tail", "mat": "coat", "tipMat": "bone", "root": [0, 0.32, -0.42], "dir": [0, -0.04, -1], "len": 0.88, "segs": 9, "radii": [0.065, 0.014], "tip": "spade" },
+    { "kind": "legs", "type": "paw", "pairs": [
+      { "hip": [0.14, 0.28, 0.24], "foot": [0.21, 0, 0.32], "s": 0.88 },
+      { "hip": [0.14, 0.26, -0.28], "foot": [0.21, 0, -0.24], "s": 0.9 }
+    ] }
+   ],
+   "stops": ["#3a1208", "#682210", "#963418", "#c44c22", "#e87234", "#ffb05c"]
+  },
+  {
+   "id": "squirrel",
+   "name": "Squirrel (bushy upright tail, perked ears, hunched haunches)",
+   "archetype": "small-mammal",
+   "tags": ["squirrel", "mammal", "rodent"],
+   "mount": false,
+   "flies": false,
+   "origin": "Riders 12.47 (V1247_SHELF_GAPS). FORMS_GAPS #1 (18 games).",
+   "palette": {
+    "coat": "#8e5128",
+    "coatDark": "#4c2812",
+    "eye": "#181412",
+    "claw": "#241812"
+   },
+   "parts": [
+    { "kind": "blob", "mat": "coat", "at": [0, 0.34, -0.08], "r": [0.16, 0.17, 0.21] },
+    { "kind": "blob", "mat": "coat", "at": [0, 0.5, 0.08], "r": [0.13, 0.16, 0.17], "rot": [-0.3, 0, 0] },
+    { "kind": "head", "type": "feline", "at": [0, 0.72, 0.22], "s": 0.92 },
+    { "kind": "tube", "mat": "coat", "mirror": true, "pts": [[0.05, 0.78, 0.2], [0.07, 0.9, 0.17]], "radii": [0.025, 0.005], "radial": 6 },
+    { "kind": "tube", "mat": "coat", "pts": [[0, 0.34, -0.24], [0, 0.56, -0.44], [0, 0.86, -0.36], [0, 1.0, -0.18]], "radii": [0.075, 0.13, 0.15, 0.095], "radial": 10 },
+    { "kind": "legs", "type": "paw", "pairs": [
+      { "hip": [0.09, 0.36, 0.14], "foot": [0.1, 0, 0.2], "s": 0.78 },
+      { "hip": [0.12, 0.3, -0.14], "foot": [0.13, 0, -0.08], "s": 0.88 }
+    ] }
+   ],
+   "stops": ["#381c0c", "#5c3014", "#8e5128", "#b46e38", "#d69454", "#f0be82"]
+  },
+  {
+   "id": "moth",
+   "name": "Giant Moth (furry thorax, feathered antennae, broad swept wings)",
+   "archetype": "insect-flyer",
+   "tags": ["moth", "insect", "flyer"],
+   "mount": false,
+   "flies": true,
+   "origin": "Riders 12.47 (V1247_SHELF_GAPS). FORMS_GAPS #11 (8 games; 24 Riders enemies).",
+   "palette": {
+    "coat": "#7c7268",
+    "coatDark": "#3c3632",
+    "membrane": "#b6a690",
+    "bone": "#5e5044",
+    "eye": "#d88a28",
+    "leg": "#3a322c"
+   },
+   "eyeGlow": 0.45,
+   "parts": [
+    { "kind": "blob", "mat": "coat", "at": [0, 0.52, 0.08], "r": [0.15, 0.15, 0.19] },
+    { "kind": "blob", "mat": "coatDark", "at": [0, 0.46, -0.22], "r": [0.12, 0.12, 0.26] },
+    { "kind": "blob", "mat": "coat", "at": [0, 0.58, 0.28], "r": [0.095, 0.095, 0.09] },
+    { "kind": "blob", "mat": "eye", "mirror": true, "at": [0.065, 0.6, 0.33], "r": [0.032, 0.032, 0.025] },
+    { "kind": "tube", "mat": "bone", "mirror": true, "pts": [[0.035, 0.65, 0.33], [0.11, 0.82, 0.42], [0.18, 0.94, 0.46]], "radii": [0.016, 0.024, 0.008], "radial": 6, "flat": 0.45 },
+    { "kind": "legs", "type": "insect", "pairs": [
+      { "hip": [0.11, 0.4, 0.18], "foot": [0.24, 0, 0.24], "s": 0.9 },
+      { "hip": [0.12, 0.4, 0.02], "foot": [0.27, 0, 0.02], "s": 0.9 },
+      { "hip": [0.11, 0.38, -0.14], "foot": [0.25, 0, -0.2], "s": 0.9 }
+    ] },
+    { "kind": "wings", "type": "membrane", "at": [0.12, 0.72, 0.08], "size": 0.9 }
+   ],
+   "stops": ["#24201c", "#484038", "#746a5e", "#9e9080", "#c6b8a4", "#eae0d0"]
+  },
+  {
+   "id": "raven",
+   "name": "Raven (sleek corvid, straight heavy bill, wedge tail, feathered wings)",
+   "archetype": "bird",
+   "tags": ["raven", "crow", "shrike", "bird", "flyer"],
+   "mount": false,
+   "flies": true,
+   "origin": "Riders 12.47 (V1247_SHELF_GAPS). FORMS_GAPS #12 (8 games; closes 12 Verdure shrikes + corvids).",
+   "palette": {
+    "feather": "#202430",
+    "featherDark": "#10121a",
+    "featherLight": "#343e52",
+    "headDark": "#181c28",
+    "wing": "#222836",
+    "wingDark": "#121620",
+    "wingLight": "#3a4458",
+    "beak": "#1e2026",
+    "leg": "#1a1c22",
+    "eye": "#e8c454",
+    "claw": "#0c0e12"
+   },
+   "eyeGlow": 0.4,
+   "parts": [
+    { "kind": "blob", "mat": "feather", "at": [0, 0.52, -0.02], "r": [0.14, 0.16, 0.28], "rot": [-0.36, 0, 0] },
+    { "kind": "blob", "mat": "feather", "at": [0, 0.66, 0.14], "r": [0.12, 0.14, 0.15] },
+    { "kind": "tube", "mat": "feather", "pts": [[0, 0.72, 0.18], [0, 0.84, 0.25]], "radii": [0.08, 0.06], "radial": 8 },
+    { "kind": "head", "type": "penguin", "at": [0, 0.91, 0.29], "s": 0.98 },
+    { "kind": "hackles", "from": [0, 0.84, 0.24], "to": [0, 0.68, 0.15], "n": 4, "s": 0.82 },
+    { "kind": "fan", "mat": "feather", "at": [0, 0.4, -0.26], "n": 7, "spread": 24, "len": 0.36, "width": 0.07 },
+    { "kind": "legs", "type": "eagle", "pivot": "talons", "hip": [0, 0.38, -0.02], "pairs": [
+      { "hip": [0.08, 0.34, -0.02], "foot": [0.09, 0, 0.03], "thigh": [0.065, 0.095, 0.075], "thighMat": "featherDark" }
+    ] },
+    { "kind": "wings", "type": "feather", "at": [0.13, 0.7, 0.08], "size": 0.9 }
+   ],
+   "stops": ["#0c0e14", "#181c28", "#262e40", "#3a4660", "#546484", "#7a8eb2"]
+  },
+  {
+   "id": "crab",
+   "name": "Giant Crab (broad shell carapace, 8 jointed legs, raised twin pincers)",
+   "archetype": "sea-invertebrate",
+   "tags": ["crab", "crustacean", "sea"],
+   "mount": false,
+   "flies": false,
+   "origin": "Riders 12.47 (V1247_SHELF_GAPS). FORMS_GAPS #16 (6 games).",
+   "palette": {
+    "shell": "#a83c24",
+    "coat": "#b8482c",
+    "coatDark": "#5a1c10",
+    "leg": "#8c321c",
+    "eye": "#ffe060",
+    "claw": "#d8603c"
+   },
+   "eyeGlow": 0.4,
+   "parts": [
+    { "kind": "blob", "mat": "shell", "at": [0, 0.44, -0.02], "r": [0.36, 0.16, 0.26] },
+    { "kind": "blob", "mat": "coatDark", "at": [0, 0.34, -0.02], "r": [0.31, 0.09, 0.22] },
+    { "kind": "tube", "mat": "leg", "mirror": true, "pts": [[0.11, 0.56, 0.2], [0.14, 0.72, 0.25]], "radii": [0.018, 0.014], "radial": 6 },
+    { "kind": "blob", "mat": "eye", "mirror": true, "at": [0.14, 0.74, 0.26], "r": [0.032, 0.032, 0.032] },
+    { "kind": "tube", "mat": "shell", "mirror": true, "pts": [[0.24, 0.44, 0.16], [0.44, 0.62, 0.32], [0.34, 0.84, 0.44]], "radii": [0.05, 0.065, 0.085], "radial": 8 },
+    { "kind": "tube", "mat": "claw", "mirror": true, "pts": [[0.34, 0.84, 0.44], [0.22, 0.94, 0.52]], "radii": [0.05, 0.012], "radial": 6 },
+    { "kind": "tube", "mat": "claw", "mirror": true, "pts": [[0.34, 0.82, 0.44], [0.26, 0.76, 0.56]], "radii": [0.04, 0.01], "radial": 6 },
+    { "kind": "legs", "type": "insect", "pairs": [
+      { "hip": [0.28, 0.36, 0.14], "foot": [0.46, 0, 0.24], "s": 1.05 },
+      { "hip": [0.32, 0.36, 0.03], "foot": [0.54, 0, 0.06], "s": 1.05 },
+      { "hip": [0.32, 0.36, -0.09], "foot": [0.52, 0, -0.12], "s": 1.05 },
+      { "hip": [0.26, 0.35, -0.2], "foot": [0.42, 0, -0.3], "s": 1.0 }
+    ] }
+   ],
+   "stops": ["#44140a", "#722414", "#a83c24", "#ce5838", "#ea8058", "#ffb28a"]
+  },
+  {
+   "id": "camel",
+   "name": "Camel (tall dorsal hump, curved desert neck, long hoofed legs)",
+   "archetype": "quadruped-heavy",
+   "tags": ["camel", "desert", "quadruped"],
+   "mount": false,
+   "flies": false,
+   "origin": "Riders 12.47 (V1247_SHELF_GAPS). FORMS_GAPS #18 (6 games including Riders).",
+   "palette": {
+    "coat": "#b8905a",
+    "coatDark": "#6c4e2a",
+    "hoof": "#2a2016",
+    "eye": "#1c1410"
+   },
+   "parts": [
+    { "kind": "blob", "mat": "coat", "at": [0, 0.62, -0.02], "r": [0.18, 0.17, 0.36] },
+    { "kind": "blob", "mat": "coat", "at": [0, 0.86, -0.04], "r": [0.15, 0.18, 0.19] },
+    { "kind": "tube", "mat": "coat", "pts": [[0, 0.62, 0.26], [0, 0.56, 0.4], [0, 0.74, 0.48], [0, 0.92, 0.5]], "radii": [0.11, 0.09, 0.075, 0.065], "radial": 8 },
+    { "kind": "head", "type": "horse", "at": [0, 0.96, 0.54], "s": 0.9 },
+    { "kind": "tube", "mat": "coatDark", "pts": [[0, 0.62, -0.36], [0, 0.44, -0.44], [0, 0.3, -0.46]], "radii": [0.026, 0.018, 0.032], "radial": 6 },
+    { "kind": "legs", "type": "hoof", "pairs": [
+      { "hip": [0.12, 0.5, 0.24], "foot": [0.13, 0, 0.28], "s": 0.98 },
+      { "hip": [0.13, 0.5, -0.26], "foot": [0.14, 0, -0.26], "s": 1.0 }
+    ] }
+   ],
+   "stops": ["#443018", "#6e502c", "#9a7444", "#bc9460", "#d8b684", "#f2dcb8"]
+  },
+  {
+   "id": "hare",
+   "name": "Hare (long upright ears, athletic haunches, cotton bobtail)",
+   "archetype": "small-mammal",
+   "tags": ["hare", "rabbit", "mammal"],
+   "mount": false,
+   "flies": false,
+   "origin": "Riders 12.47 (V1247_SHELF_GAPS). FORMS_GAPS #19 (6 games; fixes Riders hare & grasswrit).",
+   "palette": {
+    "coat": "#967856",
+    "coatDark": "#4c3a28",
+    "accent": "#efe9dc",
+    "eye": "#201610"
+   },
+   "parts": [
+    { "kind": "blob", "mat": "coat", "at": [0, 0.36, -0.14], "r": [0.17, 0.18, 0.22] },
+    { "kind": "blob", "mat": "coat", "at": [0, 0.48, 0.12], "r": [0.13, 0.15, 0.19], "rot": [-0.25, 0, 0] },
+    { "kind": "blob", "mat": "accent", "at": [0, 0.34, -0.36], "r": [0.08, 0.08, 0.09] },
+    { "kind": "head", "type": "feline", "at": [0, 0.68, 0.28], "s": 0.94 },
+    { "kind": "tube", "mat": "coat", "mirror": true, "pts": [[0.04, 0.74, 0.25], [0.075, 0.92, 0.18], [0.095, 1.08, 0.12]], "radii": [0.032, 0.028, 0.008], "radial": 7, "flat": 0.45 },
+    { "kind": "legs", "type": "paw", "pairs": [
+      { "hip": [0.09, 0.36, 0.18], "foot": [0.1, 0, 0.26], "s": 0.8 },
+      { "hip": [0.13, 0.32, -0.16], "foot": [0.14, 0, -0.06], "s": 0.95 }
+    ] }
+   ],
+   "stops": ["#3a2c1e", "#5e4a34", "#8a7052", "#ac9272", "#ccb698", "#ece0cc"]
+  },
+  {
+   "id": "goat",
+   "name": "Goat / Ram (swept curved horns, chin beard, woolly coat, cloven hooves)",
+   "archetype": "quadruped-heavy",
+   "tags": ["goat", "ram", "sheep", "bovid"],
+   "mount": false,
+   "flies": false,
+   "origin": "Riders 12.47 (V1247_SHELF_GAPS). FORMS_GAPS #20/#29/#39 (fixes Riders tithesheep & goats/rams).",
+   "palette": {
+    "coat": "#c8bea8",
+    "coatDark": "#686054",
+    "antler": "#5a4a38",
+    "hoof": "#1e1a16",
+    "eye": "#d8a830"
+   },
+   "parts": [
+    { "kind": "blob", "mat": "coat", "at": [0, 0.52, -0.04], "r": [0.19, 0.19, 0.34] },
+    { "kind": "blob", "mat": "coat", "at": [0, 0.56, 0.2], "r": [0.17, 0.18, 0.18] },
+    { "kind": "tube", "mat": "coat", "pts": [[0, 0.6, 0.26], [0, 0.78, 0.36]], "radii": [0.11, 0.08], "radial": 8 },
+    { "kind": "head", "type": "horse", "at": [0, 0.83, 0.41], "s": 0.88 },
+    { "kind": "tube", "mat": "coatDark", "pts": [[0, 0.72, 0.5], [0, 0.61, 0.52]], "radii": [0.028, 0.008], "radial": 6 },
+    { "kind": "tube", "mat": "antler", "mirror": true, "pts": [[0.04, 0.89, 0.38], [0.1, 1.03, 0.3], [0.15, 1.04, 0.18], [0.14, 0.92, 0.12]], "radii": [0.032, 0.026, 0.018, 0.006], "radial": 7 },
+    { "kind": "tube", "mat": "coatDark", "pts": [[0, 0.56, -0.36], [0, 0.64, -0.44]], "radii": [0.028, 0.012], "radial": 6 },
+    { "kind": "legs", "type": "hoof", "pairs": [
+      { "hip": [0.13, 0.42, 0.22], "foot": [0.14, 0, 0.25], "s": 0.92 },
+      { "hip": [0.13, 0.42, -0.24], "foot": [0.14, 0, -0.24], "s": 0.94 }
+    ] }
+   ],
+   "stops": ["#403a32", "#686054", "#928a7a", "#b8b09c", "#d8d0be", "#f2ece0"]
+  },
+  {
+   "id": "swan",
+   "name": "Swan / Waterfowl (tall S-curved neck, flat bill, broad feathered wings)",
+   "archetype": "bird-ground",
+   "tags": ["swan", "goose", "heron", "waterfowl", "bird", "flyer"],
+   "mount": false,
+   "flies": true,
+   "origin": "Riders 12.47 (V1247_SHELF_GAPS). FORMS_GAPS #30/#37 (waterfowl distinct from raptors).",
+   "palette": {
+    "feather": "#e8e6e0",
+    "featherDark": "#b8b4aa",
+    "featherLight": "#ffffff",
+    "headDark": "#e6e4de",
+    "wing": "#f0eee8",
+    "wingDark": "#c8c4ba",
+    "wingLight": "#ffffff",
+    "beak": "#e88a28",
+    "leg": "#3a322c",
+    "eye": "#181412"
+   },
+   "parts": [
+    { "kind": "blob", "mat": "feather", "at": [0, 0.36, -0.02], "r": [0.19, 0.16, 0.34] },
+    { "kind": "blob", "mat": "feather", "at": [0, 0.42, 0.22], "r": [0.16, 0.15, 0.17] },
+    { "kind": "tube", "mat": "feather", "pts": [[0, 0.46, 0.28], [0, 0.62, 0.34], [0, 0.8, 0.25], [0, 0.96, 0.32]], "radii": [0.065, 0.05, 0.045, 0.042], "radial": 8 },
+    { "kind": "head", "type": "penguin", "at": [0, 0.98, 0.37], "s": 0.86 },
+    { "kind": "fan", "mat": "feather", "at": [0, 0.38, -0.34], "n": 7, "spread": 28, "len": 0.24, "width": 0.065, "droop": 0.1 },
+    { "kind": "legs", "type": "stub", "pairs": [
+      { "hip": [0.09, 0.22, -0.02], "foot": [0.1, 0, 0.02], "s": 0.95 }
+    ] },
+    { "kind": "wings", "type": "feather", "at": [0.16, 0.56, 0.04], "size": 0.8 }
+   ],
+   "stops": ["#7a766e", "#a4a096", "#c6c2b8", "#dedad2", "#f0eee8", "#ffffff"]
+  },
+  {
+   "id": "hydra",
+   "name": "Hydra (three serpentine necks & reptile heads, heavy clawed legs, spade tail)",
+   "archetype": "serpent",
+   "tags": ["hydra", "serpent", "reptile", "tail"],
+   "mount": false,
+   "flies": false,
+   "origin": "Riders 12.47 (V1247_SHELF_GAPS). FORMS_GAPS #32 (4 games including Riders).",
+   "palette": {
+    "coat": "#2e5c42",
+    "coatDark": "#163022",
+    "antler": "#d4c69e",
+    "bone": "#d4c69e",
+    "eye": "#ffd838",
+    "claw": "#141812"
+   },
+   "eyeGlow": 0.7,
+   "parts": [
+    { "kind": "blob", "mat": "coat", "at": [0, 0.44, -0.06], "r": [0.24, 0.21, 0.42] },
+    { "kind": "blob", "mat": "coat", "at": [0, 0.5, 0.24], "r": [0.22, 0.2, 0.22] },
+    { "kind": "tube", "mat": "coat", "pts": [[0, 0.56, 0.3], [0, 0.8, 0.42], [0, 0.98, 0.5]], "radii": [0.095, 0.072, 0.058], "radial": 8 },
+    { "kind": "head", "type": "reptile", "at": [0, 1.0, 0.58], "s": 0.88 },
+    { "kind": "horns", "at": [0.04, 1.04, 0.52], "s": 0.85 },
+    { "kind": "tube", "mat": "coat", "mirror": true, "pts": [[0.14, 0.54, 0.28], [0.28, 0.74, 0.38], [0.34, 0.88, 0.46]], "radii": [0.082, 0.064, 0.052], "radial": 8 },
+    { "kind": "head", "type": "reptile", "at": [0.36, 0.9, 0.54], "s": 0.82 },
+    { "kind": "head", "type": "reptile", "at": [-0.36, 0.9, 0.54], "s": 0.82 },
+    { "kind": "tail", "mat": "coat", "tipMat": "bone", "root": [0, 0.42, -0.44], "dir": [0, -0.08, -1], "len": 0.96, "segs": 10, "radii": [0.075, 0.014], "tip": "spade" },
+    { "kind": "legs", "type": "paw", "pairs": [
+      { "hip": [0.17, 0.34, 0.24], "foot": [0.2, 0, 0.3], "s": 1.0 },
+      { "hip": [0.18, 0.34, -0.28], "foot": [0.21, 0, -0.26], "s": 1.02 }
+    ] }
+   ],
+   "stops": ["#102418", "#1d402c", "#2e5c42", "#46825e", "#68aa80", "#98d4aa"]
+  },
+  {
+   "id": "scorpion",
+   "name": "Giant Scorpion (8 arachnid legs, twin front pincers, arched barbed stinger tail)",
+   "archetype": "insect",
+   "tags": ["scorpion", "arachnid", "insect", "sting", "tail"],
+   "mount": false,
+   "flies": false,
+   "origin": "Riders 12.47 (V1247_SHELF_GAPS). FORMS_GAPS #35 (3 games; 8-legged stinger).",
+   "palette": {
+    "shell": "#4c2c1e",
+    "coat": "#683c28",
+    "coatDark": "#2a160e",
+    "leg": "#3c2216",
+    "claw": "#82482c",
+    "bone": "#e8d6a8",
+    "eye": "#ff6028"
+   },
+   "eyeGlow": 0.65,
+   "parts": [
+    { "kind": "blob", "mat": "shell", "at": [0, 0.28, 0.02], "r": [0.18, 0.11, 0.32] },
+    { "kind": "blob", "mat": "shell", "at": [0, 0.29, 0.28], "r": [0.14, 0.095, 0.14] },
+    { "kind": "blob", "mat": "eye", "mirror": true, "at": [0.045, 0.35, 0.37], "r": [0.02, 0.02, 0.02] },
+    { "kind": "tube", "mat": "shell", "mirror": true, "pts": [[0.12, 0.28, 0.3], [0.3, 0.32, 0.46], [0.24, 0.34, 0.62]], "radii": [0.036, 0.045, 0.058], "radial": 7 },
+    { "kind": "tube", "mat": "claw", "mirror": true, "pts": [[0.24, 0.34, 0.62], [0.14, 0.38, 0.74]], "radii": [0.032, 0.008], "radial": 6 },
+    { "kind": "tube", "mat": "claw", "mirror": true, "pts": [[0.24, 0.32, 0.62], [0.22, 0.28, 0.74]], "radii": [0.028, 0.008], "radial": 6 },
+    { "kind": "tail", "mat": "shell", "tipMat": "bone", "root": [0, 0.32, -0.26], "dir": [0, 0.94, -0.28], "len": 0.82, "segs": 9, "radii": [0.068, 0.018], "tip": "sting" },
+    { "kind": "legs", "type": "insect", "pairs": [
+      { "hip": [0.14, 0.24, 0.2], "foot": [0.36, 0, 0.3], "s": 0.95 },
+      { "hip": [0.16, 0.24, 0.06], "foot": [0.42, 0, 0.1], "s": 0.95 },
+      { "hip": [0.16, 0.24, -0.08], "foot": [0.42, 0, -0.12], "s": 0.95 },
+      { "hip": [0.14, 0.24, -0.22], "foot": [0.36, 0, -0.32], "s": 0.95 }
+    ] }
+   ],
+   "stops": ["#1e100a", "#3a2014", "#5c3422", "#824c32", "#aa6c48", "#d6966c"]
+  },
+  {
+   "id": "gargoyle",
+   "name": "Gargoyle (horned crouched stone demon with membrane wings)",
+   "archetype": "bat",
+   "tags": ["gargoyle", "demon", "stone", "flyer"],
+   "mount": false,
+   "flies": true,
+   "upright": true,
+   "origin": "Riders 12.47 (V1247_SHELF_GAPS). Closes 14 Umbra gargoyle enemies.",
+   "palette": {
+    "coat": "#5c6270",
+    "coatDark": "#323640",
+    "coatFlat": true,
+    "membrane": "#3c4250",
+    "bone": "#2a2e38",
+    "antler": "#464c58",
+    "eye": "#ff78c8",
+    "claw": "#1c2028"
+   },
+   "eyeGlow": 0.8,
+   "parts": [
+    { "kind": "blob", "mat": "coat", "at": [0, 0.52, -0.02], "r": [0.16, 0.21, 0.17], "rot": [0.24, 0, 0] },
+    { "kind": "blob", "mat": "coat", "at": [0, 0.7, 0.08], "r": [0.21, 0.13, 0.14] },
+    { "kind": "head", "type": "bat", "at": [0, 0.87, 0.17], "s": 0.86 },
+    { "kind": "horns", "at": [0.055, 0.92, 0.13], "s": 1.0 },
+    { "kind": "tail", "mat": "coat", "tipMat": "bone", "root": [0, 0.38, -0.16], "dir": [0, -0.12, -1], "len": 0.65, "segs": 8, "radii": [0.048, 0.012], "tip": "spade" },
+    { "kind": "legs", "type": "paw", "pairs": [
+      { "hip": [0.16, 0.64, 0.12], "foot": [0.18, 0, 0.22], "s": 0.84 },
+      { "hip": [0.13, 0.38, -0.06], "foot": [0.15, 0, -0.04], "s": 0.92 }
+    ] },
+    { "kind": "wings", "type": "membrane", "at": [0.15, 0.74, 0.0], "size": 0.96 }
+   ],
+   "stops": ["#1c2028", "#343a48", "#50586a", "#727c90", "#98a2b6", "#c4cde0"]
+  },
+  {
+   "id": "leviathan",
+   "name": "Leviathan (massive finned sea-serpent with horned reptile head & fluke tail)",
+   "archetype": "serpent",
+   "tags": ["leviathan", "serpent", "sea", "tail"],
+   "mount": false,
+   "flies": false,
+   "origin": "Riders 12.47 (V1247_SHELF_GAPS, V1247_LEVIATHAN_FEET). FORMS_GAPS #13 (7 games; closes Riders Hoar-Leviathan).",
+   "palette": {
+    "coat": "#2c5e72",
+    "coatDark": "#14303c",
+    "accent": "#7fd4e6",
+    "antler": "#d8e6ee",
+    "bone": "#7fd4e6",
+    "eye": "#88f4ff"
+   },
+   "eyeGlow": 0.75,
+   "parts": [
+    { "kind": "tube", "mat": "coat", "pts": [[0, 0.14, -0.48], [0.16, 0.11, -0.22], [-0.14, 0.15, 0.02], [0.06, 0.42, 0.2], [0, 0.74, 0.34], [0, 0.92, 0.46]], "radii": [0.085, 0.11, 0.13, 0.15, 0.125, 0.095], "radial": 10 },
+    { "kind": "fin", "mat": "accent", "plane": "yz", "at": [0, 0.56, 0.14], "centre": [0.04, 0], "outline": [[0, 0.24], [0.16, 0.16], [0.14, -0.06], [0.1, -0.28], [0.02, -0.42], [0, -0.42], [0, 0.24]] },
+    { "kind": "leaves", "mat": "accent", "mirror": true, "list": [
+      { "at": [0.12, 0.44, 0.22], "dir": [0.85, -0.2, -0.4], "len": 0.3, "width": 0.12 }
+    ] },
+    { "kind": "head", "type": "reptile", "at": [0, 0.94, 0.56], "s": 1.12 },
+    { "kind": "horns", "at": [0.05, 0.99, 0.49], "s": 1.15 },
+    { "kind": "tail", "mat": "coat", "tipMat": "bone", "root": [0, 0.16, -0.46], "dir": [0, 0.22, -1], "len": 0.84, "segs": 9, "radii": [0.08, 0.016], "tip": "fin" }
+   ],
+   "stops": ["#0c1e28", "#183848", "#2c5e72", "#46869e", "#6cb4cc", "#a8e4f4"]
+  }
+ ]
+}

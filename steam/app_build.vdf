@@ -1,0 +1,14 @@
+"appbuild"
+{
+	"appid" "5538240"
+	"desc" "Riders of the Nine Planes v12.51 win-unpacked"
+	"buildoutput" "D:\DPS Phaser Projects\Rider Of The Nine Planes\steam\output"
+	"contentroot" "D:\DPS Phaser Projects\Rider Of The Nine Planes\dist-desktop\win-unpacked"
+	"setlive" ""
+	"preview" "0"
+	"local"	""
+	"depots"
+	{
+		"5538241" "depot_build.vdf"
+	}
+}

@@ -1,0 +1,151 @@
+# The wrights plan, dragonroost: 26 rows from row 3.
+# 29 programs. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# caption, fragment 1
+DCBA@?>=~|4Xy1Uv.-Qr*N(L&J$H"Fg}|Bc@x>_u;s9Zp6Wm3Tj0h.f,M*b(
+`&G]#[!BX|?Uy<w:POsMq4o2Hl/EiCgToooooooooooooooooooooooooooo
+oooooooV;oQ9oQ6PoQ7oXo!o$oXoQ6Po`oBoZ<oJoTAoQ6oQ7oco5o`o>o!o
+Q6o#olLo$(o`oQ6PoHo`olLoZFo+oo
+# caption, fragment 2
+DCBA@?>=~|4X2V0T.Rs+Op(Lm%IjG!Ef|Bz@aw=u;s9Zp6Wm3T1Rh.Oe+c)J
+`&G]#[!BX|Vz=Sw:uOs6LKo2Hl/EiCg*@d'=aNoooooooooooooooooooooo
+ooooooolIo3o$o,oZFolLo]>o`oBoZ<o+olIojo$olLo!6o`oQ7oQ6o!olLo
+ZFoRolKo/o$(o`o?oQ6PolLoQ@oXoS@o$(oo
+# caption, fragment 3
+DCBA@?>=~|4X2V0Tu-Q+Op(LmJk#G!EfCdz@x>v<]s9Z7Xn4Uk1R/g-Nd*Ka
+'H^$E[!Y}@Vz=Swdoooooooooooooooooooooooooooooooooooooooooooo
+ooooooolLo-o.oQ@o!o]>o`oS9oDo`oQ:o%o%oT8o`o!0o$(o`oBoZEolLoQ
+BoZFoRo'#o!'oo
+# row 3
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7Xn4l2S0Q.O,M*K(
+I&G$E"C~A|?z=x;v9t7r5p3n1lYooooooooooooooooooooooooooooooooo
+ooooooo`o`o`o`o`o`o`o`o`o`o`o~o~o~o~o~o~o~oS@o%o`o`o`o`o`o`o
+`o`o`o`o`o`o`o`o`o`o`o`oo
+# row 4
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7Xn4l2j0Q.O,M*K(
+I&G$E"C~A|?z=x;v9t7r5p3n1lYooooooooooooooooooooooooooooooooo
+ooooooo`o`o`o`o`o`o`o`o`o~o~o~o`o`o`o`o`o`oS@o%oCo~o~o`o`o`o
+`o`o`o`o`o`o`o`o`o`o`o`oo
+# row 5
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7X5V3Tji/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2m0kXoooooooooooooooooooooooooooooooo
+ooooooo`o`o`o`o`o`o`o`o~o`o`o`o`o`o`oioioioioioQ6ko`o~o~o~o~
+o`o`o`o`o`o`o`o`o`o`o`o`oo
+# row 6
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7X5V3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2mZoooooooooooooooooooooooooooooooooo
+ooooooo`o`o`o`o`o`o`o~o`o`o`o`o`oioioio`o`o`oioioioio`o`o~o~
+o~o~o~o`o`o`o`o`o`o`o`oo
+# row 7
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7X5Vlk1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2m0kXoooooooooooooooooooooooooooooooo
+ooooooo`o`o`o`o`o`o~o~o`o`o`o`oioio`o`o`o`o`oQ6ko`o`oioio`o`
+o`o`o`o~o~o~o~o`o`o`o`o`oo
+# row 8
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7Xnm3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2m0kXoooooooooooooooooooooooooooooooo
+ooooooo`o`o`o`o`o`o~o`o`o`o`oio`o`o`o`o`o`oQ6ko`o`o`o`o`oioi
+o`o`o`o`o`o`o~o~o~o`o`o`oo
+# row 9
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Zpo5V3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2m0kXoooooooooooooooooooooooooooooooo
+ooooooo`o`o`o`o`o~o~o`o`o`oio`o`o`o`o`o`oQ6ko`o`o`o`o`o`o`o`
+oioio`o`o`o`o`o`o~o~o`o`oo
+# row 10
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Zpo5V3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2m0kXoooooooooooooooooooooooooooooooo
+ooooooo`o`o`o`o`o~o`o`o`oioio`o`o`o`o`o`oQ6ko`o`o`o`o`o`o`o`
+o`o`oioio`o`o`o`o`o~o~o`oo
+# row 11
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7Xnm3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2m0kXoooooooooooooooooooooooooooooooo
+ooooooo`o`o`o`o~o`o`o`oioio`o`o`o`o`o`o`o`oQ6ko`o`o`o`o`o`o`
+o`o`o`o`oioio`o`o`o`o~o`oo
+# row 12
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7Xnm3k1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2m0kXoooooooooooooooooooooooooooooooo
+ooooooo`o`o`o`o~o`oioio`o`o`o`o`o`o`o`o`o`oQ6koQo`o`o`o`o`o`
+o`o`o`o`o`oioio`o`o`o~o~oo
+# row 13
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7X5Vlk1i/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2m0kXoooooooooooooooooooooooooooooooo
+ooooooo`o`o`o~o`oioio`o`o`o`o`o`o`o`o`o`o`o`oQ6koQo`o`o`o`o`
+o`o`o`o`o`o`oioio`o`o~o`oo
+# row 14
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\r8p6n4l2j0h.O,M*K(
+I&G$E"C~A|?z=x;v9t7r5p3n1lYooooooooooooooooooooooooooooooooo
+ooooooo`o`o~o~o`oio`o`o`o`o`o`o`o`o`o`o!0o!o!o!o!o!o`o`o`o`o
+`o`o`o`o`o`o`oio`o`o~o`oo
+# row 15
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\r8Y6W4U2S0Qg-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2m0kXoooooooooooooooooooooooooooooooo
+ooooooo`o~o~o`oioio`o`o`o`o`o`o`o`o`o`o!0o`o`o`o`o!0o`o`o`o`
+o`o`o`o`o`o`o`oio`o`o~o`oo
+# row 16
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\r8Y6W4U2S0Qg-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2m0kXoooooooooooooooooooooooooooooooo
+ooooooo`o~o`o`oio`o`o`o`o`o`o`o`o`o`o`o!0o`o`o`o`o!0o`o`o`o`
+o`o`o`o`o`o`oioio`o~o`o`oo
+# row 17
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\r8p6n4l2j0h.O,M*K(
+I&G$E"C~A|?z=x;v9t7r5p3n1lYooooooooooooooooooooooooooooooooo
+ooooooo`o~o`o`oio`o`o`o`o`o`o`o`o`o`o`o!0o!o!o!o!o!o`o`o`o`o
+`o`o`o`o`o`oio`o~o~o`o`oo
+# row 18
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7X5V3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2mZoooooooooooooooooooooooooooooooooo
+ooooooo`o~o`o`oioio`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`
+o`o`o`o`oioio`o~o`o`o`oo
+# row 19
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7X5V3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2mZoooooooooooooooooooooooooooooooooo
+ooooooo`o~o`o`o`oioio`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`
+o`o`o`oioio`o~o`o`o`o`oo
+# row 20
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7X5V3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2mZoooooooooooooooooooooooooooooooooo
+ooooooo`o~o`o`o`o`oioio`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`
+o`oioio`o`o`o~o`o`o`o`oo
+# row 21
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7X5V3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2mZoooooooooooooooooooooooooooooooooo
+ooooooo`o~o~o`o`o`o`o`oioio`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`
+oioio`o`o`o~o`o`o`o`o`oo
+# row 22
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7X5V3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2mZoooooooooooooooooooooooooooooooooo
+ooooooo`o`o~o~o`o`o`o`o`o`oioio`o`o`o`o`o`o`o`o`o`o`o`o`o`o`
+oio`o`o`o~o~o`o`o`o`o`oo
+# row 23
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7X5V3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2mZoooooooooooooooooooooooooooooooooo
+ooooooo`o`o`o~o~o~o`o`o`o`o`o`oioio`o`o`o`o`o`o`o`o`o`o`o`oi
+o`o`o`o`o~o`o`o`o`o`o`oo
+# row 24
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7X5V3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2mZoooooooooooooooooooooooooooooooooo
+ooooooo`o`o`o`o`o~o~o~o~o`o`o`o`o`oioio`o`o`o`o`o`o`o`oioio`
+o`o`o`o~o~o`o`o`o`o`o`oo
+# row 25
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7X5V3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2mZoooooooooooooooooooooooooooooooooo
+ooooooo`o`o`o`o`o`o`o`o~o~o~o~o~o`o`oioioioio`o`o`oioioio`o`
+o`o`o`o~o`o`o`o`o`o`o`oo
+# row 26
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7X5V3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2mZoooooooooooooooooooooooooooooooooo
+ooooooo`o`o`o`o`o`o`o`o`o`o`o`o~o~o~o~o`o`oioioioioio`o`o`o`
+o`o`o~o`o`o`o`o`o`o`o`oo
+# row 27
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7X5V3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2mZoooooooooooooooooooooooooooooooooo
+ooooooo`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o~o~o~o~o`o`o`o`o`o`o`o~
+o~o~o`o`o`o`o`o`o`o`o`oo
+# row 28
+DCBA@?>=~|YzWxUvStQrOpMnKlIjGhEfCdAb?`=^;\9Z7X5V3T1R/P-N+L)J
+'H%F#D!B}@{>y<w:u8s6q4o2mZoooooooooooooooooooooooooooooooooo
+ooooooo`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o`o~o~o~o~o~o~o~o~
+o`o`o`o`o`o`o`o`o`o`o`oo

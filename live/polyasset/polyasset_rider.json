@@ -1,0 +1,634 @@
+{
+  "version": 1,
+  "game": "Rider Of The Nine Planes",
+  "ornaments": [
+    {
+      "event": "portal",
+      "blurb": "crescendo quote — portal / arrival",
+      "source_track": "bgm07.mp3",
+      "quoted_at": 94.17,
+      "quoted_notes": [
+        "E3",
+        "F#3",
+        "F4",
+        "C6"
+      ],
+      "quoted_hz": [
+        164.1,
+        187.5,
+        351.6,
+        1054.7
+      ],
+      "salience": 0.954,
+      "seconds": 1.3,
+      "seed": 11,
+      "derived": true,
+      "excerpt": false,
+      "archetype": "swell",
+      "house": "orn-portal.doa",
+      "twin": "orn-portal.wav",
+      "house_bytes": 14357,
+      "twin_bytes": 57374,
+      "ratio": 0.25
+    },
+    {
+      "event": "graze",
+      "blurb": "tight rhythmic quote — graze / hit",
+      "source_track": "bgm12.mp3",
+      "quoted_at": 74.9,
+      "quoted_notes": [
+        "E4",
+        "F2",
+        "G4",
+        "C2"
+      ],
+      "quoted_hz": [
+        323.0,
+        86.1,
+        387.6,
+        64.6
+      ],
+      "salience": 0.712,
+      "seconds": 0.34,
+      "seed": 12,
+      "derived": true,
+      "excerpt": false,
+      "archetype": "pulse",
+      "house": "orn-graze.doa",
+      "twin": "orn-graze.wav",
+      "house_bytes": 3773,
+      "twin_bytes": 15038,
+      "ratio": 0.251
+    },
+    {
+      "event": "burst",
+      "blurb": "bright upward quote — achievement / mastery",
+      "source_track": "bgm03.mp3",
+      "quoted_at": 70.07,
+      "quoted_notes": [
+        "F#3",
+        "G#3",
+        "C#2",
+        "C5"
+      ],
+      "quoted_hz": [
+        187.5,
+        210.9,
+        70.3,
+        515.6
+      ],
+      "salience": 0.832,
+      "seconds": 0.85,
+      "seed": 13,
+      "derived": true,
+      "excerpt": false,
+      "archetype": "sting",
+      "house": "orn-burst.doa",
+      "twin": "orn-burst.wav",
+      "house_bytes": 9395,
+      "twin_bytes": 37528,
+      "ratio": 0.25
+    },
+    {
+      "event": "mastery",
+      "blurb": "arpeggiated quote — reward / mount",
+      "source_track": "titlebgm.mp3",
+      "quoted_at": 90.85,
+      "quoted_notes": [
+        "C#5",
+        "D#5",
+        "C5",
+        "B4"
+      ],
+      "quoted_hz": [
+        559.9,
+        624.5,
+        538.3,
+        495.3
+      ],
+      "salience": 0.823,
+      "seconds": 1.0,
+      "seed": 14,
+      "derived": true,
+      "excerpt": false,
+      "archetype": "flourish",
+      "house": "orn-mastery.doa",
+      "twin": "orn-mastery.wav",
+      "house_bytes": 11049,
+      "twin_bytes": 44144,
+      "ratio": 0.25
+    },
+    {
+      "event": "descend",
+      "blurb": "low decaying quote — death / descent",
+      "source_track": "bgm14.mp3",
+      "quoted_at": 80.16,
+      "quoted_notes": [
+        "C2",
+        "F2",
+        "D3",
+        "A#3"
+      ],
+      "quoted_hz": [
+        64.6,
+        86.1,
+        150.7,
+        236.9
+      ],
+      "salience": 0.62,
+      "seconds": 1.6,
+      "seed": 15,
+      "derived": true,
+      "excerpt": false,
+      "archetype": "toll",
+      "house": "orn-descend.doa",
+      "twin": "orn-descend.wav",
+      "house_bytes": 17664,
+      "twin_bytes": 70604,
+      "ratio": 0.25
+    },
+    {
+      "event": "achievement",
+      "blurb": "bright upward quote — achievement / mastery",
+      "source_track": "hiscore.mp3",
+      "quoted_at": 27.49,
+      "quoted_notes": [
+        "A4",
+        "C#4",
+        "D4",
+        "A#4"
+      ],
+      "quoted_hz": [
+        452.2,
+        279.9,
+        301.5,
+        473.7
+      ],
+      "salience": 0.592,
+      "seconds": 0.85,
+      "seed": 16,
+      "derived": true,
+      "excerpt": false,
+      "archetype": "sting",
+      "house": "orn-achievement.doa",
+      "twin": "orn-achievement.wav",
+      "house_bytes": 9395,
+      "twin_bytes": 37528,
+      "ratio": 0.25
+    },
+    {
+      "event": "parcel-promise",
+      "archetype": "flourish",
+      "blurb": "arpeggiated quote — a lord's word, sworn in front of witnesses",
+      "source_track": "bgm05.mp3",
+      "quoted_at": 6.19,
+      "quoted_notes": [
+        "G4",
+        "A4",
+        "F#4",
+        "G#4"
+      ],
+      "quoted_hz": [
+        387.6,
+        430.7,
+        366.1,
+        409.1
+      ],
+      "salience": 1.0,
+      "seconds": 1.0,
+      "seed": 7,
+      "derived": true,
+      "excerpt": false,
+      "house": "orn-parcel-promise.doa",
+      "twin": "orn-parcel-promise.wav",
+      "house_bytes": 11049,
+      "twin_bytes": 44144,
+      "ratio": 0.25
+    },
+    {
+      "event": "parcel-conquest",
+      "archetype": "pulse",
+      "blurb": "tight rhythmic quote — a course carried, ground taken",
+      "source_track": "bgm11.mp3",
+      "quoted_at": 53.45,
+      "quoted_notes": [
+        "D4",
+        "C#4",
+        "G3",
+        "F3"
+      ],
+      "quoted_hz": [
+        301.5,
+        279.9,
+        193.8,
+        172.3
+      ],
+      "salience": 0.829,
+      "seconds": 0.34,
+      "seed": 7,
+      "derived": true,
+      "excerpt": false,
+      "house": "orn-parcel-conquest.doa",
+      "twin": "orn-parcel-conquest.wav",
+      "house_bytes": 3773,
+      "twin_bytes": 15038,
+      "ratio": 0.251
+    },
+    {
+      "event": "parcel-folded",
+      "archetype": "pulse",
+      "blurb": "tight rhythmic quote — new ground joined to a held parcel",
+      "source_track": "bgm14.mp3",
+      "quoted_at": 184.68,
+      "quoted_notes": [
+        "G3",
+        "A2",
+        "F2",
+        "A#3"
+      ],
+      "quoted_hz": [
+        193.8,
+        107.7,
+        86.1,
+        236.9
+      ],
+      "salience": 0.918,
+      "seconds": 0.34,
+      "seed": 7,
+      "derived": true,
+      "excerpt": false,
+      "house": "orn-parcel-folded.doa",
+      "twin": "orn-parcel-folded.wav",
+      "house_bytes": 3773,
+      "twin_bytes": 15038,
+      "ratio": 0.251
+    },
+    {
+      "event": "rung-ascent",
+      "archetype": "swell",
+      "blurb": "crescendo quote — a rung of the ladder climbed",
+      "source_track": "bgm04.mp3",
+      "quoted_at": 43.5,
+      "quoted_notes": [
+        "C#2",
+        "A#3",
+        "F#2",
+        "G#3"
+      ],
+      "quoted_hz": [
+        70.3,
+        234.4,
+        93.8,
+        210.9
+      ],
+      "salience": 0.836,
+      "seconds": 1.3,
+      "seed": 7,
+      "derived": true,
+      "excerpt": false,
+      "house": "orn-rung-ascent.doa",
+      "twin": "orn-rung-ascent.wav",
+      "house_bytes": 14357,
+      "twin_bytes": 57374,
+      "ratio": 0.25
+    },
+    {
+      "event": "parcel-threat",
+      "archetype": "toll",
+      "blurb": "low decaying quote — a house is coming for your ground",
+      "source_track": "bgm03.mp3",
+      "quoted_at": 43.4,
+      "quoted_notes": [
+        "A#2",
+        "F#2",
+        "C#2",
+        "E3"
+      ],
+      "quoted_hz": [
+        117.2,
+        93.8,
+        70.3,
+        164.1
+      ],
+      "salience": 0.629,
+      "seconds": 1.6,
+      "seed": 7,
+      "derived": true,
+      "excerpt": false,
+      "house": "orn-parcel-threat.doa",
+      "twin": "orn-parcel-threat.wav",
+      "house_bytes": 17664,
+      "twin_bytes": 70604,
+      "ratio": 0.25
+    },
+    {
+      "event": "stanchiar",
+      "archetype": "swell",
+      "blurb": "crescendo quote — a whole plane closes; the stanchion answers",
+      "source_track": "bgm07.mp3",
+      "quoted_at": 94.17,
+      "quoted_notes": [
+        "E3",
+        "F#3",
+        "F4",
+        "C6"
+      ],
+      "quoted_hz": [
+        164.1,
+        187.5,
+        351.6,
+        1054.7
+      ],
+      "salience": 0.954,
+      "seconds": 1.3,
+      "seed": 9,
+      "derived": true,
+      "excerpt": false,
+      "house": "orn-stanchiar.doa",
+      "twin": "orn-stanchiar.wav",
+      "house_bytes": 14357,
+      "twin_bytes": 57374,
+      "ratio": 0.25
+    },
+    {
+      "event": "marcher",
+      "archetype": "flourish",
+      "blurb": "arpeggiated quote — a third of a second plane; across the gates",
+      "source_track": "bgm14.mp3",
+      "quoted_at": 77.4,
+      "quoted_notes": [
+        "F3",
+        "G3",
+        "D3",
+        "A3"
+      ],
+      "quoted_hz": [
+        172.3,
+        193.8,
+        150.7,
+        215.3
+      ],
+      "salience": 0.625,
+      "seconds": 1.0,
+      "seed": 9,
+      "derived": true,
+      "excerpt": false,
+      "house": "orn-marcher.doa",
+      "twin": "orn-marcher.wav",
+      "house_bytes": 11049,
+      "twin_bytes": 44144,
+      "ratio": 0.25
+    },
+    {
+      "event": "great-person",
+      "archetype": "flourish",
+      "blurb": "flourish quote — a great person rises in a town of yours (v8.74)",
+      "source_track": "bgm05.mp3",
+      "quoted_at": 6.19,
+      "quoted_notes": [
+        "G4",
+        "A4",
+        "F#4",
+        "G#4"
+      ],
+      "quoted_hz": [
+        387.6,
+        430.7,
+        366.1,
+        409.1
+      ],
+      "salience": 1.0,
+      "seconds": 1.0,
+      "seed": 874,
+      "derived": true,
+      "excerpt": false,
+      "house": "orn-great-person.doa",
+      "twin": "orn-great-person.wav",
+      "house_bytes": 11049,
+      "twin_bytes": 44144,
+      "ratio": 0.25
+    },
+    {
+      "event": "governor-posted",
+      "archetype": "toll",
+      "blurb": "toll quote — an officer posted to govern a town (v8.74)",
+      "source_track": "bgm02.mp3",
+      "quoted_at": 7.28,
+      "quoted_notes": [
+        "C2",
+        "F2",
+        "A2",
+        "A#4"
+      ],
+      "quoted_hz": [
+        64.6,
+        86.1,
+        107.7,
+        473.7
+      ],
+      "salience": 0.859,
+      "seconds": 1.6,
+      "seed": 874,
+      "derived": true,
+      "excerpt": false,
+      "house": "orn-governor-posted.doa",
+      "twin": "orn-governor-posted.wav",
+      "house_bytes": 17664,
+      "twin_bytes": 70604,
+      "ratio": 0.25
+    },
+    {
+      "event": "governor-established",
+      "archetype": "swell",
+      "blurb": "swell quote — a governor established — the town sends more (v8.74)",
+      "source_track": "bgm07.mp3",
+      "quoted_at": 94.17,
+      "quoted_notes": [
+        "E3",
+        "F#3",
+        "F4",
+        "C6"
+      ],
+      "quoted_hz": [
+        164.1,
+        187.5,
+        351.6,
+        1054.7
+      ],
+      "salience": 0.954,
+      "seconds": 1.3,
+      "seed": 874,
+      "derived": true,
+      "excerpt": false,
+      "house": "orn-governor-established.doa",
+      "twin": "orn-governor-established.wav",
+      "house_bytes": 14357,
+      "twin_bytes": 57374,
+      "ratio": 0.25
+    },
+    {
+      "event": "workshop",
+      "archetype": "pulse",
+      "blurb": "pulse quote — a workshop founded or raised (v8.74)",
+      "source_track": "bgm03.mp3",
+      "quoted_at": 22.71,
+      "quoted_notes": [
+        "A#2",
+        "C#2",
+        "F#2",
+        "C4"
+      ],
+      "quoted_hz": [
+        117.2,
+        70.3,
+        93.8,
+        257.8
+      ],
+      "salience": 0.852,
+      "seconds": 0.34,
+      "seed": 874,
+      "derived": true,
+      "excerpt": false,
+      "house": "orn-workshop.doa",
+      "twin": "orn-workshop.wav",
+      "house_bytes": 3773,
+      "twin_bytes": 15038,
+      "ratio": 0.25
+    },
+    {
+      "event": "factor-sale",
+      "archetype": "sting",
+      "blurb": "sting quote — the factor sells the surplus stores (v8.74)",
+      "source_track": "bgm08.mp3",
+      "quoted_at": 31.36,
+      "quoted_notes": [
+        "C5",
+        "F5",
+        "F#4",
+        "C#4"
+      ],
+      "quoted_hz": [
+        516.8,
+        689.1,
+        366.1,
+        279.9
+      ],
+      "salience": 0.658,
+      "seconds": 0.85,
+      "seed": 874,
+      "derived": true,
+      "excerpt": false,
+      "house": "orn-factor-sale.doa",
+      "twin": "orn-factor-sale.wav",
+      "house_bytes": 9395,
+      "twin_bytes": 37528,
+      "ratio": 0.25
+    }
+  ],
+  "accents": [
+    {
+      "empty": false,
+      "x": 1,
+      "y": 0,
+      "w": 710,
+      "h": 924,
+      "base_w": 712,
+      "base_h": 925,
+      "draw": "composite at (x, y) over the untouched base",
+      "base": "assets/mount-pegasus.webp",
+      "kind": "rimlight",
+      "blend": "add",
+      "file": "accents/mount-pegasus-rimlight.webp",
+      "coverage": 0.042,
+      "ratio": 0.319
+    },
+    {
+      "empty": false,
+      "x": 1,
+      "y": 370,
+      "w": 616,
+      "h": 584,
+      "base_w": 618,
+      "base_h": 955,
+      "draw": "composite at (x, y) over the untouched base",
+      "base": "assets/mount-nightmare.webp",
+      "kind": "shadowfray",
+      "blend": "over",
+      "file": "accents/mount-nightmare-shadowfray.webp",
+      "coverage": 0.3299,
+      "ratio": 0.468
+    },
+    {
+      "empty": false,
+      "x": 1,
+      "y": 16,
+      "w": 587,
+      "h": 851,
+      "base_w": 607,
+      "base_h": 884,
+      "draw": "composite at (x, y) over the untouched base",
+      "base": "assets/mount-dread.webp",
+      "kind": "runeetch",
+      "blend": "add",
+      "file": "accents/mount-dread-runeetch.webp",
+      "coverage": 0.0324,
+      "ratio": 0.084
+    },
+    {
+      "empty": false,
+      "x": 21,
+      "y": 21,
+      "w": 776,
+      "h": 708,
+      "base_w": 808,
+      "base_h": 802,
+      "draw": "composite at (x, y) over the untouched base",
+      "base": "assets/prop-portal.webp",
+      "kind": "runeetch",
+      "blend": "add",
+      "file": "accents/prop-portal-runeetch.webp",
+      "coverage": 0.0452,
+      "ratio": 0.046
+    }
+  ],
+  "nineslice": [
+    {
+      "type": "nineslice",
+      "inset": 48,
+      "source_w": 702,
+      "source_h": 831,
+      "patch_w": 97,
+      "patch_h": 97,
+      "how": "corners are 1:1; edges tile or stretch; the centre pixel fills. Draw as 9 quads.",
+      "base": "assets/ui-panel-frame.webp",
+      "file": "accents/ui-panel-frame-9patch.webp",
+      "ratio": 0.0096
+    }
+  ],
+  "dropped": [
+    {
+      "asset": "tile-frost-ice.webp",
+      "kind": "frost",
+      "ratio": 1.053,
+      "why": "not a size win - brag, not better"
+    },
+    {
+      "asset": "tile-fire-magma.webp",
+      "kind": "cinder",
+      "ratio": 0.503,
+      "why": "not a size win - brag, not better"
+    },
+    {
+      "asset": "tile-shadow-void.webp",
+      "kind": "shadowfray",
+      "ratio": 0.905,
+      "why": "not a size win - brag, not better"
+    },
+    {
+      "asset": "tile-material-rock.webp",
+      "kind": "wear",
+      "ratio": 2.629,
+      "why": "not a size win - brag, not better"
+    }
+  ]
+}

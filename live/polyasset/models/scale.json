@@ -1,0 +1,834 @@
+{
+  "mark": "V1208_SCALE",
+  "when": "2026-11-13",
+  "units": {
+    "man_field_units": 1.6,
+    "height_unit": "men",
+    "walls_men": {
+      "stockade": 1,
+      "fort": 1.38,
+      "fortress": 1.88
+    }
+  },
+  "doctrine": {
+    "mark": "V1208_SCALE",
+    "bands_fortress_walls": {
+      "nest": {
+        "min": 0.4,
+        "max": 2
+      },
+      "edge": {
+        "min": 2,
+        "max": 4.5
+      },
+      "curtain": {
+        "min": 0.5,
+        "max": 1
+      },
+      "tower": {
+        "min": 1,
+        "max": 1.6
+      },
+      "gate": {
+        "min": 1,
+        "max": 1.5
+      },
+      "keep": {
+        "min": 1.4,
+        "max": 1.9
+      },
+      "civil": {
+        "min": 0.3,
+        "max": 1.5
+      },
+      "building": {
+        "min": 0.8,
+        "max": 4
+      },
+      "mount": {
+        "min": 0.7,
+        "max": 1.1
+      },
+      "troop": {
+        "min": 0.8,
+        "max": 1
+      },
+      "pose": {
+        "min": 0.5,
+        "max": 2.7
+      }
+    },
+    "edge_tall": {
+      "pyrelisk": 5.5,
+      "oculant": 6,
+      "graveregal": 6,
+      "maulwyrm": 7,
+      "hoarlevian": 7.5,
+      "uncolossus": 8.4
+    },
+    "kind_tall": {
+      "goblin": 1.05,
+      "kobold": 1.05,
+      "boggart": 1.1,
+      "gloam": 1.5,
+      "gnoll": 1.6,
+      "bugbear": 1.8,
+      "beastman": 1.7,
+      "hobgoblin": 1.6,
+      "lizard": 1.5,
+      "troglodyte": 1.5,
+      "sky": 1.6,
+      "ogre": 2.8,
+      "wolf": 1.15,
+      "wraith": 1.9,
+      "construct": 2.6,
+      "vine": 2.2,
+      "jelly": 1.3,
+      "cinder": 1.4,
+      "rime": 1.4,
+      "wisp": 0.9,
+      "clerk": 1.6,
+      "beast": 1.6
+    },
+    "doctrine_selfcheck": []
+  },
+  "rules": {
+    "max_ratio": 1.5,
+    "max_men": 24,
+    "nest_max_fortress_walls": 2,
+    "edge_min_fortress_walls": 2,
+    "edge_cap_px": 560
+  },
+  "bodies": [
+    {
+      "id": "beast",
+      "height": 1.6,
+      "expect": 1.6,
+      "ratio": 1,
+      "wall_fortress": 0.9,
+      "intrinsic_m": 0.514,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "beastman",
+      "height": 1.7,
+      "expect": 1.7,
+      "ratio": 1,
+      "wall_fortress": 0.9,
+      "intrinsic_m": 0.998,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "boggart",
+      "height": 1.1,
+      "expect": 1.1,
+      "ratio": 1,
+      "wall_fortress": 0.6,
+      "intrinsic_m": 0.998,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "bugbear",
+      "height": 1.8,
+      "expect": 1.8,
+      "ratio": 1,
+      "wall_fortress": 1,
+      "intrinsic_m": 0.826,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "cinder",
+      "height": 1.4,
+      "expect": 1.4,
+      "ratio": 1,
+      "wall_fortress": 0.7,
+      "intrinsic_m": 0.998,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "civil-farmhouse",
+      "height": 4.5,
+      "expect": 1.7,
+      "ratio": 2.65,
+      "wall_fortress": 2.4,
+      "intrinsic_m": 6.458,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "civil-granary",
+      "height": 4,
+      "expect": 1.7,
+      "ratio": 2.35,
+      "wall_fortress": 2.1,
+      "intrinsic_m": 5.594,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "civil-shrine",
+      "height": 2,
+      "expect": 1.7,
+      "ratio": 1.18,
+      "wall_fortress": 1.1,
+      "intrinsic_m": 3.507,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": [
+        "0.44x its building stature (4.5 men)"
+      ]
+    },
+    {
+      "id": "civil-townring",
+      "height": 4,
+      "expect": 1.7,
+      "ratio": 2.35,
+      "wall_fortress": 2.1,
+      "intrinsic_m": 5.48,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "civil-watermill",
+      "height": 5,
+      "expect": 1.7,
+      "ratio": 2.94,
+      "wall_fortress": 2.7,
+      "intrinsic_m": 9.884,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "civil-windmill",
+      "height": 7,
+      "expect": 1.7,
+      "ratio": 4.12,
+      "wall_fortress": 3.7,
+      "intrinsic_m": 13.233,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": [
+        "1.56x its building stature (4.5 men)"
+      ]
+    },
+    {
+      "id": "clerk",
+      "height": 1.6,
+      "expect": 1.6,
+      "ratio": 1,
+      "wall_fortress": 0.9,
+      "intrinsic_m": 0.998,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "construct",
+      "height": 2.6,
+      "expect": 2.6,
+      "ratio": 1,
+      "wall_fortress": 1.4,
+      "intrinsic_m": 3.16,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "core-bestial-lunge",
+      "height": 2,
+      "expect": 1.7,
+      "ratio": 1.18,
+      "wall_fortress": 1.1,
+      "intrinsic_m": 1.729,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "core-blob-surge",
+      "height": 2,
+      "expect": 1.7,
+      "ratio": 1.18,
+      "wall_fortress": 1.1,
+      "intrinsic_m": 1.23,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "core-brute-slam",
+      "height": 3,
+      "expect": 1.7,
+      "ratio": 1.76,
+      "wall_fortress": 1.6,
+      "intrinsic_m": 3.003,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "core-brute-stomp",
+      "height": 2.6,
+      "expect": 1.7,
+      "ratio": 1.53,
+      "wall_fortress": 1.4,
+      "intrinsic_m": 2.604,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "core-colossus-lean",
+      "height": 4.5,
+      "expect": 1.7,
+      "ratio": 2.65,
+      "wall_fortress": 2.4,
+      "intrinsic_m": 4.514,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "core-human-bow",
+      "height": 1.8,
+      "expect": 1.7,
+      "ratio": 1.06,
+      "wall_fortress": 1,
+      "intrinsic_m": 1.803,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "core-human-brace",
+      "height": 1.6,
+      "expect": 1.7,
+      "ratio": 0.94,
+      "wall_fortress": 0.9,
+      "intrinsic_m": 1.607,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "core-human-charge",
+      "height": 1.8,
+      "expect": 1.7,
+      "ratio": 1.06,
+      "wall_fortress": 1,
+      "intrinsic_m": 1.786,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "core-human-fall",
+      "height": 1.8,
+      "expect": 1.7,
+      "ratio": 1.06,
+      "wall_fortress": 1,
+      "intrinsic_m": 1.771,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "core-human-poleaxe",
+      "height": 2.2,
+      "expect": 1.7,
+      "ratio": 1.29,
+      "wall_fortress": 1.2,
+      "intrinsic_m": 2.206,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "core-human-sword",
+      "height": 1.8,
+      "expect": 1.7,
+      "ratio": 1.06,
+      "wall_fortress": 1,
+      "intrinsic_m": 1.809,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "core-human-throw",
+      "height": 1.9,
+      "expect": 1.7,
+      "ratio": 1.12,
+      "wall_fortress": 1,
+      "intrinsic_m": 1.904,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "core-human-walk",
+      "height": 1.8,
+      "expect": 1.7,
+      "ratio": 1.06,
+      "wall_fortress": 1,
+      "intrinsic_m": 1.8,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "core-quad-crouch",
+      "height": 1.6,
+      "expect": 1.7,
+      "ratio": 0.94,
+      "wall_fortress": 0.9,
+      "intrinsic_m": 0.691,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "core-quad-pounce",
+      "height": 2.2,
+      "expect": 1.7,
+      "ratio": 1.29,
+      "wall_fortress": 1.2,
+      "intrinsic_m": 1.898,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "core-serpent-coil",
+      "height": 2.4,
+      "expect": 1.7,
+      "ratio": 1.41,
+      "wall_fortress": 1.3,
+      "intrinsic_m": 2.404,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "core-serpent-strike",
+      "height": 4,
+      "expect": 1.7,
+      "ratio": 2.35,
+      "wall_fortress": 2.1,
+      "intrinsic_m": 2.857,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "core-slight-scurry",
+      "height": 1.2,
+      "expect": 1.7,
+      "ratio": 0.71,
+      "wall_fortress": 0.6,
+      "intrinsic_m": 1.202,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "core-slight-throw",
+      "height": 1.1,
+      "expect": 1.7,
+      "ratio": 0.65,
+      "wall_fortress": 0.6,
+      "intrinsic_m": 1.052,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "core-winged-dive",
+      "height": 2.4,
+      "expect": 1.7,
+      "ratio": 1.41,
+      "wall_fortress": 1.3,
+      "intrinsic_m": 1.884,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "gloam",
+      "height": 1.5,
+      "expect": 1.5,
+      "ratio": 1,
+      "wall_fortress": 0.8,
+      "intrinsic_m": 0.998,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "gnoll",
+      "height": 1.6,
+      "expect": 1.6,
+      "ratio": 1,
+      "wall_fortress": 0.9,
+      "intrinsic_m": 0.998,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "goblin",
+      "height": 1.05,
+      "expect": 1.05,
+      "ratio": 1,
+      "wall_fortress": 0.6,
+      "intrinsic_m": 0.998,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "graveregal",
+      "height": 6,
+      "expect": 6,
+      "ratio": 1,
+      "wall_fortress": 3.2,
+      "intrinsic_m": 6.551,
+      "edge": true,
+      "cap_px": 560,
+      "problems": []
+    },
+    {
+      "id": "hoarlevian",
+      "height": 7.5,
+      "expect": 7.5,
+      "ratio": 1,
+      "wall_fortress": 4,
+      "intrinsic_m": 6.416,
+      "edge": true,
+      "cap_px": 560,
+      "problems": []
+    },
+    {
+      "id": "hobgoblin",
+      "height": 1.6,
+      "expect": 1.6,
+      "ratio": 1,
+      "wall_fortress": 0.9,
+      "intrinsic_m": 0.998,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "jelly",
+      "height": 1.3,
+      "expect": 1.3,
+      "ratio": 1,
+      "wall_fortress": 0.7,
+      "intrinsic_m": 1.528,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "lizard",
+      "height": 1.5,
+      "expect": 1.5,
+      "ratio": 1,
+      "wall_fortress": 0.8,
+      "intrinsic_m": 0.998,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "maulwyrm",
+      "height": 7,
+      "expect": 7,
+      "ratio": 1,
+      "wall_fortress": 3.7,
+      "intrinsic_m": 6.836,
+      "edge": true,
+      "cap_px": 560,
+      "problems": []
+    },
+    {
+      "id": "mount-beast",
+      "height": 1.8,
+      "expect": 1.7,
+      "ratio": 1.06,
+      "wall_fortress": 1,
+      "intrinsic_m": 0.604,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "mount-construct",
+      "height": 1.9,
+      "expect": 1.7,
+      "ratio": 1.12,
+      "wall_fortress": 1,
+      "intrinsic_m": 0.908,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "mount-drake",
+      "height": 1.5,
+      "expect": 1.7,
+      "ratio": 0.88,
+      "wall_fortress": 0.8,
+      "intrinsic_m": 0.408,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "mount-drownedgrey",
+      "height": 1.6,
+      "expect": 1.7,
+      "ratio": 0.94,
+      "wall_fortress": 0.9,
+      "intrinsic_m": 0.732,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "mount-eldritch",
+      "height": 1.7,
+      "expect": 1.7,
+      "ratio": 1,
+      "wall_fortress": 0.9,
+      "intrinsic_m": 0.834,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "mount-horse",
+      "height": 1.6,
+      "expect": 1.7,
+      "ratio": 0.94,
+      "wall_fortress": 0.9,
+      "intrinsic_m": 0.877,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "mount-kelpie",
+      "height": 1.6,
+      "expect": 1.7,
+      "ratio": 0.94,
+      "wall_fortress": 0.9,
+      "intrinsic_m": 0.947,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "mount-nightmare",
+      "height": 1.6,
+      "expect": 1.7,
+      "ratio": 0.94,
+      "wall_fortress": 0.9,
+      "intrinsic_m": 0.822,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "mount-unicorn",
+      "height": 1.6,
+      "expect": 1.7,
+      "ratio": 0.94,
+      "wall_fortress": 0.9,
+      "intrinsic_m": 0.932,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "mount-winged",
+      "height": 1.7,
+      "expect": 1.7,
+      "ratio": 1,
+      "wall_fortress": 0.9,
+      "intrinsic_m": 0.838,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "oculant",
+      "height": 6,
+      "expect": 6,
+      "ratio": 1,
+      "wall_fortress": 3.2,
+      "intrinsic_m": 5.979,
+      "edge": true,
+      "cap_px": 560,
+      "problems": []
+    },
+    {
+      "id": "ogre",
+      "height": 2.8,
+      "expect": 2.8,
+      "ratio": 1,
+      "wall_fortress": 1.5,
+      "intrinsic_m": 3.187,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "pyrelisk",
+      "height": 5.5,
+      "expect": 5.5,
+      "ratio": 1,
+      "wall_fortress": 2.9,
+      "intrinsic_m": 2.822,
+      "edge": true,
+      "cap_px": 560,
+      "problems": []
+    },
+    {
+      "id": "rime",
+      "height": 1.4,
+      "expect": 1.4,
+      "ratio": 1,
+      "wall_fortress": 0.7,
+      "intrinsic_m": 0.807,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "sky",
+      "height": 1.6,
+      "expect": 1.6,
+      "ratio": 1,
+      "wall_fortress": 0.9,
+      "intrinsic_m": 0.818,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "troglodyte",
+      "height": 1.5,
+      "expect": 1.5,
+      "ratio": 1,
+      "wall_fortress": 0.8,
+      "intrinsic_m": 0.389,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "troop-bow",
+      "height": 1.8,
+      "expect": 1.7,
+      "ratio": 1.06,
+      "wall_fortress": 1,
+      "intrinsic_m": 1.805,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "troop-foot",
+      "height": 1.8,
+      "expect": 1.7,
+      "ratio": 1.06,
+      "wall_fortress": 1,
+      "intrinsic_m": 1.8,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "troop-horse",
+      "height": 1.6,
+      "expect": 1.7,
+      "ratio": 0.94,
+      "wall_fortress": 0.9,
+      "intrinsic_m": 1.609,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "uncolossus",
+      "height": 8.4,
+      "expect": 8.4,
+      "ratio": 1,
+      "wall_fortress": 4.5,
+      "intrinsic_m": 12.016,
+      "edge": true,
+      "cap_px": 560,
+      "problems": []
+    },
+    {
+      "id": "vine",
+      "height": 2.2,
+      "expect": 2.2,
+      "ratio": 1,
+      "wall_fortress": 1.2,
+      "intrinsic_m": 3.005,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "wisp",
+      "height": 0.9,
+      "expect": 0.9,
+      "ratio": 1,
+      "wall_fortress": 0.5,
+      "intrinsic_m": 0.998,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "wolf",
+      "height": 1.15,
+      "expect": 1.15,
+      "ratio": 1,
+      "wall_fortress": 0.6,
+      "intrinsic_m": 0.749,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    },
+    {
+      "id": "wraith",
+      "height": 1.9,
+      "expect": 1.9,
+      "ratio": 1,
+      "wall_fortress": 1,
+      "intrinsic_m": 2.36,
+      "edge": false,
+      "cap_px": "hPx*3.6",
+      "problems": []
+    }
+  ]
+}

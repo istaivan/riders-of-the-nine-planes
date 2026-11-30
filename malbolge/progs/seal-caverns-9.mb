@@ -1,0 +1,41 @@
+# The Sunless Caverns, stanchion 9 of nine.
+# 7 fragments. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# fragment 1
+DCBA@?>=~|4Xy1U/S-QrOp(L&J$Hi!EfCdz@aw=u;\r8Y6Wm3k1i/Pf,M*Ka
+'_%]#D!BX|?Uy<Rv9Os6Lp3Im0Fj-h+Ae(>b<`:^Kooooooooooooooooooo
+ooooooonLoS@o(o"o`o\=o+o$oV8o`oV8o$3o"o\Eo`oVDo#o(oV8o`o\=o+
+o(o`o!-o$.o_>o$3oS6oS:oV8o`onLoS?o*o$oo
+# fragment 2
+DCBA@?>=~|4Xy1U/S-QrOp(Lm%I#G!EfCdz@x>v<]s9q7X5Vl2Si/Pf,Mc)J
+'H^$\"CY}@VzTx;Qu8s6Lp3Im0Fj-h+Ae?c&<`Mooooooooooooooooooooo
+ooooooo'5oS?o*o$o`onLoS?o"o+o`o\Eo*o)oS@o"o`o'5oS6oS9o_Go`o!
+/o!o\EoS9o1o$(o`o$.oS:o$4o`oqMo2o\<oo
+# fragment 3
+DCBA@?>=~|4Xy1U/S-QrOp(Lm%Ij"Fg}Cdz@x>_u;\9Zp6Wm3k1R/Pf,d*b(
+I&G]#DZ~AW{>Tx;Qu8s6LpJn1l/EiCgAe(c&<`#9]7[|4XEooooooooooooo
+ooooooonLoS?o*o$o`o'5oS?oS:o$.o\Eo$oqMo`oV8o$3o$o`o\=o+o(o`o
+nLoS@oS9o\Eo$3o`oS9o'o`o\=o+o(o`oS6oS9o!o_Goo
+# fragment 4
+DCBA@?>=~|4X2Vw/StQr*No'Kl$Hi!EfCdz@x>v<]s9Z7Xn4l2Si/Pf,Mc)J
+`&G$E[!Y}@Vz=Sw:Pt7Mq4Jn1l/Ei,Bf)d'=a;_9]Joooooooooooooooooo
+oooooooqMo2o\<o`oS@o$.o_>o$3o`o!/o!o$oS:o`oS6o$o$4oS?oS:oVDo
+`o\=o+oS6oS9o\<oVDoS@o`oS?oS:o`o\=o+o(oo
+# fragment 5
+DCBA@?>=~|4X2Vw/S-QrOp(Lm%Ij"FgDe{Abx>v<]s9Zp6n4l2Si/g-Nd*K(
+I_%F\"Z~X|?z=Sw:Pt7Mq4Jn1l/Ei,Bf)d'=a$:^8\}5Y3WDoooooooooooo
+ooooooo$4o"oS6o+o`o'5oS9oS6o`oqMo$3o"oS6oV8oAo#oqMo2o\<o`onL
+oS?o*o$o`onLo$.oS:o\=o`o\=oS9o`o\EoS9o!o\FoEoo
+# fragment 6
+DCBA@?>=~|4Xy1Uv.Rs+O)MnKl$Hi!E}Cdz@aw=^t:[q7X5Vl2Si/P-Nd*Ka
+'H^$E[!B}@Vz=Sw:Pt7Mq4o2Hl/EiCgAe(c&<`:^8\Iooooooooooooooooo
+ooooooo$3o_>o$3oS6o2o`o$.o!-o$oS9o\<oS:o\=o`onLo$3o`oS@o$.o_
+>o$3o`o$3oS:o$4oV8o`onLoS?o"o+o`o\=o+o(oo
+# fragment 7
+DCBA@?>=~|4X2V0T.Rs+Op(LmJk#Gh~D|Bcy?w=^t:[q7o5m3Tj0h.Oe+c)J
+`&qooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+ooooooonLo-o$o"o$3oS6o`o\EoS9o!o\Fo*oS:oVDoAo#oS6o$o$4o$o!'o
+o

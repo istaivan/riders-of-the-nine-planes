@@ -1,0 +1,21 @@
+[package]
+name = "rider-vaults"
+version = "1.50.0"
+edition = "2021"
+description = "Deterministic vault / unique / artifact generator for Riders of the Nine Planes"
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+path = "rust/src/lib.rs"
+
+[dependencies]
+wasm-bindgen = "0.2"
+
+[profile.wasm-release]
+inherits = "release"
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"

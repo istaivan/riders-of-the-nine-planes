@@ -1,0 +1,24 @@
+# Extra-language Wasm modules ride inside the itch zip.
+# The live/ JS client stays the game. Additive only.
+graft = true
+canvas_id = "#game-canvas"
+title = "Riders of the Nine Planes"
+wasm_opt = true
+wasm_opt_level = "Oz"
+
+[clang]
+kernel_glob = "tools/wasm/*_kernel.c"
+
+[python]
+entry = "webpy/main.py"
+
+# v10.94 — the file-count budget switch (polyitch 0.1.27). Fewer filespecs, nothing lost.
+#   lean         polyitch moves what no page fetches (compiler intermediates,
+#                unreferenced .br/.gz twins) out of live/ into polyitch_ballast/
+#   full_bundle  tools/package_zips.py carries each of these SOURCE folders in the
+#                FULL zip as one inner <folder>.bundle.zip (every file, verified);
+#                ARCHIVE_FULL still carries them loose; tools/unbundle.py expands them
+[budget]
+lean = true
+ballast_dir = "polyitch_ballast"
+full_bundle = ["malbolge/progs", "ue5", "steam", "polyitch_ballast", "docs", "tools"]   # V1208_TOOLS_BUNDLE - tools/ joins at FULL 1007/1000 (two harness files a version); tools/unbundle.py stays loose   # V1168_LIE_OF_THE_LAND — docs/ joins at FULL 997/1000

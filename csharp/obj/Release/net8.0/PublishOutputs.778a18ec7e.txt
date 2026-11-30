@@ -1,0 +1,3 @@
+D:\DPS Phaser PRojects\Rider Of The Nine Planes\live\polyitch\pkg-csharp\RiderCatalog.runtimeconfig.json
+D:\DPS Phaser PRojects\Rider Of The Nine Planes\live\polyitch\pkg-csharp\emcc-props.json
+D:\DPS Phaser PRojects\Rider Of The Nine Planes\live\polyitch\pkg-csharp\web.config

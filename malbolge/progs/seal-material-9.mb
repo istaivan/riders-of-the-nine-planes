@@ -1,0 +1,50 @@
+# The Material Steppe, stanchion 9 of nine.
+# 9 fragments. Whitespace is ignored by the machine.
+# TECHNIQUE CITATIONS
+#   `j-seam` - `j` (d = mem[d]) is the one op that breaks the c/d lockstep, so d is pointed at a data region the generator filled itself
+#   `fragment-compilation` - a passage is cut into fragments each searched and VERIFIED by execution before it is emitted; nothing unproven ships
+#   `crazy-op-table` - `*`/`p` are driven by chosen operand bytes, so the search is per-character over (op, byte) instead of over chaos
+# fragment 1
+DCBA@?>=~|4Xy1U/S-QrOp(L&J$Hi!EfCdz@aw=u;\r8Y6Wm3k1i/Pf,d*K(
+I_%]#[!B}@Vz=Sw:Pt7Mq4Jn1Gk.i,Bf)?c=a;_Loooooooooooooooooooo
+ooooooonLoS@o(o"o`o\=o+o$oV8o`oV8o$3o"o\Eo`oVDo#o(oV8oBo`o\=
+o+o(o`oS@oS9oS6oV8o$3oV8o`onLoS?o*o$oo
+# fragment 2
+DCBA@?>=~|4Xy1U/S-QrOp(L&J$Hi!Ef|Bz@a>_u;s9Zp6W4Uk1Rh.f,d*Ka
+'_%]#DZ~A|?Uy<RvPtNr5p3Im0Fj-Cg*@d'=aNoooooooooooooooooooooo
+ooooooo\FoS:o!o1o`o!/o!o&oS9oS6o(o`oqMo2o\<o`o$4oS9o?o#o\=o+
+o(oqMo`onLoS?o*o$o`oV8o\=o$.oS:o$4oo
+# fragment 3
+DCBA@?>=~|4Xy1U/StQr*No'Kl$Hi!Ef|Bcy?`=^t:r8p6W4Uk1Rh.Oe+Lb(
+I&G]#DZ~X|?Uy<Rv9t7MqKoIm0Fj-h+Ae?c&<`#9]~6ZGooooooooooooooo
+ooooooo$.o\Eo$o`o'5o$.o!-oS?oS:oVDo`oS9o"o(o`onLo$.oqMo$(o`o
+nLoS@o$o!-oS@o`o\=o+o(oqMo`oS:o(o_>o$3oS6oo
+# fragment 4
+DCBA@?>=~|4Xy1U/S-Qr*No'Kl$HiFg}Cdz@x>v<]s9Zp6W4Uk1i/Pf,M*Ka
+'_%F\"Z~AW{>Tx;Qu8s6Lp3Im0k.DhBf)?cPoooooooooooooooooooooooo
+ooooooo$4oS9o?o#oVDo$3o\=o`o\<oV;oAo#o$4oS9o`oS:o!o\=o`oV8oH
+o$4o%o\Eo$3o!'o`o$4oS9o`oS:o!o\=oo
+# fragment 5
+DCBA@?>=~|4Xy1Uv.Rs+Op(LmJk#G!E}CdAbx>v<]s9q7Xn4U2Si/g-Nd*b(
+I&G]#[!Y}@{>TxRv9OsMq4o2HlFj-Cg*@dQooooooooooooooooooooooooo
+ooooooo!-oS9o\<oS:o\=o`o\=o+o(o`oS@o(oS6oPo!'o`oS6o$o$4o$o`o
+\=o+o(o`o\Eo*oS:o(o`o$3o"oV8o\=oo
+# fragment 6
+DCBA@?>=~|4Xy1Uv.R,P*NoLm%I#G!EfCdz@aw=u;s9Zp6W4Uk1Rh.Oe+Lb(
+I_%F\"CY}@{>Tx;Qu8Nr5Ko2HlFj-h+Ae(>b%;_Loooooooooooooooooooo
+ooooooo\<oS:o\=o*o*o`o\=o+o(o`oVDoS6oJoHoV8o`o!-oS@o$.oS:oVD
+o$3oV8o`o!-oS9o\EoS9o\<o!o`o$.oS:o$4oo
+# fragment 7
+DCBA@?>=~|4X2V0T.RsPq)Mn&J$Hi!EfCdz@x>_u;\r8Yo5Vl2j0h.Oe+Lb(
+I_%F\"Z~AW{>Tx;Qu8s6Lp3ImGk.Dh+f)?c=a$:^!7[|4XEooooooooooooo
+ooooooo\=o+o(o"o`o\Fo$3o$oV;o`oS6o$o$4oS?oS:oVDoAo#oV8oS9o_G
+o$3o!oS9o$4oqMo`o_Go\<o#o\=o`oS6o(o$.o!-oS@oo
+# fragment 8
+DCBA@?>=~|4X2V0TuRs+Op(L&Jk#G!Ef|Bc@aw=^t:r8Yo5V3Tj0Qg-Nd*K(
+I_%]#[!B}@Vz=Sw:Pt7Mq4o2Hl/Ei,Bf@d'=a$:^8\}5YFoooooooooooooo
+ooooooo\=o+o(o`oV8o$3o#oS9o"o$4o`oV8o$3o"o\Eo`o$.oS:o$4o`oV8
+oHo9o`onLoS@o$.o\=o`oS@o$.oV;o!o$3oS:o(o$4oo
+# fragment 9
+DCBA@?>=~|4X2Vw/S-Q+O<oooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooS@o(oS6o(o?oo

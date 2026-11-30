@@ -1,0 +1,113 @@
+api_name,field,english
+FIRST_CHARGE,name,The First Charge
+FIRST_CHARGE,description,Enter your first plane.
+A_NAME_IN_THE_REGISTER,name,A Name in the Register
+A_NAME_IN_THE_REGISTER,description,Begin a named journey.
+SIX_SADDLES,name,Six Saddles
+SIX_SADDLES,description,Have six mounts entered against your name.
+NINE_PLANES,name,Nine Planes
+NINE_PLANES,description,Reach the ninth plane.
+THE_SEAL,name,The Ninth
+THE_SEAL,description,Strike the Seal.
+A_STANCHION_LOOSENED,name,A Stanchion Loosened
+A_STANCHION_LOOSENED,description,Loosen a stanchion.
+HOLLOW_WALL,name,Hollow Wall
+HOLLOW_WALL,description,Shatter a secret wall.
+THE_LISTS,name,The Lists
+THE_LISTS,description,Carry a course in the Lists.
+THE_LONG_STAIR,name,The Long Stair
+THE_LONG_STAIR,description,Meet the long stair.
+THE_ASCENT,name,The Ascent
+THE_ASCENT,description,Rise one rung of the cavalier's ascent.
+SEATED,name,Seated
+SEATED,description,Take a seat of peerage.
+CAREER_SPEED,name,Career Speed
+CAREER_SPEED,description,Hold SPEED 8 or more.
+A_WARDEN_FELLED,name,A Warden Felled
+A_WARDEN_FELLED,description,Fell a warden.
+THE_COUNTER,name,The Counter
+THE_COUNTER,description,Spend 100 essence at the houses.
+MASTER_CAVALIER,name,Master-Cavalier
+MASTER_CAVALIER,description,Earn six Mount Masteries.
+THE_COMPANY,name,The Company
+THE_COMPANY,description,Ride with a follower.
+A_PARCEL_HELD,name,A Parcel Held
+A_PARCEL_HELD,description,Hold a parcel of ground.
+THE_STABLES,name,The Stables
+THE_STABLES,description,Have twenty-four mounts entered against your name.
+DEEP_DESCENT,name,Deep Descent
+DEEP_DESCENT,description,Reach the eighteenth plane.
+UNTOUCHED,name,Untouched
+UNTOUCHED,description,Clear a plane without taking a hit.
+THE_MARCH,name,The March
+THE_MARCH,description,Ride the Interplanar March.
+A_WORD_AT_THE_HALL,name,A Word at the Hall
+A_WORD_AT_THE_HALL,description,Hold an audience with a lord.
+THE_HALL_OF_RIDERS,name,The Hall of Riders
+THE_HALL_OF_RIDERS,description,Place a score in the Hall.
+THE_WRIGHTS,name,The Wrights
+THE_WRIGHTS,description,Raise a band of wrights at a town of yours.
+THE_WATER_MEADOW,name,The Water-Meadow
+THE_WATER_MEADOW,description,See a work of your wrights grow a stage.
+THE_WARDED_WAY,name,The Warded Way
+THE_WARDED_WAY,description,Ward a stretch of road against the Unmaking.
+A_LEY_NODE,name,A Ley-Node
+A_LEY_NODE,description,Raise a leystone beside a shrine or an obelisk.
+THE_STOCKADE,name,The Stockade
+THE_STOCKADE,description,Raise a freestanding fort on the March.
+THE_FORTRESS,name,The Fortress
+THE_FORTRESS,description,Raise a fort to a fortress.
+THE_GATE_IS_DOWN,name,The Gate Is Down
+THE_GATE_IS_DOWN,description,Take a rival house's fort by storm.
+THE_WALLS_HELD,name,The Walls Held
+THE_WALLS_HELD,description,Hold a fort of yours against a rival host.
+FORM_S9,name,Form S-9
+FORM_S9,description,Besiege anything on the Brass Bureau and wait for the stamp.
+A_VERY_SURPRISED_FISH,name,A Very Surprised Fish
+A_VERY_SURPRISED_FISH,description,See a stone leave an onager and arrive as something else.
+THE_FAR_BANK,name,The Far Bank
+THE_FAR_BANK,description,Force a river crossing against a host.
+THE_BANK_HELD,name,The Bank Held
+THE_BANK_HELD,description,Hold a river bank against a host that must cross to you.
+THE_TIDE,name,The Tide
+THE_TIDE,description,Fight on the Salt's dry riverbed when the tide comes in.
+HIGH_GROUND,name,High Ground
+HIGH_GROUND,description,"Win a field fought on a ridge, a mesa or a crater's rim."
+THE_SHORE,name,The Shore
+THE_SHORE,description,"Fight on a shoreline, the sea on your flank."
+UNDER_THE_ROOF,name,Under the Roof
+UNDER_THE_ROOF,description,Fight a field under the Caverns' stalactites.
+UNOPPOSED,name,Unopposed
+UNOPPOSED,description,Be crowned without a house rising against your claim.
+THE_HOUSES_HAVE_FORMED,name,The Houses Have Formed
+THE_HOUSES_HAVE_FORMED,description,Ride five hundred moves: the Seat may be pressed.
+THE_STALLS,name,The Stalls
+THE_STALLS,description,Choose a beast from an ostler with several in the stalls.
+THE_LINE_GOES_ON,name,The Line Goes On
+THE_LINE_GOES_ON,description,See an heir of your house take up the saddle.
+A_BLOODWRIT,name,A Bloodwrit
+A_BLOODWRIT,description,File a Bloodwrit at the Customs and take ground under it.
+THE_ALEPH,name,The Aleph
+THE_ALEPH,description,Look upon the Aleph of the Nine Planes.
+WELL_TURNED_OUT,name,Well Turned Out
+WELL_TURNED_OUT,description,Take the field with your company in a coat of arms.
+A_CLEAN_SIEGE,name,A Clean Siege
+A_CLEAN_SIEGE,description,Take a fort losing less than a tenth of the men you brought.
+THE_LONG_ROAD,name,The Long Road
+THE_LONG_ROAD,description,Ride two thousand moves in one journey.
+MOONMILK_SHOWN,name,Moonmilk
+MOONMILK_SHOWN,description,See moonmilk for the first time.
+WYRMGLASS_SHOWN,name,Wyrmglass
+WYRMGLASS_SHOWN,description,See wyrmglass for the first time.
+GLOAMTHREAD_SHOWN,name,Gloamthread
+GLOAMTHREAD_SHOWN,description,See gloamthread for the first time.
+THUNDERBRASS_SHOWN,name,Thunderbrass
+THUNDERBRASS_SHOWN,description,See thunderbrass for the first time.
+GREENAMBER_SHOWN,name,Greenamber
+GREENAMBER_SHOWN,description,See greenamber for the first time.
+FORTY_EIGHT_HORSES,name,Forty-Eight Horses
+FORTY_EIGHT_HORSES,description,Have forty-eight mounts entered against your name.
+A_TOWNS_WALLS,name,A Town's Walls
+A_TOWNS_WALLS,description,Raise the walls of a town of yours.
+A_CIRCUIT_TAKEN,name,A Circuit Taken
+A_CIRCUIT_TAKEN,description,Take a circuit of a fortified town.

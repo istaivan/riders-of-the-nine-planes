@@ -1,0 +1,210 @@
+# -*- coding: utf-8 -*-
+"""THE STANCHION PASSAGES — the only place this text exists as characters.
+
+Nine planes. Nine stanchions to a seal. Each stanchion carries a passage, and
+`gen_seals.py` compiles each passage into a SEQUENCE of Malbolge programs —
+about forty characters to a program, because that is what one jump affords.
+
+After generation the game holds only the programs. This file is the source and
+the record; nothing in `live/` imports it and nothing in the shipped zip
+contains it. If you want to know what a stanchion says without running the
+machine, read it here. The game has no such option.
+
+THE VOICE. These are cut into stone by people who expected to be dead before
+anybody read them, in a world where the horse is the unit of everything — of
+distance, of wealth, of trust and of grief. They are terse because cutting is
+slow. They are about riding because everything here is.
+
+Uppercase throughout: this is carving, not correspondence.
+"""
+
+SEALS = []
+
+# ---------------------------------------------------------------------------
+# I. THE MATERIAL STEPPE — where the first riders set the first seal, and did
+#    not understand what they were doing.
+# ---------------------------------------------------------------------------
+SEALS.append({
+    'id': 'material',
+    'name': 'The Material Steppe',
+    'stanchions': [
+        "THE FIRST STANCHION WAS SET BY A RIDER WHO DID NOT EXPECT TO BE "
+        "REMEMBERED. SHE DROVE IT IN AT THE WALK, WHICH IS THE ONLY PACE "
+        "THAT HOLDS A LINE STRAIGHT OVER LONG GROUND. EVERY STANCHION AFTER "
+        "HERS IS SET TO THAT LINE. THE GRASS HAS COME BACK NINE HUNDRED "
+        "TIMES AND THE LINE HAS NOT MOVED.",
+
+        "WE DID NOT KNOW WE WERE MAKING A SEAL. WE THOUGHT WE WERE MAKING A "
+        "FENCE. THE DIFFERENCE ONLY MATTERS FROM THE OTHER SIDE, AND BY THE "
+        "TIME ANYBODY STOOD ON THE OTHER SIDE IT WAS TOO LATE TO CALL IT "
+        "ANYTHING ELSE. A FENCE KEEPS YOUR HORSES IN. A SEAL KEEPS "
+        "SOMETHING ELSE OUT. WE BUILT ONE AND GOT THE OTHER.",
+
+        "THE PRICE WAS NINE MARES AND THE WOMAN WHO BRED THEM. SHE WENT "
+        "FIRST, ON FOOT, WHICH SHE HAD NOT DONE SINCE SHE WAS SEVEN YEARS "
+        "OLD. THE MARES FOLLOWED HER WITHOUT BEING LED. THAT IS THE WHOLE "
+        "ACCOUNT AND IT IS ENOUGH. DO NOT ASK THE STEPPE FOR A LONGER ONE.",
+
+        "THE RULE IS SIMPLE AND IT IS NOT NEGOTIABLE. RIDE THE LINE, NEVER "
+        "ACROSS IT. A RIDER WHO CROSSES THE LINE IS NOT PUNISHED. A RIDER "
+        "WHO CROSSES THE LINE IS SIMPLY ON THE OTHER SIDE, WHICH IS WORSE "
+        "THAN ANY PUNISHMENT WE COULD HAVE THOUGHT OF.",
+
+        "IF THE GRASS AHEAD OF YOU IS FLATTENED IN A CIRCLE AND THERE IS NO "
+        "DUNG IN IT, SOMETHING STOOD THERE AND IT WAS NOT A HORSE. TURN "
+        "YOUR MOUNT WITH YOUR LEGS AND NOT WITH THE REIN. SHE HAS ALREADY "
+        "SEEN IT. SHE IS WAITING TO BE TOLD SHE MAY GO.",
+
+        "TRUST THE EARS BEFORE THE EYES. A HORSE LOOKS AT WHAT INTERESTS "
+        "HER AND LISTENS TO WHAT FRIGHTENS HER, AND ON THIS PLANE THOSE "
+        "ARE NEVER THE SAME THING. WHEN BOTH EARS GO FORWARD AND STAY "
+        "FORWARD, GET OFF THE LINE. WE HAVE LOST MORE RIDERS TO CURIOSITY "
+        "THAN TO ANYTHING BELOW.",
+
+        "COUNT THE STANCHIONS EVERY SEASON. NINE IS RIGHT. EIGHT MEANS ONE "
+        "HAS BEEN TAKEN, AND A TAKEN STANCHION IS NEVER FOUND AGAIN, ONLY "
+        "REPLACED. TEN MEANS SOMETHING HAS SET ONE OF ITS OWN, AND THAT IS "
+        "THE COUNT WE ARE ALL AFRAID OF. WE HAVE COUNTED TEN ONCE.",
+
+        "WHAT IS UNDER THE STEPPE IS NOT BURIED. BURIED MEANS SOMEBODY PUT "
+        "IT THERE. IT WAS HERE WHEN THE GRASS AROSE AND IT WILL BE HERE "
+        "AFTER. WE DID NOT SEAL IT IN. WE MARKED WHERE IT ALREADY WAS SO "
+        "THAT OUR CHILDREN WOULD KNOW WHICH GROUND TO GRAZE.",
+
+        "WHEN THIS SEAL GOES, THE HORSES WILL KNOW BEFORE YOU DO. THEY WILL "
+        "STAND ALL FACING ONE WAY, WHICH THEY NEVER DO. GET UP. DO NOT "
+        "SADDLE. DO NOT COUNT THE HERD. RIDE THE LINE EAST UNTIL THE GRASS "
+        "CHANGES COLOUR AND THEN KEEP RIDING. SOMEBODY MUST REACH THE "
+        "SECOND SEAL AND SAY WHAT HAPPENED HERE.",
+    ],
+})
+
+# ---------------------------------------------------------------------------
+# II. THE EMBER WASTES — where the ground is the enemy and the shoeing is the
+#     whole art.
+# ---------------------------------------------------------------------------
+SEALS.append({
+    'id': 'fire',
+    'name': 'The Ember Wastes',
+    'stanchions': [
+        "THIS STANCHION IS SET IN GLASS, NOT STONE. THE HEAT MADE THE GLASS "
+        "AND THE GLASS HOLDS BETTER THAN ANYTHING WE COULD HAVE CARRIED "
+        "HERE. THAT IS THE FIRST LESSON OF THE WASTES AND EVERY OTHER "
+        "LESSON IS A VERSION OF IT. USE WHAT THE GROUND HAS ALREADY MADE. "
+        "YOU CANNOT BRING ENOUGH.",
+
+        "SHOE COLD. SHOE COLD. SHOE COLD. A HOT SHOE ON THIS GROUND WELDS "
+        "TO THE GROUND AND THE HORSE LEAVES THE FOOT BEHIND. WE HAVE "
+        "WRITTEN IT THREE TIMES BECAUSE THE FARRIER WHO SET THIS STANCHION "
+        "HAD BEEN TOLD ONLY TWICE.",
+
+        "THE WASTES DO NOT WANT ANYTHING FROM YOU. THIS IS THE HARDEST PART "
+        "FOR RIDERS FROM THE STEPPE TO UNDERSTAND. THERE IS NO BARGAIN "
+        "AVAILABLE. THE GROUND IS NOT ANGRY AND IT IS NOT WAITING. IT IS "
+        "SIMPLY HOTTER THAN YOU AND IT WILL BE HOTTER THAN YOU TOMORROW.",
+
+        "WATER FIRST. ALWAYS WATER FIRST. A RIDER WHO DRINKS BEFORE HIS "
+        "HORSE ON THIS PLANE WILL WALK OUT OF IT, AND NOBODY WALKS OUT OF "
+        "THE EMBER WASTES. THE ORDER IS NOT COURTESY. THE ORDER IS "
+        "ARITHMETIC.",
+
+        "THE FIRE HERE IS OLDER THAN BURNING. IT DOES NOT CONSUME AND IT "
+        "DOES NOT GO OUT, AND WE HAVE NO WORD FOR THAT SO WE CALL IT FIRE "
+        "AND HOPE THE NEXT PEOPLE FIND A BETTER ONE. IF YOUR MARE WILL NOT "
+        "CROSS A GLOWING SEAM, SHE IS RIGHT AND YOUR EYES ARE WRONG.",
+
+        "NINE FARRIERS CAME TO SET THESE STANCHIONS AND THREE WENT HOME. "
+        "THAT IS A BETTER RATIO THAN THE SEAL BEFORE THIS ONE AND A WORSE "
+        "RATIO THAN THE SEAL AFTER. WE PUT THE NUMBER HERE SO NOBODY HAS "
+        "TO GUESS, AND SO THE GUILD CANNOT LATER SAY IT WAS SAFE.",
+
+        "IF THE EMBERS RUN UPHILL, THE SEAL IS WORKING. IF THE EMBERS LIE "
+        "STILL, SOMETHING BELOW IS HOLDING ITS BREATH. THAT IS THE ONLY "
+        "WARNING THIS PLANE GIVES AND IT GIVES IT ABOUT LONG ENOUGH TO "
+        "MOUNT.",
+
+        "DO NOT BURY YOUR DEAD HERE. THERE IS NOWHERE TO PUT THEM THAT IS "
+        "NOT ALREADY SOMETHING ELSE'S FLOOR. CARRY THEM OR LEAVE THEM ON "
+        "THE GLASS WHERE THEY CAN BE SEEN AND COUNTED. WE HAVE FOUND THAT "
+        "RIDERS BEAR THIS BETTER THAN THEY EXPECT TO.",
+
+        "WHEN THIS SEAL GOES THE WASTES WILL GO COLD, AND EVERY RIDER WHO "
+        "HAS EVER CROSSED THEM WILL THINK THAT IS GOOD NEWS. IT IS NOT. "
+        "THE HEAT IS THE LID. RIDE FOR THE RIME AND TELL THEM THE EMBERS "
+        "HAVE GONE OUT. THEY WILL KNOW WHAT IT MEANS EVEN IF YOU DO NOT.",
+    ],
+})
+
+# ---------------------------------------------------------------------------
+# III. THE RIME EXPANSE — where everything keeps, including the things that
+#      should have been allowed to rot.
+# ---------------------------------------------------------------------------
+SEALS.append({
+    'id': 'frost',
+    'name': 'The Rime Expanse',
+    'stanchions': [
+        "NOTHING ROTS HERE. UNDERSTAND WHAT THAT MEANS BEFORE YOU RIDE ON. "
+        "EVERY HORSE THAT HAS EVER FALLEN ON THIS EXPANSE IS STILL LYING "
+        "WHERE IT FELL, IN THE POSITION IT FELL IN, WITH ITS TACK ON. YOU "
+        "WILL PASS THEM. THEY ARE NOT A WARNING AND THEY ARE NOT A GRAVE. "
+        "THEY ARE JUST STILL HERE.",
+
+        "THE COLD IS NOT THE DANGER. THE COLD IS THE SEAL. IT IS DOING "
+        "EXACTLY WHAT WE ASKED IT TO DO AND IT WILL DO IT TO YOU TOO IF "
+        "YOU STOP MOVING, WITHOUT MALICE AND WITHOUT EXCEPTION. KEEP THE "
+        "PACE. THE PACE IS THE WHOLE OF THE ART ON THIS PLANE.",
+
+        "A HORSE'S BREATH TELLS YOU THE TEMPERATURE BETTER THAN YOUR OWN "
+        "HANDS. WHEN HER BREATH STOPS SHOWING, IT IS COLD ENOUGH TO KILL "
+        "AND YOU HAVE PERHAPS AN HOUR. WHEN HER BREATH SHOWS AND YOURS "
+        "DOES NOT, YOU ARE ALREADY DYING AND SHE IS NOT.",
+
+        "WE SET THESE STANCHIONS IN SUMMER, WHICH ON THE RIME MEANS THE "
+        "THREE DAYS THE SURFACE WILL TAKE AN IRON POINT. IF YOU ARE "
+        "READING THIS IN ANY OTHER SEASON YOU CANNOT REPAIR ANYTHING YOU "
+        "FIND BROKEN. MARK IT, RIDE ON, AND COME BACK IN SUMMER.",
+
+        "THE THINGS UNDER THE ICE ARE NOT ASLEEP. ASLEEP IS A KINDNESS WE "
+        "INVENTED FOR OURSELVES. THEY ARE AWAKE AND SLOW, AND THE ICE IS "
+        "NOT A DOOR THEY CANNOT OPEN BUT A DEPTH THEY HAVE NOT FINISHED "
+        "CROSSING. WE ARE NOT KEEPING THEM OUT. WE ARE KEEPING THEM SLOW.",
+
+        "IF YOU HEAR A HORN ON THE RIME, IT IS NOT A HORN. NOTHING CARRIES "
+        "SOUND ACROSS THIS EXPANSE, WHICH IS WHY WE USE FLAGS. RIDE "
+        "TOWARDS FLAGS. RIDE AWAY FROM MUSIC. THE RIDERS WHO DID THE "
+        "OPPOSITE ARE THE ONES YOU HAVE BEEN PASSING SINCE THE FIRST "
+        "STANCHION.",
+
+        "OUR GREY LINE IS BRED FOR THIS AND STILL LOSES ONE IN FOUR. DO "
+        "NOT BUY A HORSE AT THE RIME GATE FROM A DEALER WHO PROMISES "
+        "BETTER THAN THAT. HE IS EITHER LYING OR SELLING YOU SOMETHING "
+        "THAT HAS BEEN OUT HERE LONGER THAN HE HAS.",
+
+        "COUNT YOUR PARTY AT EVERY STANCHION AND SAY THE NAMES ALOUD. THE "
+        "COLD TAKES PEOPLE QUIETLY AND FROM THE BACK OF THE COLUMN, AND A "
+        "PARTY CAN RIDE HALF A DAY SHORT OF A MAN WITHOUT NOTICING. SAYING "
+        "THE NAMES IS NOT SENTIMENT. IT IS THE ONLY HEADCOUNT THAT WORKS "
+        "WHEN EVERYONE IS HOODED.",
+
+        "WHEN THIS SEAL GOES THERE WILL BE A THAW, AND IT WILL LOOK LIKE "
+        "MERCY. EVERY HORSE ON THIS PLANE WILL STAND UP. RIDE. DO NOT "
+        "LOOK BACK TO SEE WHETHER WHAT WE SAID IS TRUE. IT IS TRUE. THAT "
+        "IS WHY THERE ARE NINE STANCHIONS HERE AND ONLY SEVEN ON THE "
+        "PLANE BELOW.",
+    ],
+})
+
+# ---------------------------------------------------------------------------
+# THE OTHER SIX PLANES. Split across files only because one module of
+# twenty-seven thousand characters of carving is unpleasant to work in.
+# ---------------------------------------------------------------------------
+from seal_corpus_b import MORE as _B      # noqa: E402
+from seal_corpus_c import MORE as _C      # noqa: E402
+
+SEALS.extend(_B)
+SEALS.extend(_C)
+
+assert len(SEALS) == 9, 'nine planes, nine seals'
+for _s in SEALS:
+    assert len(_s['stanchions']) == 9, '%s has %d stanchions, not nine' % (
+        _s['id'], len(_s['stanchions']))
