@@ -48,6 +48,18 @@ doctor, safety scan, `pylon commit` if anything changed, `pylon push` to GitHub,
    Cold Return's request. That part is ours, not hypolayer's. It does show the cost of a web-only request: a valid
    Pylon token was in hand the whole time, and it cannot file one.
 
+## Attempt 2: 2026-12-22, 07:22:21 to 07:23:23 PT (62 s), exit 1
+
+This attempt committed attempt 1's report (6c57158, through `pylon commit`) and pushed it to GitHub.
+
+1. **The new commit carries no context.** Pylon registered 6c57158, then skipped it on push: "no prompt uuid ...
+   (session has no ingested prompt)". The Claude Code session that wrote and committed it is never ingested on
+   Windows (Cold Return's failure 1), so a commit made by Pylon, in a Pylon repository, minutes after a Pylon push,
+   still has nothing attached. The push exited 0 again.
+2. **No backfill this time.** No queue-full warnings and no timeout. Whether attempt 1's backfill is now marked done,
+   or was simply not retried, is unknown; nothing told us.
+3. **The request still could not be filed.** Same out-of-date stored password as attempt 1.
+
 ## What comes next
 
 Douglas stores his current password (`python wincred.py store istaivan`), pylonadd files the request (an import of
