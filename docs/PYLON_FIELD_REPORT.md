@@ -75,8 +75,16 @@ With the new checked store step, hypolayer accepted the first password Douglas e
 night before. The account had kept it all along; the passwords stored for attempts 1 to 3 were later ones it never
 had. Nothing on hypolayer's side was wrong here.
 
+## Attempt 4: 2026-12-22, 07:40:59 to 07:41:23 PT (24 s), exit 0
+
+Attempt 4 committed attempt 3's notes (e785b75; three commits now skipped on push, "no prompt uuid") and pushed
+them to GitHub. The web sign-in worked, and pylonadd filed the repository request: an import of
+https://github.com/istaivan/riders-of-the-nine-planes, which is public, 606 MB. hypolayer answered "Request sent.
+You'll see it here once an admin reviews it." It now waits for an admin, as Cold Return's did. A watcher checks
+every 10 minutes and runs pylonadd once the repository appears.
+
 ## What comes next
 
-Douglas stores his current password (`python wincred.py store istaivan`), pylonadd files the request (an import of
-the GitHub repository), and once an admin approves it, pylonadd pushes. Cold Return's request took 8 h 17 min to
-approve (20:45 to 05:02 PT). Later attempts will be added here.
+Once an admin approves the request, hypolayer imports the GitHub repository and pylonadd pushes this report's
+latest commit through `pylon push`. Cold Return's request took 8 h 17 min to approve (20:45 to 05:02 PT); whether a
+606 MB import goes through is the next thing to see. Later attempts will be added here.
