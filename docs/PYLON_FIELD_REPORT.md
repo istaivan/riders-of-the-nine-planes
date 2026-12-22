@@ -1,0 +1,55 @@
+# Pylon field report: Riders of the Nine Planes
+
+For the people at hypolayer. Written 2026-12-22 by Claude at Douglas P. Stoothoff's request, while pushing this game to
+git.hypolayer.com with Pylon 0.4.9 (built 2026-12-19) on Windows 11. It goes with Cold Return's report
+(github.com/istaivan/cold-return, docs/PYLON_FIELD_REPORT.md), which has the root cause of the missing Claude context.
+Douglas pushed this one "for amusing fun", expecting it to fail in many ways. Each attempt is recorded below as it
+happened. Everything here was observed, not guessed; where the cause is unknown, it says so.
+
+## The repository, before Pylon
+
+Riders of the Nine Planes is a Steam roguelike, version 12.51.0, built over months by many AI seats. Its three
+commits (2026-11-30 00:05 to 00:28 PT) were made by gitrepadd, a plain-git publisher, three weeks before Pylon was
+installed, so none of them can carry Pylon context. It tracks 8,057 files in a 592 MB pack, public on GitHub as
+istaivan/riders-of-the-nine-planes. The tool used was pylonadd (D:\DPS PylonADD, made by Douglas with Claude):
+doctor, safety scan, `pylon commit` if anything changed, `pylon push` to GitHub, then hypolayer.
+
+## Attempt 1: 2026-12-22, 07:14:47 to 07:20:14 PT (5 min 27 s), exit 1
+
+1. **Pylon sees part of each agent's sessions, and none of four agents.** pylonadd's doctor counts each agent's own
+   transcripts that mention this folder and compares them with `pylon session diff`:
+
+   | Agent | Session files here | Pylon sees |
+   |---|---|---|
+   | Grok Build | 214 | not captured |
+   | Antigravity | 61 | 57 |
+   | Codex CLI | 29 | 18 |
+   | Freebuff (Codebuff) | 10 | not captured |
+   | Copilot | 5 | 1 |
+   | Claude Code | 1 | 0 (Windows folder-name decoding; Cold Return report, failure 1) |
+   | Cursor | 1 | not captured |
+
+   Grok Build alone holds 214 of the 321 session files. The cause of the partial Codex, Antigravity and Copilot counts
+   was not investigated.
+2. **`pylon push` to GitHub started a backfill to hypolayer, and the recorder dropped batches.** Pushing to the
+   GitHub remote (not hypolayer) began a "repo backfill" of session events to git.hypolayer.com. Over three minutes
+   it logged 33 lines of `WARN Recorder queue full: dropping recording batch` (07:17:15 to 07:20:06). Cold Return saw
+   the same warning in a dry run (its failure 4); here it happened on a real push.
+3. **The backfill timed out and gave up after one retry.** Then:
+   `WARN send failed; retrying in smaller batches error="POST /api/pylon/v1/session-events: ... context deadline
+   exceeded" events=100 nextSize=50`, followed at once by `pylon: repo backfill skipped: context deadline exceeded`.
+   It announced smaller batches but skipped the backfill instead of sending them. Whether any events reached the
+   server is unknown.
+4. **The push still exited 0.** Git answered "Everything up-to-date" and pylon exited 0 after dropping batches and
+   skipping the backfill, the same silent success as Cold Return's failure 2.
+5. **The repository request could not be filed.** hypolayer has no istaivan/riders-of-the-nine-planes, and accounts
+   cannot create repositories (Cold Return's failure 6), so pylonadd signs in to the web form. The sign-in failed
+   because the password pylonadd keeps in Windows Credential Manager is out of date: Douglas changed it after
+   Cold Return's request. That part is ours, not hypolayer's. It does show the cost of a web-only request: a valid
+   Pylon token was in hand the whole time, and it cannot file one.
+
+## What comes next
+
+Douglas stores his current password (`python wincred.py store istaivan`), pylonadd files the request (an import of
+the GitHub repository), and once an admin approves it, pylonadd pushes. Cold Return's request took 8 h 17 min to
+approve (20:45 to 05:02 PT). Later attempts will be added here.
