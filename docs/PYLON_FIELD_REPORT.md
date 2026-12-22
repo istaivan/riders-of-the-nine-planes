@@ -83,8 +83,20 @@ https://github.com/istaivan/riders-of-the-nine-planes, which is public, 606 MB. 
 You'll see it here once an admin reviews it." It now waits for an admin, as Cold Return's did. A watcher checks
 every 10 minutes and runs pylonadd once the repository appears.
 
-## What comes next
+## Attempt 5: approved, 2026-12-22 08:02:20 to 08:02:49 PT (29 s), exit 0
 
-Once an admin approves the request, hypolayer imports the GitHub repository and pylonadd pushes this report's
-latest commit through `pylon push`. Cold Return's request took 8 h 17 min to approve (20:45 to 05:02 PT); whether a
-606 MB import goes through is the next thing to see. Later attempts will be added here.
+An admin approved the request: hypolayer created istaivan/riders-of-the-nine-planes at 07:56:03 PT, 15 minutes after
+it was filed (Cold Return's took 8 h 17 min). The 606 MB import of the GitHub repository went through whole, with
+main at e785b75. The watcher saw the repository at 08:02:20; pylonadd committed attempt 4's notes (b974b4b) and
+pushed them to GitHub and hypolayer, which both ended on b974b4b. No queue-full warnings, no backfill, no timeout.
+
+The push printed eight "no prompt uuid" skip lines: each of the four commits made through `pylon commit` was skipped
+on both pushes, and exit was 0.
+
+## Where it ended
+
+The game is on hypolayer, and the parts that are plain git all worked: the import, the push and the token sign-in.
+What Pylon adds did not arrive: of the seven commits here, the three from before Pylon cannot carry context, and the
+four made through `pylon commit` carry none, because the Claude Code session that made them is never ingested on
+Windows (Cold Return's failure 1). Grok Build's 214 sessions, the largest share of this game's history, are not
+captured at all. Fixing the folder-name decoding and adding Grok Build, Cursor and Freebuff would change both.
