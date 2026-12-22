@@ -44,8 +44,8 @@ doctor, safety scan, `pylon commit` if anything changed, `pylon push` to GitHub,
    skipping the backfill, the same silent success as Cold Return's failure 2.
 5. **The repository request could not be filed.** hypolayer has no istaivan/riders-of-the-nine-planes, and accounts
    cannot create repositories (Cold Return's failure 6), so pylonadd signs in to the web form. The sign-in failed
-   because the password pylonadd keeps in Windows Credential Manager is out of date: Douglas changed it after
-   Cold Return's request. That part is ours, not hypolayer's. It does show the cost of a web-only request: a valid
+   because the password pylonadd keeps in Windows Credential Manager did not match the account's (see attempt 4 for
+   which password it was). That part is ours, not hypolayer's. It does show the cost of a web-only request: a valid
    Pylon token was in hand the whole time, and it cannot file one.
 
 ## Attempt 2: 2026-12-22, 07:22:21 to 07:23:23 PT (62 s), exit 1
@@ -59,6 +59,21 @@ This attempt committed attempt 1's report (6c57158, through `pylon commit`) and 
 2. **No backfill this time.** No queue-full warnings and no timeout. Whether attempt 1's backfill is now marked done,
    or was simply not retried, is unknown; nothing told us.
 3. **The request still could not be filed.** Same out-of-date stored password as attempt 1.
+
+## Attempt 3: 2026-12-22, 07:37:09 to 07:37:32 PT (23 s), exit 1
+
+Douglas stored his current password at 07:36:36. Attempt 3 committed attempt 2's notes (be722b5; both new commits
+skipped on push, "no prompt uuid", as in attempt 2) and pushed them to GitHub. The web sign-in was refused again, and
+one diagnostic sign-in got hypolayer's own answer: "Username or password is incorrect." We guessed a typo at the
+hidden prompt; attempt 4 shows the real cause. Either way it is ours, not hypolayer's: pylonadd's store step now
+asks twice and checks the password with hypolayer before keeping it. The only hypolayer side to it is the
+same as before: a repository request needs the web password even though a valid Pylon token was already in hand.
+
+## Before attempt 4: the password
+
+With the new checked store step, hypolayer accepted the first password Douglas ever made for the account, the
+night before. The account had kept it all along; the passwords stored for attempts 1 to 3 were later ones it never
+had. Nothing on hypolayer's side was wrong here.
 
 ## What comes next
 
